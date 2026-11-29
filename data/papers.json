@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-11-28T12:39:51.812Z",
+  "generatedAt": "2026-11-29T12:54:22.757Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "10.1038/s41467-026-79716-x",
+      "url": "https://doi.org/10.1038/s41467-026-79716-x",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Molecular basis for thermoresponsive protein condensation in plants",
       "journal": "Nature Communications",
