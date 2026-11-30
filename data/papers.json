@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-11-29T12:54:22.757Z",
+  "generatedAt": "2026-11-30T14:51:25.362Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
+      "journal": "Nature Communications",
+      "date": "2026-11-30",
+      "doi": "10.1038/s41467-026-80003-y",
+      "url": "https://doi.org/10.1038/s41467-026-80003-y",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Author Correction: A 14-3-3 modulator of seed weight and quality for unlocking the yield potential of soybean",
+      "journal": "Nature Communications",
+      "date": "2026-11-30",
+      "doi": "10.1038/s41467-026-79997-2",
+      "url": "https://doi.org/10.1038/s41467-026-79997-2",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
       "journal": "Nature Communications",
@@ -41,6 +61,16 @@
       "abstract": "The Alpine Fault accommodates much of the relative motion between the Australian and Pacific plates in southern New Zealand and is expected to produce large earthquakes in coming decades. How slip evolves and what ground motions are produced during the next rupture are expected to depend strongly on the continuity of principal slip zones and overall fault width. Despite extensive study, the along-strike structure of the fault and its continuity across segment boundaries remain poorly constrained. Here, we use distributed acoustic sensing (DAS) along a 30-kilometer fiber-optic array crossing the Alpine Fault to record fault-zone guided waves (FZGWs) from local earthquakes. The FZGW observations, supported by numerical modeling and passive seismic imaging, reveal up to six narrow (∼10 meters) fault cores embedded within a 200-meter-wide low-velocity zone interpreted as the fault’s inner damage zone. The principal fault core feature persists for ∼180 kilometers along strike between the Central and South Westland segments, crossing a pronounced geometric and kinematic boundary. The inferred damage zone width is consistent with empirical scaling for large-displacement faults. These results demonstrate that DAS can resolve fault-zone architecture at previously inaccessible scales and bridge geological and geophysical inferences, providing constraints on fault continuity, slip localization, and the potential for multisegment rupture in mature plate-boundary systems.",
       "field": "science-advances",
       "affiliation": "Asian School of the Environment, Nanyang Technological University, Singapore 639798, Singapore."
+    },
+    {
+      "title": "Epistasis of two classical color genes, B and L-2 , synergistically controls carotenoid accumulation in squash",
+      "journal": "The Plant Cell",
+      "date": "2026-11-27",
+      "doi": "10.1093/plcell/koag369",
+      "url": "https://doi.org/10.1093/plcell/koag369",
+      "abstract": "Abstract Carotenoid accumulation underlies fruit color and nutritional quality in squash. One pair of dominant genes, B and L-2, have been long known to interact epistatically, which substantially boosts carotenoid accumulation and producing intensely orange-fleshed fruit. However, their molecular identities and regulatory mechanism are unknown. Here, we show that B encodes a truncated H subunit of magnesium chelatase (CpCHLHB) and L-2 encodes a homolog of Arabidopsis Pseudo-Response Regulator 2 (CpAPRR2-A). Interestingly, expression of phytoene synthase (CpPSY-A), which encodes the major rate-limiting enzyme in carotenoid biosynthesis, was dramatically upregulated in fruit of B/B L-2/L-2 plants compared with b/b L-2/L-2 or B/B l-2/l-2, showing that the B and L-2 interaction affects CpPSY-A transcription. A similar upregulation was also observed in Arabidopsis gun5 L-2 transgenic plants, where gun5 is a genetic mimic of the C. pepo B gene. The wild-type CpCHLHb physically interacted with CpAPRR2-A, attenuating the CpAPRR2-A-mediated activation of CpPSY-A. In contrast, the truncated CpCHLHB lost its ability to interact with CpAPRR2-A, enabling CpAPRR2-A to activate CpPSY-A and produce intensely orange fruit. These findings uncover the mechanism underlying the epistatic interaction through which B and L-2 act synergistically to boost carotenoid production, offering novel mechanistic insights and key targets for improving crop quality.",
+      "field": "the-plant-cell",
+      "affiliation": "Horticulture Section, School of Integrative Plant Science, Cornell University , Ithaca, New York 14853 ,"
     },
     {
       "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging",
@@ -161,36 +191,6 @@
       "abstract": "",
       "field": "the-plant-cell",
       "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists"
-    },
-    {
-      "title": "Soil contamination and acidification jointly increased cereal cadmium and dietary exposure over four decades",
-      "journal": "PNAS",
-      "date": "2026-11-24",
-      "doi": "10.1073/pnas.2617419123",
-      "url": "https://doi.org/10.1073/pnas.2617419123",
-      "abstract": "Cadmium contamination of staple cereals is an important food-safety concern, yet how long-term changes in soil chemistry alter cadmium transfer into food remains poorly resolved. Here we reconstructed changes in cropland topsoil cadmium and pH across China from 1980 to 2020 and quantified their consequences for cereal grain cadmium, dietary exposure, and mitigation potential. National mean topsoil cadmium increased from 0.123 to 0.236 mg kg −1 , while mean cropland pH declined from 6.50 to 6.30 nationally and by about 0.5 units in several southern rice-growing provinces. These coupled changes increased mean grain cadmium from 0.043 to 0.100 mg kg −1 in rice and from 0.017 to 0.032 mg kg −1 in wheat. By 2020, provinces with estimated mean hazard quotients exceeded 1.0 had a combined population of about 138 million. Counterfactual analysis showed that soil cadmium accumulation remained the dominant driver of rising grain cadmium, while acidification substantially amplified soil-to-grain transfer, especially in rice systems. Scenario analysis to 2050 indicated that restoring cropland pH to 6.5 could offset about 44% of the projected increase in rice cadmium even without immediate source control, whereas combining pH restoration with source control reduced mean rice cadmium by about 59% and brought exceedance close to zero. These findings identify soil acidification as an important amplifier of cadmium transfer into staple cereals and highlight targeted cropland pH restoration as a practical near-term strategy for reducing food-chain exposure while longer-term source-control measures take effect.",
-      "field": "pnas",
-      "affiliation": "College of Resources and Environmental Sciences, Jiangsu Key Laboratory of Organic-based Fertilizer Creation and Soil Health Manipulation, Nanjing Agricultural University"
-    },
-    {
-      "title": "Structural basis of plastid Mg 2+ transport by the magnesium channel MGT10 in Arabidopsis",
-      "journal": "PNAS",
-      "date": "2026-11-24",
-      "doi": "10.1073/pnas.2633248123",
-      "url": "https://doi.org/10.1073/pnas.2633248123",
-      "abstract": "Magnesium ions (Mg 2+ ) are vital for photosynthesis, serving as central metal ions in chlorophyll molecules and activating RuBisCO. MGT10 is the only member of the CorA/MRS2 superfamily bound to the chloroplast envelope membrane, where it mediates Mg 2+ uptake and homeostasis in chloroplasts. Despite its importance, the mechanism of MGT10-mediated Mg 2+ transport remains unclear. Here, we report cryoelectron microscopy structures of Arabidopsis MGT10 in two conformations, along with functional characterizations. MGT10 assembles into a homopentameric structure with a central tunnel connecting the transmembrane and soluble domains. A constriction ring consisting of five conserved arginine residues arranged asymmetrically in the tunnel is crucial for Mg 2+ conduction. Our structures reveal an unexpected gating mechanism involving a conformational transition from a symmetric closed state to an asymmetric, putatively open state. In addition, we identified an intramolecular disulfide bond within each soluble domain as a unique structural feature of MGT10. Structural and functional analyses show that this disulfide bond is required for MGT10’s structural integrity and for regulating its function in photosynthesis. Taken together, our findings provide insights into Mg 2+ transport and regulatory mechanisms of MGT10 in chloroplasts.",
-      "field": "pnas",
-      "affiliation": "Henan Key Laboratory of Synthetic Biology and Biomanufacturing, State Key Laboratory of Crop Stress Adaptation and Improvement, School of Life Sciences, Henan University"
-    },
-    {
-      "title": "Host control of rhizobial proliferation in soybean nodules",
-      "journal": "Nature Communications",
-      "date": "2026-11-24",
-      "doi": "10.1038/s41467-026-79800-2",
-      "url": "https://doi.org/10.1038/s41467-026-79800-2",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
     }
   ]
 }
