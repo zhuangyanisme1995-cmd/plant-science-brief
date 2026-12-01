@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-11-30T14:51:25.362Z",
+  "generatedAt": "2026-12-01T22:10:22.244Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+      "journal": "Nature Genetics",
+      "date": "2026-12-01",
+      "doi": "10.1038/s41588-026-02847-w",
+      "url": "https://doi.org/10.1038/s41588-026-02847-w",
+      "abstract": "",
+      "field": "nature-genetics",
+      "affiliation": ""
+    },
+    {
+      "title": "Protein O-fucosylation mediated by SPINDLY regulates mucilage cellulose synthesis in Arabidopsis",
+      "journal": "Nature Communications",
+      "date": "2026-12-01",
+      "doi": "10.1038/s41467-026-79801-1",
+      "url": "https://doi.org/10.1038/s41467-026-79801-1",
+      "abstract": "Abstract Post-translational modifications are essential for regulating cellulose synthase (CESA) activity, yet how nucleocytosolic O -glycosylation controls cellulose synthesis remains unclear. Here we demonstrate that the O -fucosyltransferase SPINDLY (SPY) modulates cellulose deposition in the mucilage of Arabidopsis thaliana . Seeds of spy mutants exhibit diminished cellulose rays and disorganized cellulose microfibrils within their compact mucilage capsules, likely resulting from disrupted microtubule organization. We identified TONNEAU1 RECRUITING MOTIF 4 (TRM4) as a previously unrecognized interacting partner of SPY in the cytoplasm and at the plasma membrane. TRM4 undergoes O -fucosylation by SPY in planta at threonine168 and serine342, a modification abolished by a point mutation in the catalytic domain of SPY. Through O -fucosylation, SPY positively regulates TRM4 protein abundance by inhibiting its proteolysis, thereby enhancing the TRM4-CESA3 interaction that regulates mucilage cellulose synthesis. Furthermore, genetic evidence indicates that TRM4 functions downstream of SPY. Together, our findings reveal a role for SPY-mediated protein O -fucosylation in the regulation of cellulose synthesis in plants.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Quick on the uptake: How eavesdropping plants respond to herbivore-damaged neighbors",
+      "journal": "PNAS",
+      "date": "2026-11-30",
+      "doi": "10.1073/pnas.2636966123",
+      "url": "https://doi.org/10.1073/pnas.2636966123",
+      "abstract": "",
+      "field": "pnas",
+      "affiliation": "Department of Neurobiology and Behavior, Cornell University"
+    },
     {
       "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
       "journal": "Nature Communications",
@@ -21,6 +51,26 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
+    },
+    {
+      "title": "Jasmonate signaling regulates rice inflorescence branching through the OsJAZ1-DST-OsCKX2 regulatory module",
+      "journal": "The Plant Cell",
+      "date": "2026-11-30",
+      "doi": "10.1093/plcell/koag370",
+      "url": "https://doi.org/10.1093/plcell/koag370",
+      "abstract": "Abstract Inflorescence branching is a key determinant of crop yield, yet the molecular mechanisms linking jasmonate (JA) signaling to this trait remain poorly understood. Here, we report that JA regulates rice inflorescence branching by modulating inflorescence and branching meristem activity and cytokinin (CK) homeostasis. JA-deficient and JA-insensitive mutants produced more secondary branches and spikelets, whereas OsCOI1Apro:OsCOI1A-GFP lines produced fewer. JA levels were lower in inflorescence and branch meristems than in spikelet meristems. Low JA levels promoted accumulation of the JA signaling repressor OsJAZ1, which interacted with the zinc finger transcription factor DROUGHT AND SALT TOLERANCE (DST) and repressed DST-mediated activation of the CK catabolic gene CYTOKININ OXIDASE 2 (OsCKX2), thereby modulating CK homeostasis. JA signaling also influenced CK profiles and flower numbers in Arabidopsis. Together, these findings identify a JA-CK regulatory pathway controlling rice inflorescence branching and provide a mechanistic framework for improving grain yield.",
+      "field": "the-plant-cell",
+      "affiliation": "Joint International Research Laboratory of Metabolic & Developmental Sciences, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University , Shanghai 200240 ,"
+    },
+    {
+      "title": "Monarch butterfly Na + /K + -ATPase substitutions match plant chemical defense of their dominant milkweed host species",
+      "journal": "PNAS",
+      "date": "2026-11-30",
+      "doi": "10.1073/pnas.2621346123",
+      "url": "https://doi.org/10.1073/pnas.2621346123",
+      "abstract": "Convergent evolution at the same molecular positions is often interpreted as evidence of predictable adaptation, yet whether alternative substitutions at these conserved sites indicate local adaptation remains unresolved. Many insect lineages feeding on milkweeds have independently evolved substitutions at the same three amino acid positions in their Na + /K + -ATPases, providing resistance to milkweeds’ toxic cardenolides. Here we investigate whether the monarch butterfly’s particular substitutions (111V, 119S, 122H) reflect specific adaptation to their dominant host plants. We found that the monarch’s amino acid substitutions conferred stronger enzymatic resistance to the chemical defense of their four dominant milkweed hosts relative to minor hosts. Genome-edited Drosophila with VSH also showed rescued survival and growth on diets spiked with extracts of the dominant, but not minor, milkweed hosts. Minor milkweed hosts inhibited sensitive and resistant enzymes equally and decreased organismal performance of sensitive and resistant fly lines equally. The in vitro and in vivo advantage on dominant hosts was explained by cardenolide composition, not by cardenolide concentration or uptake into the body. Both fly lines showed low levels of toxin sequestration, accumulating cardenolides proportional to their concentration in diverse milkweed-spiked diets. In sum, the monarch’s resistance substitutions closely match the defense chemistry of their dominant milkweed hosts, without altering toxin sequestration. Together, cardenolides and other specialized metabolites in host plants have likely created a selective environment that has shaped the specific substitutions in Na + /K + -ATPases across specialized herbivores. Alternative substitutions at convergent positions may allow fine-tuning of molecular adaptation to the ecological agents of natural selection.",
+      "field": "pnas",
+      "affiliation": "Department of Ecology and Evolutionary Biology, Cornell University"
     },
     {
       "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
@@ -131,66 +181,6 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
-    },
-    {
-      "title": "Pyrethroid insecticide exposure enhances the ability of Helicoverpa armigera to counter host plant defenses through symbiotic bacteria",
-      "journal": "PNAS",
-      "date": "2026-11-25",
-      "doi": "10.1073/pnas.2634296123",
-      "url": "https://doi.org/10.1073/pnas.2634296123",
-      "abstract": "Like plant toxins, synthetic insecticides can exert strong selective pressures on pest populations. While responses to both plant toxins and synthetic insecticides can depend on adaptive changes in the nuclear genotype of the pest species, increasing evidence suggests that symbiotic microbes, particularly gut microbes, can also influence these responses. In the cotton bollworm, Helicoverpa armigera , concentrations of the symbiont Corynebacterium glyciniphilum increased in moth strains that were treated with the pyrethroid pesticide lambda-cyhalothrin (LCH), and they were also high in LCH-resistant strains and in populations exposed to 2-Tridecanone (2-TD), a secondary defense compound that is present in the Solanaceae. This increase enhanced the ability of H. armigera to overcome not only the pesticide but also a key defense mechanism in the solanaceous plants. In field populations of H. armigera , the abundance of C. glyciniphilum was lowest in populations feeding on nonsolanaceous plants that were sensitive to LCH. Based on gene knockouts, the underlying reason for the enhanced defensive capability provided by C. glyciniphilum was attributed to two detoxification enzyme genes (a P450 cytochrome and an esterase ) which can metabolize both LCH and 2-TD into nontoxic degradation products. These findings suggest that a common mechanism mediated by a symbiont contributes to the insect’s capacity to develop resistance to both a pesticide and a host plant toxin.",
-      "field": "pnas",
-      "affiliation": "Department of Entomology, College of Plant Protection, China Agricultural University"
-    },
-    {
-      "title": "A novel family of polysaccharide lyase proteins are deployed in rice to negatively control arbuscular mycorrhizal symbiosis",
-      "journal": "The Plant Cell",
-      "date": "2026-11-24",
-      "doi": "10.1093/plcell/koag365",
-      "url": "https://doi.org/10.1093/plcell/koag365",
-      "abstract": "Abstract As the core structure of arbuscular mycorrhizal (AM) symbiosis, arbuscules exhibit an unusually short lifespan, yet the underlying mechanisms remain largely obscure. In this study, a novel family of bacteria-originated polysaccharide lyases (designated chitin-binding and lyase proteins, CBLPs) was investigated in rice. After inoculation with the AM fungus Rhizophagus irregularis, OsCBLP1 was specifically induced in arbusculated cells while OsCBLP2 was expressed in both arbusculated and adjacent cells. Loss-of-function of either OsCBLP1 or OsCBLP2 resulted in enhanced root colonization, and the double mutant oscblp1 oscblp2 exhibited an even more exaggerated phenotype, indicating that the two OsCBLPs act additively to negatively regulate AM symbiosis. Overexpression of OsCBLPs significantly decreased arbuscule abundance in rice and Medicago truncatula roots. Both OsCBLPs were localized to the apoplastic space after plasmolysis, and purified OsCBLP1 not only efficiently bound and lysed chitin but also significantly inhibited hyphal elongation of germinated R. irregularis spores. Moreover, OsCBLP2 was induced in rice leaves during symbiosis and conferred effective resistance to the blast fungus. Together, this work reveals a common set of polysaccharide lyase genes that are used by plants to control both symbiotic and pathogenic fungi. It also indicates that arbuscule degradation is likely a consequence of active host defense.",
-      "field": "the-plant-cell",
-      "affiliation": "State Key Laboratory of Pharmaceutical Biotechnology, Department of Biology, School of Life Sciences, Nanjing University , Nanjing 210023 ,"
-    },
-    {
-      "title": "Scream into the void: MUTE-ICE1/SCRM2 and Mediator CKM sustain MUTE expression during stomatal development via auxin signaling",
-      "journal": "The Plant Cell",
-      "date": "2026-11-24",
-      "doi": "10.1093/plcell/koag363",
-      "url": "https://doi.org/10.1093/plcell/koag363",
-      "abstract": "",
-      "field": "the-plant-cell",
-      "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists ,"
-    },
-    {
-      "title": "Interploidy massively increases meiotic crossovers in pericentromeric recombination deserts",
-      "journal": "PNAS",
-      "date": "2026-11-24",
-      "doi": "10.1073/pnas.2616611123",
-      "url": "https://doi.org/10.1073/pnas.2616611123",
-      "abstract": "Meiotic recombination reshuffles genetic diversity through reciprocal DNA exchanges between chromosomes known as crossovers. In most eukaryotes, crossovers are highly constrained in both frequency and distribution, leaving large genomic regions with little or no recombination. A notable exception is the Brassica AAC allotriploid hybrid obtained from a cross between allotetraploid Brassica napus (AACC) and diploid Brassica rapa (AA), which exhibits elevated recombination and crossover formation near centromeres. Here, we generated a CCA allotriploid hybrid from a cross between B. napus and Brassica oleracea (CC), and subsequently produced AAC allotriploids by crossing the CCA hybrid with B. rapa . Both CCA and AAC allotriploids exhibit similar meiotic deregulation, demonstrating that this phenomenon is not restricted to AAC hybrids. Both systems displayed a marked increase in crossover frequency within normally low-recombining chromosome regions, reaching 9.4-fold in AAC and 13.4-fold in CCA allotriploids. Alternating CCA and AAC allotriploids efficiently reshuffled both B. napus subgenomes within only two generations. Using genetic mapping and cytogenetics, we further identified homoeologous exchanges. Remarkably, crossovers occurring on chromosomes involved in homoeologous associations exhibited a more pronounced redistribution toward nonrecombining regions than those on homologously paired chromosomes. Moreover, the frequency of homoeologous associations varied with the diploid progenitor genotype, indicating that genetic factors controlling homoeologous recombination already exist in Brassica diploids. Altogether, our results identify allotriploidy as a simple and powerful strategy to unlock recombination deserts, which harbor 21% of total resistance gene analogs, and provide insights into its potential role in allopolyploid evolution, adaptation, and speciation.",
-      "field": "pnas",
-      "affiliation": "Institut de Génétique pour l’Environnement et la Protection des Plantes, Institut National de Recherche pour l’Agriculture, l’alimentation et l’Environnement, Institut Agro, Université de Rennes"
-    },
-    {
-      "title": "A herbivore-induced plant volatile facilitates group foraging in locusts",
-      "journal": "PNAS",
-      "date": "2026-11-24",
-      "doi": "10.1073/pnas.2616731123",
-      "url": "https://doi.org/10.1073/pnas.2616731123",
-      "abstract": "Plants have evolved sophisticated defense strategies against herbivory, often releasing volatile compounds upon attack to deter further feeding. Here, we demonstrate the induced volatile S-linalool promotes phase- and stage-specific group foraging in the migratory locust ( Locusta migratoria ). We show that S-linalool, a volatile whose emission increases more than 10-fold following damage by gregarious nymphs, acts as a potent attractant that drives other nymphs to aggregate and feed on previously attacked rice plants. Mechanistically, we identified the olfactory receptor LmOR49 that detects S-linalool and used genome editing to make this receptor nonfunctional, thereby abolishing both electrophysiological responses and behavioral attraction. We also inactivated rice genes required for S-linalool biosynthesis, abolishing its emission, rendering plants unattractive, and disrupting locust feeding preference. Although feeding on previously attacked plants provides no detectable direct fitness benefit under our experimental conditions, prior locust feeding suppresses the accumulation of deterrent metabolites, potentially increasing plant palatability for subsequent feeding. S-linalool thus serves as an olfactory cue that guides gregarious nymphs toward previously attacked, more palatable plants. Collectively, these findings uncover a comprehensive mechanism whereby a plant defense volatile is exploited by an insect herbivore to promote group foraging, broadening our understanding of plant–insect interactions and suggesting molecular targets for locust control.",
-      "field": "pnas",
-      "affiliation": "State Key Laboratory for Biology of Plant Diseases and Insect Pests, Institute of Plant Protection, Chinese Academy of Agricultural Sciences"
-    },
-    {
-      "title": "How arsenic regulates the subcellular localization of the arsenic exporter MpACR3",
-      "journal": "The Plant Cell",
-      "date": "2026-11-24",
-      "doi": "10.1093/plcell/koag368",
-      "url": "https://doi.org/10.1093/plcell/koag368",
-      "abstract": "",
-      "field": "the-plant-cell",
-      "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists"
     }
   ]
 }
