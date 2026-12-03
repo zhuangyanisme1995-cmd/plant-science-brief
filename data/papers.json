@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-01T22:10:22.244Z",
+  "generatedAt": "2026-12-03T03:23:11.479Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "The CUTIN SYNTHASE enzyme family mediates an ancestral and conserved polymerization mechanism for cuticle formation in land plants",
+      "journal": "Science Advances",
+      "date": "2026-12-04",
+      "doi": "10.1126/sciadv.aei0163",
+      "url": "https://doi.org/10.1126/sciadv.aei0163",
+      "abstract": "The plant cuticle is a key adaptation acquired during the colonization of land, but the determinants of its origin remain elusive. Here, we focus on the CUTIN SYNTHASE (CUS) enzyme family that synthesizes the lipid framework of the cuticle in flowering plants. Refined phylogenetic analysis confirms that bona fide CUS homologs are found only in bryophytes and tracheophytes, the two lineages of land plants. Using the moss Physcomitrium patens , we provide evidence that CUS function is conserved across land plants spanning 500 million years of evolution. Inactivation of CUS genes in P. patens disrupts gametophore development, the first tissue to form a cuticle during the moss life cycle, and compromises cuticle integrity. We also show that Pp CUS enzymes localize to the apoplast, where they synthesize a 10,16-dihydroxyhexadecanoic acid polyester from 2-mono-(10,16-dihydroxyhexadecanoyl)glycerol. Together, our results reveal conserved CUS catalytic and physiological functions in land plants and suggest that CUS family emergence was instrumental to cuticle establishment during terrestrialization.",
+      "field": "science-advances",
+      "affiliation": "IBMP | Institut de biologie moléculaire des plantes, CNRS, University of Strasbourg, Strasbourg, 67084, France."
+    },
+    {
+      "title": "Enhancing rice nitrogen-use efficiency through OsMADS2-mediated hormonal cross-talk",
+      "journal": "Science Advances",
+      "date": "2026-12-04",
+      "doi": "10.1126/sciadv.aeh1492",
+      "url": "https://doi.org/10.1126/sciadv.aeh1492",
+      "abstract": "Excessive nitrogen (N) fertilizer application underpins the high productivity of modern semi-dwarf Green Revolution crop varieties but is not economically or environmentally sustainable. Plant hormones including gibberellin (GA) and auxin have been shown to regulate N metabolism, but how these hormonal pathways interact to coordinate this regulation remains elusive. Here, we identify the MADS-box transcription factor OsMADS2 as a key positive regulator of N metabolism and yield, whose allelic variation contributes to the difference in N-use efficiency (NUE) exhibited by indica and japonica rice subspecies. Mechanistically, OsMADS2 forms a functional heterodimer with OsMADS16 that up-regulates N-metabolism genes and auxin biosynthetic genes. The rice DELLA protein, SLR1, disrupts OsMADS2-OsMADS16 formation, which is counteracted by GA. Last, introgression of an elite indica OsMADS2 haplotype into a japonica background enhances NUE and grain yield. Our findings uncover OsMADS2 as a mediator of GA-auxin cross-talk that coordinates growth, N metabolism, and yield, providing a molecular target for breeding high-yielding rice with reduced fertilizer inputs.",
+      "field": "science-advances",
+      "affiliation": "State Key Laboratory of Crop Genetics &amp; Germplasm Enhancement and Utilization, Nanjing Agricultural University, Nanjing 211800, China."
+    },
+    {
+      "title": "Water stress adaptive responses in plants require movement of ABA and abscisic aldehyde from vascular to target tissues",
+      "journal": "Science Advances",
+      "date": "2026-12-04",
+      "doi": "10.1126/sciadv.aei3782",
+      "url": "https://doi.org/10.1126/sciadv.aei3782",
+      "abstract": "Vascular plants rapidly coordinate root and shoot responses to water stress. Abscisic acid (ABA) mediates these adaptations; however, it remains unclear which cells produce ABA, whether ABA synthesis shifts during stress, and whether ABA movement is required for its adaptive functions. Here, we map ABA biosynthesis at cellular resolution in Arabidopsis and report that water stress adaptive responses in roots and shoots require movement of ABA and its precursor abscisic aldehyde (AB-ald) from vascular tissues to target cells. We suggest that ABA accumulation arises from two parallel routes: (i) ABA synthesized in the vasculature via ABA2 and AB-ald oxidase 3 (AAO3) and then moving to guard cells and (ii) phloem-derived AB aldehyde being converted to ABA in the epidermis or bundle sheath by AAO1 and AAO2. Last, we predict that tightly packed cells beneath leaf veins facilitate efficient ABA delivery to guard cells, an anatomical arrangement that has enabled angiosperms to evolve the use of ABA to rapidly close stomata.",
+      "field": "science-advances",
+      "affiliation": "School of Plant Sciences and Food Security, Tel Aviv University, Tel Aviv 69978, Israel."
+    },
+    {
+      "title": "Species introduction is reshaping global biogeographical regions of plants",
+      "journal": "PNAS",
+      "date": "2026-12-02",
+      "doi": "10.1073/pnas.2601370123",
+      "url": "https://doi.org/10.1073/pnas.2601370123",
+      "abstract": "Biogeographical regions reflect differences in biotic composition resulting from geological-scale isolation and biogeographical processes, but how non-native species have altered these biogeographical patterns remains unclear. Using global distribution data of 279,441 native and 10,067 non-native seed plant species, we analyzed the reorganization of biogeographical regions driven by plant introduction. We show that species introductions are reshaping plant biogeography, leading to the loss of naturally distinct floristic realms and subrealms and to the erosion of historic biogeographical patterns. Due to the impact of non-native species, geographic proximity and dispersal barriers are less important in structuring floristic regions, particularly as trade-facilitated species exchange drives floristic homogenization. In contrast, environmental factors, especially major climatic gradients such as those between tropical and temperate regions, remain critical. Our findings reveal that biogeographical distinctness is rapidly eroding in the Anthropocene, leading to the emergence of new plant biogeographical patterns.",
+      "field": "pnas",
+      "affiliation": "German Centre for Integrative Biodiversity Research Halle-Jena-Leipzig—iDiv e. V."
+    },
+    {
+      "title": "Structural basis for broad recognition specificity of an Arabidopsis immune receptor",
+      "journal": "Cell",
+      "date": "2026-12-01",
+      "doi": "10.1016/j.cell.2026.11.005",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.005",
+      "abstract": "",
+      "field": "cell",
+      "affiliation": ""
+    },
     {
       "title": "Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
       "journal": "Nature Genetics",
@@ -141,46 +191,6 @@
       "abstract": "Arctic sea ice loss reshapes midlatitude climate, yet its cascading impacts on terrestrial carbon cycling and food security remain unclear. Barents Sea ice area (BSIA) has experienced the Arctic’s fastest decline. Using four decades of satellite observations, agricultural statistics, and Earth system model (ESM) simulations, we identify late-winter BSIA as a key driver of European spring productivity. Interannual BSIA reductions substantially enhance gross primary productivity (GPP) and raise national wheat yields by up to 16.5% in Eastern Europe, a global breadbasket. Reanalysis and model experiments reveal that reduced BSIA alters large-scale circulation through stratosphere-troposphere coupling, wave–mean flow interactions, and Rossby wave propagation. Anomalous subsidence drives adiabatic and radiative warming; cyclonic flow strengthens warm-air advection, together alleviating thermal constraints on photosynthesis. Although most ESMs capture atmospheric teleconnections, they systematically underestimate productivity responses due to underrepresented GPP-temperature sensitivity. BSIA decline accounts for approximately half of the four-decade increase in Eastern European productivity, highlighting an overlooked Arctic forcing of midlatitude carbon dynamics.",
       "field": "science-advances",
       "affiliation": "International Institute for Earth System Science, Nanjing University, Nanjing, Jiangsu 210023, China."
-    },
-    {
-      "title": "Embodied mechanical sensing through self-generated motion in climbing plants",
-      "journal": "Science Advances",
-      "date": "2026-11-27",
-      "doi": "10.1126/sciadv.aej2582",
-      "url": "https://doi.org/10.1126/sciadv.aej2582",
-      "abstract": "Embodied mechanical intelligence and morphological computation enable adaptive behavior by shifting computation from centralized control to body mechanics. However, how dynamical material structures encode environmental information remains poorly understood. Here, we address this question using twining plants as a minimal decentralized system. Combining force measurements with physical modeling, we show that circumnutating shoots generate predictable forces against candidate supports and that the interaction is equivalent to a rotating cantilever governed by torque balance. Force amplitude is determined by stem stiffness and geometry, while the timescale is set by circumnutation rate. Twining occurs only after reaching a critical torque threshold, corresponding to a deformation that reflects support stability and geometric reach. Motorized perturbations further show that twining timescales inversely with effective circumnutation rate. Together, these results show how self-generated motion extracts actionable information about the environment, while the tapered geometry and spatially varying mechanics of the shoot encode the decision-making threshold for attachment.",
-      "field": "science-advances",
-      "affiliation": "School of Plant Sciences and Food Security, Tel Aviv University, Tel Aviv, Israel."
-    },
-    {
-      "title": "Trafficking, transport, and sequestration of plant specialized metabolites",
-      "journal": "The Plant Cell",
-      "date": "2026-11-26",
-      "doi": "10.1093/plcell/koag371",
-      "url": "https://doi.org/10.1093/plcell/koag371",
-      "abstract": "Abstract The proper trafficking, transport across membranes, and sequestration of metabolites are central to plant metabolism, ensuring that pathway intermediates and end products reach the appropriate cellular or subcellular destinations for further modification, biological activity, or storage. Despite major advances in elucidating biosynthetic pathways, our understanding of how metabolites move within and between cells remains comparatively limited. In this review, we synthesize recent progress in the study of transport mechanisms underlying the distribution of plant specialized metabolites. We highlight the diversity of transport strategies required to accommodate compounds with widely varying chemical properties and discuss the roles of membrane transporters, vesicle-mediated trafficking, and metabolite-protein interactions in facilitating their movement. We examine emerging evidence for the importance of subcellular compartmentation in preventing deleterious effects and controlling metabolic flux, as well as the coordination between biosynthetic pathways and transport processes. A key unresolved question is how metabolites are transferred from their sites of synthesis to the membranes or transport systems that mediate their distribution, as this step remains poorly understood in most pathways. Addressing these gaps will be critical for a comprehensive understanding of plant metabolism and for efforts to engineer the production and accumulation of valuable specialized compounds.",
-      "field": "the-plant-cell",
-      "affiliation": "Department of Biology, University of Wisconsin-Madison , 430 Lincoln Drive, Madison WI 53706 ,"
-    },
-    {
-      "title": "A brown planthopper effector promotes virulence by targeting the rice resistance protein BPH6",
-      "journal": "Nature Genetics",
-      "date": "2026-11-26",
-      "doi": "10.1038/s41588-026-02859-6",
-      "url": "https://doi.org/10.1038/s41588-026-02859-6",
-      "abstract": "",
-      "field": "nature-genetics",
-      "affiliation": ""
-    },
-    {
-      "title": "An interaction module for mitochondrial ATP synthase assembly and maintenance in seed plants",
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "10.1038/s41467-026-80080-z",
-      "url": "https://doi.org/10.1038/s41467-026-80080-z",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
     }
   ]
 }
