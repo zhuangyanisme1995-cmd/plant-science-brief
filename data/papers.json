@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:23:11.479Z",
+  "generatedAt": "2026-12-04T04:56:51.310Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
     {
@@ -31,6 +31,26 @@
       "abstract": "Vascular plants rapidly coordinate root and shoot responses to water stress. Abscisic acid (ABA) mediates these adaptations; however, it remains unclear which cells produce ABA, whether ABA synthesis shifts during stress, and whether ABA movement is required for its adaptive functions. Here, we map ABA biosynthesis at cellular resolution in Arabidopsis and report that water stress adaptive responses in roots and shoots require movement of ABA and its precursor abscisic aldehyde (AB-ald) from vascular tissues to target cells. We suggest that ABA accumulation arises from two parallel routes: (i) ABA synthesized in the vasculature via ABA2 and AB-ald oxidase 3 (AAO3) and then moving to guard cells and (ii) phloem-derived AB aldehyde being converted to ABA in the epidermis or bundle sheath by AAO1 and AAO2. Last, we predict that tightly packed cells beneath leaf veins facilitate efficient ABA delivery to guard cells, an anatomical arrangement that has enabled angiosperms to evolve the use of ABA to rapidly close stomata.",
       "field": "science-advances",
       "affiliation": "School of Plant Sciences and Food Security, Tel Aviv University, Tel Aviv 69978, Israel."
+    },
+    {
+      "title": "Southeast Asia must tackle the roots of haze",
+      "journal": "Science",
+      "date": "2026-12-03",
+      "doi": "10.1126/science.aen5612",
+      "url": "https://doi.org/10.1126/science.aen5612",
+      "abstract": "",
+      "field": "science",
+      "affiliation": "Asian School of the Environment, Nanyang Technological University, Singapore City, Singapore."
+    },
+    {
+      "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
+      "journal": "Nature Genetics",
+      "date": "2026-12-03",
+      "doi": "10.1038/s41588-026-02850-1",
+      "url": "https://doi.org/10.1038/s41588-026-02850-1",
+      "abstract": "Abstract Wild ancestors of crops are a rich source of novel diversity, safeguarding food production against emerging pathogen threats. Here we used whole-genome sequencing, mutagenesis and transgenic complementation to map and characterize the wheat stem rust resistance genes Sr39 and Sr32 derived from Aegilops speltoides , a wild wheat ancestor. These genes ( PKCL1 ) encode allelic variants of an ancient kinase protein fusion involving a CBP60-like transcription factor domain, with kinase activity being essential for resistance. PKCL1 confers broad-spectrum resistance to multiple stem rust isolates. Microscopy revealed nuclear accumulation of PKCL1 following infection, consistent with the presence of nuclear localization signals. Transcriptome and phytohormone analyses of infected wild-type and pkcl1 mutant plants link PKCL1 -mediated responses to salicylic acid-dependent pathways. Our study expands the range of plant immunity factors capable of conferring broad-spectrum resistance to include a kinase–transcription factor fusion and identifies PKCL1 as a target for engineering disease-resistant crops through breeding and biotechnology.",
+      "field": "nature-genetics",
+      "affiliation": ""
     },
     {
       "title": "Species introduction is reshaping global biogeographical regions of plants",
@@ -121,76 +141,6 @@
       "abstract": "Convergent evolution at the same molecular positions is often interpreted as evidence of predictable adaptation, yet whether alternative substitutions at these conserved sites indicate local adaptation remains unresolved. Many insect lineages feeding on milkweeds have independently evolved substitutions at the same three amino acid positions in their Na + /K + -ATPases, providing resistance to milkweeds’ toxic cardenolides. Here we investigate whether the monarch butterfly’s particular substitutions (111V, 119S, 122H) reflect specific adaptation to their dominant host plants. We found that the monarch’s amino acid substitutions conferred stronger enzymatic resistance to the chemical defense of their four dominant milkweed hosts relative to minor hosts. Genome-edited Drosophila with VSH also showed rescued survival and growth on diets spiked with extracts of the dominant, but not minor, milkweed hosts. Minor milkweed hosts inhibited sensitive and resistant enzymes equally and decreased organismal performance of sensitive and resistant fly lines equally. The in vitro and in vivo advantage on dominant hosts was explained by cardenolide composition, not by cardenolide concentration or uptake into the body. Both fly lines showed low levels of toxin sequestration, accumulating cardenolides proportional to their concentration in diverse milkweed-spiked diets. In sum, the monarch’s resistance substitutions closely match the defense chemistry of their dominant milkweed hosts, without altering toxin sequestration. Together, cardenolides and other specialized metabolites in host plants have likely created a selective environment that has shaped the specific substitutions in Na + /K + -ATPases across specialized herbivores. Alternative substitutions at convergent positions may allow fine-tuning of molecular adaptation to the ecological agents of natural selection.",
       "field": "pnas",
       "affiliation": "Department of Ecology and Evolutionary Biology, Cornell University"
-    },
-    {
-      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
-      "journal": "Nature Communications",
-      "date": "2026-11-28",
-      "doi": "10.1038/s41467-026-79716-x",
-      "url": "https://doi.org/10.1038/s41467-026-79716-x",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "Molecular basis for thermoresponsive protein condensation in plants",
-      "journal": "Nature Communications",
-      "date": "2026-11-27",
-      "doi": "10.1038/s41467-026-79660-w",
-      "url": "https://doi.org/10.1038/s41467-026-79660-w",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "qRL7 orchestrates a kinase-glycosylation cascade to promote rice primary root growth",
-      "journal": "Science Advances",
-      "date": "2026-11-27",
-      "doi": "10.1126/sciadv.aej2503",
-      "url": "https://doi.org/10.1126/sciadv.aej2503",
-      "abstract": "Primary root growth is critical for seedling establishment in direct seeding of rice, yet the regulatory mechanisms underlying its elongation during seed germination remain poorly understood. Here, we identify quantitative trait locus (QTL) qRL7 as encoding the DNA-binding with one finger (DOF) transcription factor OsDOF22, which serves as a central regulatory hub influencing primary root elongation during seed germination. We demonstrate that OsDOF22 triggers the transcriptional activation of its downstream target, OsHSL1 , which encodes a leucine-rich repeat receptor-like kinase. Subsequently, OsHSL1 phosphorylates and stabilizes the glucosyltransferase OsUGT75A. Collectively, this tripartite OsDOF22-OsHSL1-OsUGT75A module regulates the levels of abscisic acid (ABA), jasmonic acid (JA), and indole-3-acetic acid (IAA), thereby influencing primary root elongation. Our findings establish qRL7 as central regulatory hub that integrates phosphorylation and glycosylation signaling in primary root development, providing fundamental insights for breeding rice varieties with root architectures optimized for direct-seeding cultivation.",
-      "field": "science-advances",
-      "affiliation": "Guangdong Basic Research Center of Excellence for Precise Breeding of Future Crops, South China Agricultural University, 510642, Guangzhou, China."
-    },
-    {
-      "title": "DAS reveals continuous, multicore architecture of the Alpine Fault, New Zealand",
-      "journal": "Science Advances",
-      "date": "2026-11-27",
-      "doi": "10.1126/sciadv.aei3238",
-      "url": "https://doi.org/10.1126/sciadv.aei3238",
-      "abstract": "The Alpine Fault accommodates much of the relative motion between the Australian and Pacific plates in southern New Zealand and is expected to produce large earthquakes in coming decades. How slip evolves and what ground motions are produced during the next rupture are expected to depend strongly on the continuity of principal slip zones and overall fault width. Despite extensive study, the along-strike structure of the fault and its continuity across segment boundaries remain poorly constrained. Here, we use distributed acoustic sensing (DAS) along a 30-kilometer fiber-optic array crossing the Alpine Fault to record fault-zone guided waves (FZGWs) from local earthquakes. The FZGW observations, supported by numerical modeling and passive seismic imaging, reveal up to six narrow (∼10 meters) fault cores embedded within a 200-meter-wide low-velocity zone interpreted as the fault’s inner damage zone. The principal fault core feature persists for ∼180 kilometers along strike between the Central and South Westland segments, crossing a pronounced geometric and kinematic boundary. The inferred damage zone width is consistent with empirical scaling for large-displacement faults. These results demonstrate that DAS can resolve fault-zone architecture at previously inaccessible scales and bridge geological and geophysical inferences, providing constraints on fault continuity, slip localization, and the potential for multisegment rupture in mature plate-boundary systems.",
-      "field": "science-advances",
-      "affiliation": "Asian School of the Environment, Nanyang Technological University, Singapore 639798, Singapore."
-    },
-    {
-      "title": "Epistasis of two classical color genes, B and L-2 , synergistically controls carotenoid accumulation in squash",
-      "journal": "The Plant Cell",
-      "date": "2026-11-27",
-      "doi": "10.1093/plcell/koag369",
-      "url": "https://doi.org/10.1093/plcell/koag369",
-      "abstract": "Abstract Carotenoid accumulation underlies fruit color and nutritional quality in squash. One pair of dominant genes, B and L-2, have been long known to interact epistatically, which substantially boosts carotenoid accumulation and producing intensely orange-fleshed fruit. However, their molecular identities and regulatory mechanism are unknown. Here, we show that B encodes a truncated H subunit of magnesium chelatase (CpCHLHB) and L-2 encodes a homolog of Arabidopsis Pseudo-Response Regulator 2 (CpAPRR2-A). Interestingly, expression of phytoene synthase (CpPSY-A), which encodes the major rate-limiting enzyme in carotenoid biosynthesis, was dramatically upregulated in fruit of B/B L-2/L-2 plants compared with b/b L-2/L-2 or B/B l-2/l-2, showing that the B and L-2 interaction affects CpPSY-A transcription. A similar upregulation was also observed in Arabidopsis gun5 L-2 transgenic plants, where gun5 is a genetic mimic of the C. pepo B gene. The wild-type CpCHLHb physically interacted with CpAPRR2-A, attenuating the CpAPRR2-A-mediated activation of CpPSY-A. In contrast, the truncated CpCHLHB lost its ability to interact with CpAPRR2-A, enabling CpAPRR2-A to activate CpPSY-A and produce intensely orange fruit. These findings uncover the mechanism underlying the epistatic interaction through which B and L-2 act synergistically to boost carotenoid production, offering novel mechanistic insights and key targets for improving crop quality.",
-      "field": "the-plant-cell",
-      "affiliation": "Horticulture Section, School of Integrative Plant Science, Cornell University , Ithaca, New York 14853 ,"
-    },
-    {
-      "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging",
-      "journal": "Science Advances",
-      "date": "2026-11-27",
-      "doi": "10.1126/sciadv.aeh1555",
-      "url": "https://doi.org/10.1126/sciadv.aeh1555",
-      "abstract": "Spatiotemporal mapping of endogenous RNA expression and trafficking in living plants remains challenging. Here, we introduce the plant endogenous RNA reporting system (PERS), an RNA-sensing fluorescent platform for in vivo visualization of unmodified native transcripts. PERS integrates an engineered target-binding allosteric RNA switch that sterically shields a miniature degron on a modular green fluorescent protein reporter, coupled with a SunTag-based signal amplification module. This design enables noninvasive, single molecule–sensitive imaging of plant endogenous RNAs with substantially improved signal-to-background performance, without detectable perturbation to plant growth or tested target-gene expression. Using PERS, we resolved subcellular localization and trafficking of individual RNAs and quantitatively tracked gene expression dynamics from single cells to whole plants across multiple contexts, including constitutive housekeeping genes, tissue-specific expression patterns, circadian rhythm oscillations, and acute stress-responsive programs. By enabling programmable, high-specificity detection of endogenous RNAs across scales, PERS provides a platform to map RNA localization and trafficking in vivo, opening avenues to dissect and engineer systemic signaling networks in plant biology.",
-      "field": "science-advances",
-      "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, Microbiology and Metabolic Engineering Key Laboratory of Sichuan Province, College of Life Sciences, Sichuan University, Chengdu 610065, China."
-    },
-    {
-      "title": "Arctic forcing of European spring productivity and agricultural yields linked to Barents Sea ice loss",
-      "journal": "Science Advances",
-      "date": "2026-11-27",
-      "doi": "10.1126/sciadv.aei1858",
-      "url": "https://doi.org/10.1126/sciadv.aei1858",
-      "abstract": "Arctic sea ice loss reshapes midlatitude climate, yet its cascading impacts on terrestrial carbon cycling and food security remain unclear. Barents Sea ice area (BSIA) has experienced the Arctic’s fastest decline. Using four decades of satellite observations, agricultural statistics, and Earth system model (ESM) simulations, we identify late-winter BSIA as a key driver of European spring productivity. Interannual BSIA reductions substantially enhance gross primary productivity (GPP) and raise national wheat yields by up to 16.5% in Eastern Europe, a global breadbasket. Reanalysis and model experiments reveal that reduced BSIA alters large-scale circulation through stratosphere-troposphere coupling, wave–mean flow interactions, and Rossby wave propagation. Anomalous subsidence drives adiabatic and radiative warming; cyclonic flow strengthens warm-air advection, together alleviating thermal constraints on photosynthesis. Although most ESMs capture atmospheric teleconnections, they systematically underestimate productivity responses due to underrepresented GPP-temperature sensitivity. BSIA decline accounts for approximately half of the four-decade increase in Eastern European productivity, highlighting an overlooked Arctic forcing of midlatitude carbon dynamics.",
-      "field": "science-advances",
-      "affiliation": "International Institute for Earth System Science, Nanjing University, Nanjing, Jiangsu 210023, China."
     }
   ]
 }
