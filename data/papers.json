@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-04T04:56:51.310Z",
+  "generatedAt": "2026-12-05T12:53:01.543Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
+      "journal": "Nature Communications",
+      "date": "2026-12-05",
+      "doi": "10.1038/s41467-026-79740-x",
+      "url": "https://doi.org/10.1038/s41467-026-79740-x",
+      "abstract": "Abstract Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies. We found that, on average, increasing plant diversity benefited natural enemies by 51.1%, reduced herbivore performance by 16.0%, and boosted crop production by 25.7% when compared with monocultures. These effects were common to herbaceous, woody, food and cash crops. They were also seen in response to different plant diversification strategies, including intercropping, cover cropping, and sown field margins. Using mediation analysis of bi-trophic interactions, we show that plant diversity indirectly promoted crop performance via reduced herbivore pressure, while analysis of tri-trophic interactions showed a direct positive effect on crop performance and enhancement of natural enemy populations. This synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global biodiversity-based farming systems.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "SIZ1-mediated SUMOylation of LEC2 enhances seed filling by JMJ30-dependent transcriptional activation in Arabidopsis",
+      "journal": "The Plant Cell",
+      "date": "2026-12-04",
+      "doi": "10.1093/plcell/koag379",
+      "url": "https://doi.org/10.1093/plcell/koag379",
+      "abstract": "Abstract Seed filling is a critical developmental phase during which embryos accumulate storage reserves. However, how post-translational regulation of transcription factors is coordinated with chromatin remodeling during this process remains poorly understood. Here, we show that the SUMO E3 ligase SAP AND MIZ1 DOMAIN-CONTAINING LIGASE1 (SIZ1) promotes SUMOylation of the seed regulator LEAFY COTYLEDON2 (LEC2), thereby enhancing its transcriptional activity and interaction with the histone demethylase JMJ30. JMJ30 associates with LEC2 target promoters and, in a manner dependent on its catalytic activity, reduces H3K27me3 and H3K9me3 enrichment and promotes a nucleosome-depleted chromatin state, thereby facilitating activation of genes involved in fatty acid biosynthesis and seed storage protein accumulation. Loss of LEC2 SUMOylation or JMJ30 function compromises target gene activation and seed reserve accumulation. Genetic analyses further show that LEC2 overexpression substantially rescues the seed-filling defects of jmj30 mutants, whereas JMJ30 overexpression does not rescue lec2 mutants, supporting a genetic hierarchy in which JMJ30 acts downstream of LEC2 and primarily facilitates LEC2-dependent seed filling. In addition, SIZ1-mediated SUMOylation regulates LEC2 protein stability, revealing a coordinated mechanism controlling both LEC2 abundance and transcriptional competence. Together, our findings identify a SIZ1-LEC2-JMJ30 regulatory module that links SUMOylation-dependent transcription factor regulation to locus-specific chromatin remodeling, providing insights into how post-translational modification and epigenetic regulation cooperate to control seed filling and developmental reprogramming in plants.",
+      "field": "the-plant-cell",
+      "affiliation": "Guangdong Key Laboratory of Biotechnology for Plant Development, College of Life Sciences, South China Normal University , Guangzhou 510631 ,"
+    },
     {
       "title": "The CUTIN SYNTHASE enzyme family mediates an ancestral and conserved polymerization mechanism for cuticle formation in land plants",
       "journal": "Science Advances",
@@ -11,6 +31,16 @@
       "abstract": "The plant cuticle is a key adaptation acquired during the colonization of land, but the determinants of its origin remain elusive. Here, we focus on the CUTIN SYNTHASE (CUS) enzyme family that synthesizes the lipid framework of the cuticle in flowering plants. Refined phylogenetic analysis confirms that bona fide CUS homologs are found only in bryophytes and tracheophytes, the two lineages of land plants. Using the moss Physcomitrium patens , we provide evidence that CUS function is conserved across land plants spanning 500 million years of evolution. Inactivation of CUS genes in P. patens disrupts gametophore development, the first tissue to form a cuticle during the moss life cycle, and compromises cuticle integrity. We also show that Pp CUS enzymes localize to the apoplast, where they synthesize a 10,16-dihydroxyhexadecanoic acid polyester from 2-mono-(10,16-dihydroxyhexadecanoyl)glycerol. Together, our results reveal conserved CUS catalytic and physiological functions in land plants and suggest that CUS family emergence was instrumental to cuticle establishment during terrestrialization.",
       "field": "science-advances",
       "affiliation": "IBMP | Institut de biologie moléculaire des plantes, CNRS, University of Strasbourg, Strasbourg, 67084, France."
+    },
+    {
+      "title": "Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush",
+      "journal": "Science Advances",
+      "date": "2026-12-04",
+      "doi": "10.1126/sciadv.aei2100",
+      "url": "https://doi.org/10.1126/sciadv.aei2100",
+      "abstract": "Deep rooting by woody plants into fractured bedrock is common in many terrestrial environments, providing access to water and nutrients at depth that can sustain nutrient availability for the whole ecosystem. Despite extensive studies focusing on plant nutrient acquisition driven by shallow roots, the potential and mechanisms for nutrient uptake by deep roots, particularly in fractured bedrock, are very poorly understood. Here, we present geochemical analyses, root exudate and tissue metabolomics, and bacterial and fungal community profiling of the sagebrush rhizosphere, which reveal distinct patterns of root-associated phosphorus (P) cycling across shallow soil and deep saprolite layers. Geochemical analyses show a gradient in P speciation and availability from bedrock to soil, which is enhanced beneath sagebrush. Bedrock P transformation and elevated P availability are associated with deep rhizosphere and accompanied by iron mineral transformation. Root exudate composition differs significantly with depth, with deep roots exuding higher abundances of phenolic secondary metabolites, whereas shallow roots exude relatively more carbohydrates. Microbial community analyses show higher relative abundances of arbuscular mycorrhizal fungi and lower relative abundances of saprotrophs in the deep rhizosphere. Together, these observations suggest that sagebrush uses distinct root exudation strategies for P mobilization and acquisition across depths. In the deep rhizosphere, organic acids enhance apatite mineral weathering and catechol-containing coumarins mobilize P by weakening iron-phosphorus associations. In shallow soil, organic P turnover is likely stimulated by saprotrophs and supported by carbohydrate exudation. Such depth-dependent rhizosphere strategies may have developed to access bedrock P across widespread woody ecosystems.",
+      "field": "science-advances",
+      "affiliation": "Department of Earth and Planetary Science, University of California, Berkeley, CA 94720, USA."
     },
     {
       "title": "Enhancing rice nitrogen-use efficiency through OsMADS2-mediated hormonal cross-talk",
@@ -23,6 +53,16 @@
       "affiliation": "State Key Laboratory of Crop Genetics &amp; Germplasm Enhancement and Utilization, Nanjing Agricultural University, Nanjing 211800, China."
     },
     {
+      "title": "Insight into stigma longevity: The impact of FERONIA-mediated signaling on papilla cell senescence",
+      "journal": "Science Advances",
+      "date": "2026-12-04",
+      "doi": "10.1126/sciadv.aef3505",
+      "url": "https://doi.org/10.1126/sciadv.aef3505",
+      "abstract": "In flowering plants, stigmatic papillae serve as the primary interface for pollination. However, senescence substantially affects the life span of papillae, thereby influencing the effective pollination period, which is closely associated with fertilization and seed set. Here, we reveal that the receptor-like kinase FERONIA (FER) can recognize the peptide rapid alkalinization factor 33 (RALF33), which triggers the phosphorylation and subsequent degradation of the cytoplasmic kinase pattern–triggered immunity compromised RLCK2 (PCRK2), thereby inhibiting stigma senescence in Arabidopsis thaliana . In addition, PCRK2 can enhance the transcription factor KIRA1 (KIR1) via phosphorylation, a key promoter of stigma senescence, thus increasing the expression of senescence-associated genes downstream of KIR1. Collectively, our study elucidates that the RALF33-FER-PCRK2-KIR1 signaling pathway is responsible for regulating stigma senescence.",
+      "field": "science-advances",
+      "affiliation": "School of Life Sciences, Anhui Agricultural University, Hefei 230036, China."
+    },
+    {
       "title": "Water stress adaptive responses in plants require movement of ABA and abscisic aldehyde from vascular to target tissues",
       "journal": "Science Advances",
       "date": "2026-12-04",
@@ -31,6 +71,16 @@
       "abstract": "Vascular plants rapidly coordinate root and shoot responses to water stress. Abscisic acid (ABA) mediates these adaptations; however, it remains unclear which cells produce ABA, whether ABA synthesis shifts during stress, and whether ABA movement is required for its adaptive functions. Here, we map ABA biosynthesis at cellular resolution in Arabidopsis and report that water stress adaptive responses in roots and shoots require movement of ABA and its precursor abscisic aldehyde (AB-ald) from vascular tissues to target cells. We suggest that ABA accumulation arises from two parallel routes: (i) ABA synthesized in the vasculature via ABA2 and AB-ald oxidase 3 (AAO3) and then moving to guard cells and (ii) phloem-derived AB aldehyde being converted to ABA in the epidermis or bundle sheath by AAO1 and AAO2. Last, we predict that tightly packed cells beneath leaf veins facilitate efficient ABA delivery to guard cells, an anatomical arrangement that has enabled angiosperms to evolve the use of ABA to rapidly close stomata.",
       "field": "science-advances",
       "affiliation": "School of Plant Sciences and Food Security, Tel Aviv University, Tel Aviv 69978, Israel."
+    },
+    {
+      "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s",
+      "journal": "PNAS",
+      "date": "2026-12-04",
+      "doi": "10.1073/pnas.2628017123",
+      "url": "https://doi.org/10.1073/pnas.2628017123",
+      "abstract": "The model plant Arabidopsis thaliana has been a workhorse of plant biology since the 1950s, when the Columbia-0 (Col-0) accession was widely adopted by the research community as a reference genotype. Since then, Col-0 seeds have been shared among laboratories worldwide and propagated independently, creating a network of related laboratory lineages. Here, we sequenced the genomes and DNA methylomes of 78 Col-0 strains from laboratories and stock centers around the world to assess the genetic and epigenetic variation accumulated during this period and to reconstruct their propagation history from de novo variants. After quality filtering, we identified 1,415 single-nucleotide polymorphisms and 169,677 epimutations across 75 Col-0 lines and used these variants to generate SNP- and epimutation-based phylogenies. The two phylogenies showed highly concordant topologies, but the epimutation-based tree provided greater resolution of relationships among closely related lineages. Divergence-time estimates suggest that many lines have been propagated for approximately one generation per year over several decades, resulting in pairwise divergences of up to approximately 100 generations. We further identified 170 nonsynonymous substitutions and more than 200 candidate epialleles, some of which were associated with gene-expression differences among Col-0 clades and may therefore have functional consequences. Together, these findings show that Col-0 is best viewed as a collection of related laboratory lineages that have accumulated genetic, epigenetic, and transcriptional divergence through time, highlighting both the potential consequences for experimental reproducibility across laboratories and the functional relevance of small-effect mutations.",
+      "field": "pnas",
+      "affiliation": "Department of Genetics, University of Georgia"
     },
     {
       "title": "Southeast Asia must tackle the roots of haze",
@@ -81,66 +131,6 @@
       "abstract": "",
       "field": "nature-genetics",
       "affiliation": ""
-    },
-    {
-      "title": "Protein O-fucosylation mediated by SPINDLY regulates mucilage cellulose synthesis in Arabidopsis",
-      "journal": "Nature Communications",
-      "date": "2026-12-01",
-      "doi": "10.1038/s41467-026-79801-1",
-      "url": "https://doi.org/10.1038/s41467-026-79801-1",
-      "abstract": "Abstract Post-translational modifications are essential for regulating cellulose synthase (CESA) activity, yet how nucleocytosolic O -glycosylation controls cellulose synthesis remains unclear. Here we demonstrate that the O -fucosyltransferase SPINDLY (SPY) modulates cellulose deposition in the mucilage of Arabidopsis thaliana . Seeds of spy mutants exhibit diminished cellulose rays and disorganized cellulose microfibrils within their compact mucilage capsules, likely resulting from disrupted microtubule organization. We identified TONNEAU1 RECRUITING MOTIF 4 (TRM4) as a previously unrecognized interacting partner of SPY in the cytoplasm and at the plasma membrane. TRM4 undergoes O -fucosylation by SPY in planta at threonine168 and serine342, a modification abolished by a point mutation in the catalytic domain of SPY. Through O -fucosylation, SPY positively regulates TRM4 protein abundance by inhibiting its proteolysis, thereby enhancing the TRM4-CESA3 interaction that regulates mucilage cellulose synthesis. Furthermore, genetic evidence indicates that TRM4 functions downstream of SPY. Together, our findings reveal a role for SPY-mediated protein O -fucosylation in the regulation of cellulose synthesis in plants.",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "Quick on the uptake: How eavesdropping plants respond to herbivore-damaged neighbors",
-      "journal": "PNAS",
-      "date": "2026-11-30",
-      "doi": "10.1073/pnas.2636966123",
-      "url": "https://doi.org/10.1073/pnas.2636966123",
-      "abstract": "",
-      "field": "pnas",
-      "affiliation": "Department of Neurobiology and Behavior, Cornell University"
-    },
-    {
-      "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
-      "journal": "Nature Communications",
-      "date": "2026-11-30",
-      "doi": "10.1038/s41467-026-80003-y",
-      "url": "https://doi.org/10.1038/s41467-026-80003-y",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "Author Correction: A 14-3-3 modulator of seed weight and quality for unlocking the yield potential of soybean",
-      "journal": "Nature Communications",
-      "date": "2026-11-30",
-      "doi": "10.1038/s41467-026-79997-2",
-      "url": "https://doi.org/10.1038/s41467-026-79997-2",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "Jasmonate signaling regulates rice inflorescence branching through the OsJAZ1-DST-OsCKX2 regulatory module",
-      "journal": "The Plant Cell",
-      "date": "2026-11-30",
-      "doi": "10.1093/plcell/koag370",
-      "url": "https://doi.org/10.1093/plcell/koag370",
-      "abstract": "Abstract Inflorescence branching is a key determinant of crop yield, yet the molecular mechanisms linking jasmonate (JA) signaling to this trait remain poorly understood. Here, we report that JA regulates rice inflorescence branching by modulating inflorescence and branching meristem activity and cytokinin (CK) homeostasis. JA-deficient and JA-insensitive mutants produced more secondary branches and spikelets, whereas OsCOI1Apro:OsCOI1A-GFP lines produced fewer. JA levels were lower in inflorescence and branch meristems than in spikelet meristems. Low JA levels promoted accumulation of the JA signaling repressor OsJAZ1, which interacted with the zinc finger transcription factor DROUGHT AND SALT TOLERANCE (DST) and repressed DST-mediated activation of the CK catabolic gene CYTOKININ OXIDASE 2 (OsCKX2), thereby modulating CK homeostasis. JA signaling also influenced CK profiles and flower numbers in Arabidopsis. Together, these findings identify a JA-CK regulatory pathway controlling rice inflorescence branching and provide a mechanistic framework for improving grain yield.",
-      "field": "the-plant-cell",
-      "affiliation": "Joint International Research Laboratory of Metabolic & Developmental Sciences, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University , Shanghai 200240 ,"
-    },
-    {
-      "title": "Monarch butterfly Na + /K + -ATPase substitutions match plant chemical defense of their dominant milkweed host species",
-      "journal": "PNAS",
-      "date": "2026-11-30",
-      "doi": "10.1073/pnas.2621346123",
-      "url": "https://doi.org/10.1073/pnas.2621346123",
-      "abstract": "Convergent evolution at the same molecular positions is often interpreted as evidence of predictable adaptation, yet whether alternative substitutions at these conserved sites indicate local adaptation remains unresolved. Many insect lineages feeding on milkweeds have independently evolved substitutions at the same three amino acid positions in their Na + /K + -ATPases, providing resistance to milkweeds’ toxic cardenolides. Here we investigate whether the monarch butterfly’s particular substitutions (111V, 119S, 122H) reflect specific adaptation to their dominant host plants. We found that the monarch’s amino acid substitutions conferred stronger enzymatic resistance to the chemical defense of their four dominant milkweed hosts relative to minor hosts. Genome-edited Drosophila with VSH also showed rescued survival and growth on diets spiked with extracts of the dominant, but not minor, milkweed hosts. Minor milkweed hosts inhibited sensitive and resistant enzymes equally and decreased organismal performance of sensitive and resistant fly lines equally. The in vitro and in vivo advantage on dominant hosts was explained by cardenolide composition, not by cardenolide concentration or uptake into the body. Both fly lines showed low levels of toxin sequestration, accumulating cardenolides proportional to their concentration in diverse milkweed-spiked diets. In sum, the monarch’s resistance substitutions closely match the defense chemistry of their dominant milkweed hosts, without altering toxin sequestration. Together, cardenolides and other specialized metabolites in host plants have likely created a selective environment that has shaped the specific substitutions in Na + /K + -ATPases across specialized herbivores. Alternative substitutions at convergent positions may allow fine-tuning of molecular adaptation to the ecological agents of natural selection.",
-      "field": "pnas",
-      "affiliation": "Department of Ecology and Evolutionary Biology, Cornell University"
     }
   ]
 }
