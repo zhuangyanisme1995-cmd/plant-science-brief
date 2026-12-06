@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2026-12-05T12:53:01.543Z",
+  "generatedAt": "2026-12-06T12:50:41.046Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "A new pathway for starch polysaccharide crystallisation in Chromera velia",
+      "journal": "The Plant Cell",
+      "date": "2026-12-06",
+      "doi": "10.1093/plcell/koag373",
+      "url": "https://doi.org/10.1093/plcell/koag373",
+      "abstract": "Abstract Energy generation and storage are essential features of life. Whereas most eukaryotic and prokaryotic cells store energy in glucose as soluble glycogen particles, green plants and algae, as well as red algae, glaucophytes, cryptophytes and alveolate protists and a few bacteria, store glucose as insoluble semicrystalline starch granules. Many starch synthesising organisms use the prokaryotic debranching enzyme isoamylase during synthesis to selectively hydrolyze the α-1,6 linkages of glycogen-like intermediates that prevent crystallization and insolublilization. In the absence of isoamylase, cells typically switch to glycogen metabolism. In most alveolate and cryptophyte protists, however, starch accumulates without isoamylase. How this happens is unknown. Here we used somatic cell genetics to isolate mutant strains of the alveolate Chromera velia defective in starch biosynthesis. Our results indicate the presence of a new isoamylase-independent mechanism for starch granule aggregation in this alga, one that relies solely on eukaryotic glycogen metabolism enzymes.",
+      "field": "the-plant-cell",
+      "affiliation": "Université de Lille, CNRS, UMR 8576-UGSF-Unité de Glycobiologie Structurale et Fonctionnelle , Lille ,"
+    },
+    {
+      "title": "From Pathway Feedback to Cross-Pathway Regulation: Emerging Roles of Plant Specialized Metabolites",
+      "journal": "The Plant Cell",
+      "date": "2026-12-05",
+      "doi": "10.1093/plcell/koag381",
+      "url": "https://doi.org/10.1093/plcell/koag381",
+      "abstract": "Abstract Plant specialized metabolites are crucial for plant survival, development, and adaptation, and they are also widely used in agriculture and the food and cosmetic industries. Harnessing their full potential requires a deeper understanding not only of their biosynthesis but also of the mechanisms that coordinate and regulate metabolic pathways. Although substantial progress has been made in defining the regulation of specialized metabolism, growing evidence indicates that specialized metabolites themselves, including pathway intermediates and end products, can function as regulatory metabolites. These metabolites can provide feedback control over their own biosynthetic pathways or influence distinct metabolic and signaling processes through mechanisms operating at multiple levels, including transcriptional regulation, with possibilities for post-transcriptional control. In this Perspective, we discuss emerging examples of metabolite-mediated regulation in plant specialized metabolism, including aldoxime-mediated repression of phenylpropanoid biosynthesis, glucosinolate-dependent modulation of growth signaling and intercellular trafficking, and flavonol-associated regulation of lipid biosynthesis and auxin transport. Together, these examples support that specialized metabolites can establish regulatory connections between otherwise distinct metabolic and signaling pathways, extending their regulatory functions beyond feedback control of their own biosynthesis. We also highlight the conceptual and technical challenges involved in elucidating these metabolic interactions and discuss how a deeper understanding of such connections could enable more precise and predictable engineering of plant metabolism.",
+      "field": "the-plant-cell",
+      "affiliation": "Plant Molecular and Cellular Biology Graduate Program, University of Florida , Gainesville, FL, USA, 32611"
+    },
+    {
+      "title": "Loss-of-function of two MADS-box genes impairs both morphology and functionality of Chinese lantern in Physalis",
+      "journal": "The Plant Cell",
+      "date": "2026-12-05",
+      "doi": "10.1093/plcell/koag380",
+      "url": "https://doi.org/10.1093/plcell/koag380",
+      "abstract": "Abstract Understanding the evolutionary development of morphological novelty is fundamental to elucidating the origins of biodiversity. Unlike most solanaceous species, the floral calyx of Physalis species undergoes rapid post-fertilization enlargement to encapsulate the developing berry. The resultant morphological novelty is termed inflated calyx syndrome (ICS), also called the ‘Chinese lantern’. However, the genetic mechanisms governing ICS development remain largely unknown. Here, we report a Physalis floridana SEPALLATA-like MADS-box gene (PfMADS1) as the causal gene underlying the M0962 mutant that displays overall normal floral structure but exhibits leaf-like sepals, increased floral organ number, and a significantly reduced, malformed ICS. We also generate loss-of-function mutants of MPF3 (mpf3), and their floral and post-floral defects closely recapitulate those of pfmads1 and M0962. In contrast, the morphological defects of pfmads1mpf3 double mutants are markedly enhanced with irregular sepal separation, thereby resulting in a complete failure to form a Chinese lantern. Remarkably, PfMADS1 and MPF3 coordinately regulate the expression of photosynthesis-related genes and modulate photosynthetic capacity of both floral calyx and ICS. Relative to Physalis, the orthologous MADS-box genes in Solanum appear to retain conserved functions in calyx organ identity specification; however, they are not co-opted for ICS formation. Taken together, PfMADS1 and MPF3 play partially redundant roles in specifying sepal organ identity and are indispensable for ICS formation in P. floridana, thus shedding light on the evolutionary development of ICS within the Solanaceae.",
+      "field": "the-plant-cell",
+      "affiliation": "State Key Laboratory of Plant Diversity and Specialty Crops, Institute of Botany, Chinese Academy of Sciences , Beijing 100093 ,"
+    },
+    {
+      "title": "Mature plant chloroplasts can form gyroid cubic membranes",
+      "journal": "Nature Communications",
+      "date": "2026-12-05",
+      "doi": "10.1038/s41467-026-80461-4",
+      "url": "https://doi.org/10.1038/s41467-026-80461-4",
+      "abstract": "Abstract Across kingdoms, cells fold their membranes into precise shapes closely linked to their functions. In mature land-plant chloroplasts, the photosynthetic membranes have been viewed as strictly lamellar, and it is unknown whether they can take on a different structure while remaining functional. Here, we show that mature Arabidopsis thaliana chloroplasts can transform this network into a gyroid-type cubic membrane, which we call the gyrobody. The gyrobody can form reversibly during the night and preserves photosystem II photochemistry. We show that a decrease in stromal-side thylakoid surface charge, associated with substantially lower protein phosphorylation, together with a relative increase in the curvature-inducing lipid monogalactosyldiacylglycerol, is required for the lamellar-to-gyroid transition, and neither change alone appears sufficient. This shows that the mature plant thylakoid network is not locked into its lamellar form and exhibits unexpected architectural flexibility.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
       "journal": "Nature Communications",
@@ -120,16 +160,6 @@
       "url": "https://doi.org/10.1016/j.cell.2026.11.005",
       "abstract": "",
       "field": "cell",
-      "affiliation": ""
-    },
-    {
-      "title": "Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
-      "journal": "Nature Genetics",
-      "date": "2026-12-01",
-      "doi": "10.1038/s41588-026-02847-w",
-      "url": "https://doi.org/10.1038/s41588-026-02847-w",
-      "abstract": "",
-      "field": "nature-genetics",
       "affiliation": ""
     }
   ]
