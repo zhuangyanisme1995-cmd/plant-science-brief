@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-06T12:50:41.046Z",
+  "generatedAt": "2026-12-07T14:36:38.805Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants",
+      "journal": "Nature Communications",
+      "date": "2026-12-07",
+      "doi": "10.1038/s41467-026-80290-5",
+      "url": "https://doi.org/10.1038/s41467-026-80290-5",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality",
+      "journal": "Nature Communications",
+      "date": "2026-12-07",
+      "doi": "10.1038/s41467-026-79851-5",
+      "url": "https://doi.org/10.1038/s41467-026-79851-5",
+      "abstract": "Abstract During storage, rice is susceptible to lipid oxidation, flavor deterioration, and nutritional component loss, which lead to compromised storage quality. This issue has emerged as a key constraint on rice preservation and circulation and poses a broader challenge to global food security. Rice storage quality is commonly evaluated using free fatty acid (FFA) content in brown rice. Here, we identify SEQ6 as a key gene governing FFA content. SEQ6 encodes β-ketoacyl-CoA synthase (KCS), and a CACC-to-TGAA polymorphism in its promoter remodels the global VLCFA pool in rice grains, influencing overall lipid dynamics and hydrolysis, and ultimately determining storage quality. The transcription factor OsNF‑YB1 represses SEQ6 expression, with a stronger repressive effect on SEQ6 GT2 than on SEQ6 GT1 . SEQ6 also modulates eating quality by regulating the formation of starch-lipid complexes, which in turn alter starch gelatinization properties, thermal stability, and rheological properties. Since the storage-favorable haplotype has not been fixed in japonica varieties, genome editing targeting SEQ6 holds great potential to simultaneously improve rice storage and eating quality.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "A new pathway for starch polysaccharide crystallisation in Chromera velia",
       "journal": "The Plant Cell",
