@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-08T15:07:43.731Z",
+  "generatedAt": "2026-12-09T17:35:36.422Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "The contribution of animal pollinators to world crops",
+      "journal": "Nature",
+      "date": "2026-12-09",
+      "doi": "10.1038/s41586-026-11389-4",
+      "url": "https://doi.org/10.1038/s41586-026-11389-4",
+      "abstract": "Abstract Pollinator-dependent crops are expanding worldwide 1 , while many stressors contribute to declines in pollinator populations 2 . This growing reliance on pollination services, coupled with shrinking pollinator populations, underscores a critical intersection between environmental conservation and food security in the Anthropocene. Whereas much of the research on pollinator contribution has focused on globally produced crops like coffee and apples 3,4 , overlooked regional crops, such as açaí or niger seed, also provide invaluable nutritional, economic and climate resilience benefits to local communities 5,6 . Here we present a meta-analysis with data from 893 studies across 80 countries to examine the contribution of animal pollination to yield and quality in 436 crops (182 global, 254 regional). We assess the contribution of 55 managed pollinator species and document 1,041 flower-visiting taxa. We found that nearly 90% of crops benefit from animal pollination in terms of yield or quality, with pollinators being responsible for 13.4% of the total annual crop production worldwide. The absence of pollinators reduces crop yield by 55% and quality by 30% on average across all crops. Notably, regional crops benefit more from animal pollination than global crops. Our findings reveal that the reliance of agriculture on animal pollination is significantly greater than previously estimated 1,7 , underscoring the critical role of diverse pollinator communities in sustaining crop production across various scales and ensuring food security and resilience worldwide.",
+      "field": "nature",
+      "affiliation": ""
+    },
+    {
+      "title": "Multiple routes to red-shifted chlorophyll d-based photosynthesis",
+      "journal": "Nature Communications",
+      "date": "2026-12-09",
+      "doi": "10.1038/s41467-026-80215-2",
+      "url": "https://doi.org/10.1038/s41467-026-80215-2",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "The power of a good network: Insight into maintenance of endoplasmic reticulum homeostasis in rice by OsKish",
       "journal": "The Plant Cell",
@@ -11,6 +31,16 @@
       "abstract": "",
       "field": "the-plant-cell",
       "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists ,"
+    },
+    {
+      "title": "PRISM: A conserved transcription factor module diversifies plant phytoalexin metabolism",
+      "journal": "PNAS",
+      "date": "2026-12-08",
+      "doi": "10.1073/pnas.2609981123",
+      "url": "https://doi.org/10.1073/pnas.2609981123",
+      "abstract": "Plants synthesize structurally diverse phytoalexins through both conserved and lineage-specific biosynthetic pathways, yet all are activated by signaling initiated by pathogen-associated molecular patterns. How a single immune input generates divergent metabolic outputs across plant lineages remains unknown. Here, we combine comparative transcriptomics, protein–protein and protein–DNA interaction mapping, motif-level dissection, and functional genetics in soybean and Arabidopsis to reveal a conserved cross-species transcription factor (TF) module that integrates immune signaling with lineage-specific metabolic specialization. We identify Phytoalexin Regulators Integrating Species-specific Metabolism (PRISM), a transcription factor module composed of WRKY33-, MYB15-, ANAC042-, ERF1-, ERF2-, WRKY72-, and JAV1-type regulators that are coinduced with diverse phytoalexin pathways. PRISM genes are likewise coordinately induced during infection of Arabidopsis by Botrytis cinerea and soybean by Phytophthora sojae , demonstrating that the module is activated during authentic host–pathogen interactions. Surprisingly, WRKY33, previously considered a lineage-specific regulator of indolic phytoalexins, also activates monolignols and scopoletin in Arabidopsis and glyceollins in soybean. PRISM converts common immune signals into lineage-specific phytoalexin outputs through combinatorial TF interactions and promoter-class–specific regulation. We identify two conserved motifs, the MYB-family SG2-2 helix and the WRKY33-family KEEP tail, that form a lineage-spanning interaction interface required for activation of glyceollin, camalexin, and scopoletin biosynthesis. These motifs are dispensable for regulating conserved monolignol genes, revealing how ancestral immune-regulatory functions were coopted to control species-specific chemical defenses. We trace the evolutionary origin of this interaction interface to early vascular plants. Together, these findings reveal a conserved transcriptional framework that diversifies lineage-specific plant chemical defenses.",
+      "field": "pnas",
+      "affiliation": "Department of Biology, York University"
     },
     {
       "title": "Staying green in the heat: A ubiquitin–histone deacetylation link controls banana peel degreening",
@@ -143,16 +173,6 @@
       "affiliation": "Department of Earth and Planetary Science, University of California, Berkeley, CA 94720, USA."
     },
     {
-      "title": "Enhancing rice nitrogen-use efficiency through OsMADS2-mediated hormonal cross-talk",
-      "journal": "Science Advances",
-      "date": "2026-12-04",
-      "doi": "10.1126/sciadv.aeh1492",
-      "url": "https://doi.org/10.1126/sciadv.aeh1492",
-      "abstract": "Excessive nitrogen (N) fertilizer application underpins the high productivity of modern semi-dwarf Green Revolution crop varieties but is not economically or environmentally sustainable. Plant hormones including gibberellin (GA) and auxin have been shown to regulate N metabolism, but how these hormonal pathways interact to coordinate this regulation remains elusive. Here, we identify the MADS-box transcription factor OsMADS2 as a key positive regulator of N metabolism and yield, whose allelic variation contributes to the difference in N-use efficiency (NUE) exhibited by indica and japonica rice subspecies. Mechanistically, OsMADS2 forms a functional heterodimer with OsMADS16 that up-regulates N-metabolism genes and auxin biosynthetic genes. The rice DELLA protein, SLR1, disrupts OsMADS2-OsMADS16 formation, which is counteracted by GA. Last, introgression of an elite indica OsMADS2 haplotype into a japonica background enhances NUE and grain yield. Our findings uncover OsMADS2 as a mediator of GA-auxin cross-talk that coordinates growth, N metabolism, and yield, providing a molecular target for breeding high-yielding rice with reduced fertilizer inputs.",
-      "field": "science-advances",
-      "affiliation": "State Key Laboratory of Crop Genetics &amp; Germplasm Enhancement and Utilization, Nanjing Agricultural University, Nanjing 211800, China."
-    },
-    {
       "title": "Insight into stigma longevity: The impact of FERONIA-mediated signaling on papilla cell senescence",
       "journal": "Science Advances",
       "date": "2026-12-04",
@@ -161,6 +181,16 @@
       "abstract": "In flowering plants, stigmatic papillae serve as the primary interface for pollination. However, senescence substantially affects the life span of papillae, thereby influencing the effective pollination period, which is closely associated with fertilization and seed set. Here, we reveal that the receptor-like kinase FERONIA (FER) can recognize the peptide rapid alkalinization factor 33 (RALF33), which triggers the phosphorylation and subsequent degradation of the cytoplasmic kinase pattern–triggered immunity compromised RLCK2 (PCRK2), thereby inhibiting stigma senescence in Arabidopsis thaliana . In addition, PCRK2 can enhance the transcription factor KIRA1 (KIR1) via phosphorylation, a key promoter of stigma senescence, thus increasing the expression of senescence-associated genes downstream of KIR1. Collectively, our study elucidates that the RALF33-FER-PCRK2-KIR1 signaling pathway is responsible for regulating stigma senescence.",
       "field": "science-advances",
       "affiliation": "School of Life Sciences, Anhui Agricultural University, Hefei 230036, China."
+    },
+    {
+      "title": "Enhancing rice nitrogen-use efficiency through OsMADS2-mediated hormonal cross-talk",
+      "journal": "Science Advances",
+      "date": "2026-12-04",
+      "doi": "10.1126/sciadv.aeh1492",
+      "url": "https://doi.org/10.1126/sciadv.aeh1492",
+      "abstract": "Excessive nitrogen (N) fertilizer application underpins the high productivity of modern semi-dwarf Green Revolution crop varieties but is not economically or environmentally sustainable. Plant hormones including gibberellin (GA) and auxin have been shown to regulate N metabolism, but how these hormonal pathways interact to coordinate this regulation remains elusive. Here, we identify the MADS-box transcription factor OsMADS2 as a key positive regulator of N metabolism and yield, whose allelic variation contributes to the difference in N-use efficiency (NUE) exhibited by indica and japonica rice subspecies. Mechanistically, OsMADS2 forms a functional heterodimer with OsMADS16 that up-regulates N-metabolism genes and auxin biosynthetic genes. The rice DELLA protein, SLR1, disrupts OsMADS2-OsMADS16 formation, which is counteracted by GA. Last, introgression of an elite indica OsMADS2 haplotype into a japonica background enhances NUE and grain yield. Our findings uncover OsMADS2 as a mediator of GA-auxin cross-talk that coordinates growth, N metabolism, and yield, providing a molecular target for breeding high-yielding rice with reduced fertilizer inputs.",
+      "field": "science-advances",
+      "affiliation": "State Key Laboratory of Crop Genetics &amp; Germplasm Enhancement and Utilization, Nanjing Agricultural University, Nanjing 211800, China."
     },
     {
       "title": "Water stress adaptive responses in plants require movement of ABA and abscisic aldehyde from vascular to target tissues",
@@ -181,36 +211,6 @@
       "abstract": "The model plant Arabidopsis thaliana has been a workhorse of plant biology since the 1950s, when the Columbia-0 (Col-0) accession was widely adopted by the research community as a reference genotype. Since then, Col-0 seeds have been shared among laboratories worldwide and propagated independently, creating a network of related laboratory lineages. Here, we sequenced the genomes and DNA methylomes of 78 Col-0 strains from laboratories and stock centers around the world to assess the genetic and epigenetic variation accumulated during this period and to reconstruct their propagation history from de novo variants. After quality filtering, we identified 1,415 single-nucleotide polymorphisms and 169,677 epimutations across 75 Col-0 lines and used these variants to generate SNP- and epimutation-based phylogenies. The two phylogenies showed highly concordant topologies, but the epimutation-based tree provided greater resolution of relationships among closely related lineages. Divergence-time estimates suggest that many lines have been propagated for approximately one generation per year over several decades, resulting in pairwise divergences of up to approximately 100 generations. We further identified 170 nonsynonymous substitutions and more than 200 candidate epialleles, some of which were associated with gene-expression differences among Col-0 clades and may therefore have functional consequences. Together, these findings show that Col-0 is best viewed as a collection of related laboratory lineages that have accumulated genetic, epigenetic, and transcriptional divergence through time, highlighting both the potential consequences for experimental reproducibility across laboratories and the functional relevance of small-effect mutations.",
       "field": "pnas",
       "affiliation": "Department of Genetics, University of Georgia"
-    },
-    {
-      "title": "Southeast Asia must tackle the roots of haze",
-      "journal": "Science",
-      "date": "2026-12-03",
-      "doi": "10.1126/science.aen5612",
-      "url": "https://doi.org/10.1126/science.aen5612",
-      "abstract": "",
-      "field": "science",
-      "affiliation": "Asian School of the Environment, Nanyang Technological University, Singapore City, Singapore."
-    },
-    {
-      "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
-      "journal": "Nature Genetics",
-      "date": "2026-12-03",
-      "doi": "10.1038/s41588-026-02850-1",
-      "url": "https://doi.org/10.1038/s41588-026-02850-1",
-      "abstract": "Abstract Wild ancestors of crops are a rich source of novel diversity, safeguarding food production against emerging pathogen threats. Here we used whole-genome sequencing, mutagenesis and transgenic complementation to map and characterize the wheat stem rust resistance genes Sr39 and Sr32 derived from Aegilops speltoides , a wild wheat ancestor. These genes ( PKCL1 ) encode allelic variants of an ancient kinase protein fusion involving a CBP60-like transcription factor domain, with kinase activity being essential for resistance. PKCL1 confers broad-spectrum resistance to multiple stem rust isolates. Microscopy revealed nuclear accumulation of PKCL1 following infection, consistent with the presence of nuclear localization signals. Transcriptome and phytohormone analyses of infected wild-type and pkcl1 mutant plants link PKCL1 -mediated responses to salicylic acid-dependent pathways. Our study expands the range of plant immunity factors capable of conferring broad-spectrum resistance to include a kinase–transcription factor fusion and identifies PKCL1 as a target for engineering disease-resistant crops through breeding and biotechnology.",
-      "field": "nature-genetics",
-      "affiliation": ""
-    },
-    {
-      "title": "Species introduction is reshaping global biogeographical regions of plants",
-      "journal": "PNAS",
-      "date": "2026-12-02",
-      "doi": "10.1073/pnas.2601370123",
-      "url": "https://doi.org/10.1073/pnas.2601370123",
-      "abstract": "Biogeographical regions reflect differences in biotic composition resulting from geological-scale isolation and biogeographical processes, but how non-native species have altered these biogeographical patterns remains unclear. Using global distribution data of 279,441 native and 10,067 non-native seed plant species, we analyzed the reorganization of biogeographical regions driven by plant introduction. We show that species introductions are reshaping plant biogeography, leading to the loss of naturally distinct floristic realms and subrealms and to the erosion of historic biogeographical patterns. Due to the impact of non-native species, geographic proximity and dispersal barriers are less important in structuring floristic regions, particularly as trade-facilitated species exchange drives floristic homogenization. In contrast, environmental factors, especially major climatic gradients such as those between tropical and temperate regions, remain critical. Our findings reveal that biogeographical distinctness is rapidly eroding in the Anthropocene, leading to the emergence of new plant biogeographical patterns.",
-      "field": "pnas",
-      "affiliation": "German Centre for Integrative Biodiversity Research Halle-Jena-Leipzig—iDiv e. V."
     }
   ]
 }
