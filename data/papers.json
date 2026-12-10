@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-09T17:35:36.422Z",
+  "generatedAt": "2026-12-10T19:10:20.836Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "An evolutionarily conserved genetic program patterns root ground tissue across angiosperms",
+      "journal": "Science Advances",
+      "date": "2026-12-11",
+      "doi": "10.1126/sciadv.aeh5091",
+      "url": "https://doi.org/10.1126/sciadv.aeh5091",
+      "abstract": "Understanding how evolution generates diverse anatomical patterns is a central question in biology. The plant root cortex provides an ideal model for addressing this question because its organization varies widely among species, facilitating adaptation to distinct ecological niches and contributing substantially to the evolutionary success of land plants. Here, we show that, in plants with multiple cortex layers, the hormone cytokinin promotes cortex multiplicity by cooperating with the transcription factor SHORTROOT (SHR) to reinforce expression of the cyclin gene CYCD6;1 . This regulatory circuit is absent in Arabidopsis , which forms a single cortex layer; however, its reintroduction increases the cortex layer number. Our findings identify the cytokinin- CYCD6;1 module as a core developmental mechanism underlying anatomical diversification during evolution.",
+      "field": "science-advances",
+      "affiliation": "Department of Biology and Biotechnology “Charles Darwin”, Sapienza University of Rome, via dei Sardi, 70, 00185 Rome, Italy."
+    },
+    {
+      "title": "Mechanical remodeling of the cellulose network controls growth direction in plant cells",
+      "journal": "Science Advances",
+      "date": "2026-12-11",
+      "doi": "10.1126/sciadv.aei4655",
+      "url": "https://doi.org/10.1126/sciadv.aei4655",
+      "abstract": "Cell elongation is a widespread process in living systems and is essential for shaping tissues, organs, and whole organisms. In plants, prevailing models propose that cell elongation requires microtubule-guided cellulose synthesis to produce unidirectionally oriented cellulose microfibrils forcing growth in one direction only. Using a single-cell system to observe the onset of elongation, we found that cellulose is synthesized as a reticulated network and not as oriented arrays. During growth, this network ruptures at its weakest point, causing circumferential stretching that reorients existing cellulose fibers to perpendicular orientation and hence, stabilizes the emerging elongation axis. Microtubules showed no detectable global alignment during this transition, although microtubule perturbation altered cellulose-network architecture. We thus identify a mechanical feedback mechanism of cellulose fiber reorientation that is independent of cellulose synthesis and microtubule orientation, challenging existing growth models.",
+      "field": "science-advances",
+      "affiliation": "The Mechanobiology Laboratory, Department of Plant Molecular Biology, University of Lausanne, Lausanne CH-1015, Switzerland."
+    },
+    {
+      "title": "Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth",
+      "journal": "Science",
+      "date": "2026-12-10",
+      "doi": "10.1126/science.aei9115",
+      "url": "https://doi.org/10.1126/science.aei9115",
+      "abstract": "In plants, trehalose 6-phosphate (T6P) signals sucrose availability and promotes growth by inhibiting SUCROSE NON-FERMENTING 1 (SNF1)-RELATED PROTEIN KINASE 1 (SnRK1) through poorly understood mechanisms. Here, we identify catalytically inactive class II T6P synthases (TPS-II) as T6P sensors mediating SnRK1 inhibition. In Arabidopsis thaliana , loss of TPS5/6/7 severely compromised growth, particularly in roots, with metabolic signatures indicative of T6P insensitivity and defective sucrose utilization. SnRK1 knockdown largely rescued growth, implicating SnRK1 misregulation in the mutant phenotype. T6P binds TPS-II proteins, promoting their interaction with SnRK1 and inhibiting kinase activity. Cross-linking mass spectrometry and structural modelling revealed the conformational changes underlying this inhibition. Together, our results establish TPS-II proteins as T6P sensors that couple sucrose availability to SnRK1 inhibition, thereby promoting anabolism and growth.",
+      "field": "science",
+      "affiliation": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa, Oeiras, Portugal."
+    },
+    {
+      "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
+      "journal": "PNAS",
+      "date": "2026-12-10",
+      "doi": "10.1073/pnas.2630328123",
+      "url": "https://doi.org/10.1073/pnas.2630328123",
+      "abstract": "Feeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO 2 e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification.",
+      "field": "pnas",
+      "affiliation": "National Key Laboratory of Crop Genetic Improvement, Hubei Hongshan Laboratory, Key Laboratory of Crop Ecophysiology and Farming System in the Middle Reaches of the Yangtze River, Ministry of Agriculture and Rural Affairs of the People‘s Republic of China, Laboratory for Intelligent Food Security Governance, College of Plant Science and Technology, Huazhong Agricultural University"
+    },
+    {
+      "title": "Structural basis of CO 2 /HCO 3 − perception by plant protein kinase heterodimer",
+      "journal": "Science",
+      "date": "2026-12-10",
+      "doi": "10.1126/science.aei5238",
+      "url": "https://doi.org/10.1126/science.aei5238",
+      "abstract": "Stomatal movements balance photosynthesis and water loss in plants. CO 2 elevation induces binding of Arabidopsis MAP kinases to the Raf-like kinase HT1, suggesting a role in stomatal CO 2 -sensing. Here we report a cryo-EM structure of the MPK4-HT1 complex under elevated CO 2 /HCO 3 − . The unique face-to-back kinase dimer architecture, with the HT1 catalytic domain projecting outward, suggests CO 2 -dependent conformational inhibition of HT1 kinase. An HT1 tyrosine and MPK4 activation-loop residues surround interfacial density consistent with bicarbonate. Computational analyses supported preferential bicarbonate binding that stabilizes the electrostatic network. Mutations at the putative bicarbonate-binding interface impaired CO 2 -induced kinase dimerization and stomatal closure. These findings identify a structural basis for CO 2 /HCO 3 − co-sensing by HT1 and MPK4 and suggest a mechanism by which CO 2 elevation regulates protein kinase activity.",
+      "field": "science",
+      "affiliation": "Laboratory for Protein Functional and Structural Biology, RIKEN Center for Integrative Medical Sciences; Yokohama, Kanagawa, Japan."
+    },
     {
       "title": "The contribution of animal pollinators to world crops",
       "journal": "Nature",
@@ -21,6 +71,36 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
+    },
+    {
+      "title": "A conserved type III effector protein modulates pathogen-associated organ abscission in apple and Arabidopsis",
+      "journal": "PNAS",
+      "date": "2026-12-09",
+      "doi": "10.1073/pnas.2614794123",
+      "url": "https://doi.org/10.1073/pnas.2614794123",
+      "abstract": "Successful infection requires bacterial pathogens to maintain access to host tissues, yet plants can limit disease by shedding infected organs through abscission. Whether pathogens actively modulate this response has remained unclear. Here, we show that bacterial type III effectors (T3Es) manipulate pathogen-associated abscission in apple and Arabidopsis . In apple, infection by Erwinia amylovora prevented flower abscission under both field and controlled conditions, whereas deletion of hopPtoC Ea triggered premature shedding, enhanced host defense responses, and increased expression of candidate IDA / IDA-like and ADPG1/2-like abscission-pathway genes. The related Pseudomonas syringae T3E HopC1 functionally substituted for HopPtoC Ea in apple and, together with HopPtoC Ea , delayed pathogen-induced cauline leaf abscission in Arabidopsis . In Arabidopsis , these effectors delayed induction of ADPG2 , a downstream cell-wall remodeling gene, without broadly suppressing transcript accumulation of upstream IDA / IDL or HAE/HSL2 pathway components. Expression of either T3E in P. syringae also enhanced bacterial proliferation in Arabidopsis , supporting organ shedding as an antibacterial defense. In addition, two independent AtGALK2 T-DNA insertion mutants showed strongly reduced pathogen-induced cauline leaf abscission, identifying AtGALK2 as a host component required for full activation of this defense response. Together, these findings show that bacterial T3Es can modulate conserved abscission-associated pathways to delay organ shedding and promote disease.",
+      "field": "pnas",
+      "affiliation": "Department of Plant, Soil and Microbial Sciences, Michigan State University"
+    },
+    {
+      "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
+      "journal": "PNAS",
+      "date": "2026-12-09",
+      "doi": "10.1073/pnas.2632785123",
+      "url": "https://doi.org/10.1073/pnas.2632785123",
+      "abstract": "Virus-derived circular RNAs have emerged as important regulatory molecules in animal viral systems, yet their roles in plant–virus interactions remain largely unexplored. Here, we comprehensively profiled both host- and virus-derived circRNAs during rice stripe mosaic virus (RSMV) infection in rice. CircRNA sequencing revealed substantial changes in host circRNA expression in response to RSMV infection. Notably, we identified a highly abundant RSMV-derived circRNA, RSMV-circL(+)125, which exhibits RNase R resistance, cytoplasmic localization, and progressive accumulation during infection. Functional analysis using an RSMV antigenomic minireplicon system in Nicotiana benthamiana indicated that RSMV-circL(+)125 promotes minireplicon RNA accumulation. Consistently, transgenic overexpression of RSMV-circL(+)125 in rice increased RSMV accumulation and was associated with attenuation of hormone-mediated responses. To our knowledge, this study provides the functional evidence for a plant virus–derived circRNA that promotes viral accumulation and is associated with attenuation of hormone-mediated responses. These findings reveal a previously unrecognized role for viral circRNAs in plant–virus interactions and identify a potential molecular target for antiviral crop protection.",
+      "field": "pnas",
+      "affiliation": "College of Plant Protection, South China Agricultural University"
+    },
+    {
+      "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
+      "journal": "PNAS",
+      "date": "2026-12-09",
+      "doi": "10.1073/pnas.2627256123",
+      "url": "https://doi.org/10.1073/pnas.2627256123",
+      "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5′UTR of a green fluorescence protein ( gfp ) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
+      "field": "pnas",
+      "affiliation": "School of Life Sciences, Hubei Hongshan Laboratory, Hubei University"
     },
     {
       "title": "The power of a good network: Insight into maintenance of endoplasmic reticulum homeostasis in rice by OsKish",
@@ -141,76 +221,6 @@
       "abstract": "Abstract Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies. We found that, on average, increasing plant diversity benefited natural enemies by 51.1%, reduced herbivore performance by 16.0%, and boosted crop production by 25.7% when compared with monocultures. These effects were common to herbaceous, woody, food and cash crops. They were also seen in response to different plant diversification strategies, including intercropping, cover cropping, and sown field margins. Using mediation analysis of bi-trophic interactions, we show that plant diversity indirectly promoted crop performance via reduced herbivore pressure, while analysis of tri-trophic interactions showed a direct positive effect on crop performance and enhancement of natural enemy populations. This synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global biodiversity-based farming systems.",
       "field": "nature-communications",
       "affiliation": ""
-    },
-    {
-      "title": "SIZ1-mediated SUMOylation of LEC2 enhances seed filling by JMJ30-dependent transcriptional activation in Arabidopsis",
-      "journal": "The Plant Cell",
-      "date": "2026-12-04",
-      "doi": "10.1093/plcell/koag379",
-      "url": "https://doi.org/10.1093/plcell/koag379",
-      "abstract": "Abstract Seed filling is a critical developmental phase during which embryos accumulate storage reserves. However, how post-translational regulation of transcription factors is coordinated with chromatin remodeling during this process remains poorly understood. Here, we show that the SUMO E3 ligase SAP AND MIZ1 DOMAIN-CONTAINING LIGASE1 (SIZ1) promotes SUMOylation of the seed regulator LEAFY COTYLEDON2 (LEC2), thereby enhancing its transcriptional activity and interaction with the histone demethylase JMJ30. JMJ30 associates with LEC2 target promoters and, in a manner dependent on its catalytic activity, reduces H3K27me3 and H3K9me3 enrichment and promotes a nucleosome-depleted chromatin state, thereby facilitating activation of genes involved in fatty acid biosynthesis and seed storage protein accumulation. Loss of LEC2 SUMOylation or JMJ30 function compromises target gene activation and seed reserve accumulation. Genetic analyses further show that LEC2 overexpression substantially rescues the seed-filling defects of jmj30 mutants, whereas JMJ30 overexpression does not rescue lec2 mutants, supporting a genetic hierarchy in which JMJ30 acts downstream of LEC2 and primarily facilitates LEC2-dependent seed filling. In addition, SIZ1-mediated SUMOylation regulates LEC2 protein stability, revealing a coordinated mechanism controlling both LEC2 abundance and transcriptional competence. Together, our findings identify a SIZ1-LEC2-JMJ30 regulatory module that links SUMOylation-dependent transcription factor regulation to locus-specific chromatin remodeling, providing insights into how post-translational modification and epigenetic regulation cooperate to control seed filling and developmental reprogramming in plants.",
-      "field": "the-plant-cell",
-      "affiliation": "Guangdong Key Laboratory of Biotechnology for Plant Development, College of Life Sciences, South China Normal University , Guangzhou 510631 ,"
-    },
-    {
-      "title": "The CUTIN SYNTHASE enzyme family mediates an ancestral and conserved polymerization mechanism for cuticle formation in land plants",
-      "journal": "Science Advances",
-      "date": "2026-12-04",
-      "doi": "10.1126/sciadv.aei0163",
-      "url": "https://doi.org/10.1126/sciadv.aei0163",
-      "abstract": "The plant cuticle is a key adaptation acquired during the colonization of land, but the determinants of its origin remain elusive. Here, we focus on the CUTIN SYNTHASE (CUS) enzyme family that synthesizes the lipid framework of the cuticle in flowering plants. Refined phylogenetic analysis confirms that bona fide CUS homologs are found only in bryophytes and tracheophytes, the two lineages of land plants. Using the moss Physcomitrium patens , we provide evidence that CUS function is conserved across land plants spanning 500 million years of evolution. Inactivation of CUS genes in P. patens disrupts gametophore development, the first tissue to form a cuticle during the moss life cycle, and compromises cuticle integrity. We also show that Pp CUS enzymes localize to the apoplast, where they synthesize a 10,16-dihydroxyhexadecanoic acid polyester from 2-mono-(10,16-dihydroxyhexadecanoyl)glycerol. Together, our results reveal conserved CUS catalytic and physiological functions in land plants and suggest that CUS family emergence was instrumental to cuticle establishment during terrestrialization.",
-      "field": "science-advances",
-      "affiliation": "IBMP | Institut de biologie moléculaire des plantes, CNRS, University of Strasbourg, Strasbourg, 67084, France."
-    },
-    {
-      "title": "Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush",
-      "journal": "Science Advances",
-      "date": "2026-12-04",
-      "doi": "10.1126/sciadv.aei2100",
-      "url": "https://doi.org/10.1126/sciadv.aei2100",
-      "abstract": "Deep rooting by woody plants into fractured bedrock is common in many terrestrial environments, providing access to water and nutrients at depth that can sustain nutrient availability for the whole ecosystem. Despite extensive studies focusing on plant nutrient acquisition driven by shallow roots, the potential and mechanisms for nutrient uptake by deep roots, particularly in fractured bedrock, are very poorly understood. Here, we present geochemical analyses, root exudate and tissue metabolomics, and bacterial and fungal community profiling of the sagebrush rhizosphere, which reveal distinct patterns of root-associated phosphorus (P) cycling across shallow soil and deep saprolite layers. Geochemical analyses show a gradient in P speciation and availability from bedrock to soil, which is enhanced beneath sagebrush. Bedrock P transformation and elevated P availability are associated with deep rhizosphere and accompanied by iron mineral transformation. Root exudate composition differs significantly with depth, with deep roots exuding higher abundances of phenolic secondary metabolites, whereas shallow roots exude relatively more carbohydrates. Microbial community analyses show higher relative abundances of arbuscular mycorrhizal fungi and lower relative abundances of saprotrophs in the deep rhizosphere. Together, these observations suggest that sagebrush uses distinct root exudation strategies for P mobilization and acquisition across depths. In the deep rhizosphere, organic acids enhance apatite mineral weathering and catechol-containing coumarins mobilize P by weakening iron-phosphorus associations. In shallow soil, organic P turnover is likely stimulated by saprotrophs and supported by carbohydrate exudation. Such depth-dependent rhizosphere strategies may have developed to access bedrock P across widespread woody ecosystems.",
-      "field": "science-advances",
-      "affiliation": "Department of Earth and Planetary Science, University of California, Berkeley, CA 94720, USA."
-    },
-    {
-      "title": "Insight into stigma longevity: The impact of FERONIA-mediated signaling on papilla cell senescence",
-      "journal": "Science Advances",
-      "date": "2026-12-04",
-      "doi": "10.1126/sciadv.aef3505",
-      "url": "https://doi.org/10.1126/sciadv.aef3505",
-      "abstract": "In flowering plants, stigmatic papillae serve as the primary interface for pollination. However, senescence substantially affects the life span of papillae, thereby influencing the effective pollination period, which is closely associated with fertilization and seed set. Here, we reveal that the receptor-like kinase FERONIA (FER) can recognize the peptide rapid alkalinization factor 33 (RALF33), which triggers the phosphorylation and subsequent degradation of the cytoplasmic kinase pattern–triggered immunity compromised RLCK2 (PCRK2), thereby inhibiting stigma senescence in Arabidopsis thaliana . In addition, PCRK2 can enhance the transcription factor KIRA1 (KIR1) via phosphorylation, a key promoter of stigma senescence, thus increasing the expression of senescence-associated genes downstream of KIR1. Collectively, our study elucidates that the RALF33-FER-PCRK2-KIR1 signaling pathway is responsible for regulating stigma senescence.",
-      "field": "science-advances",
-      "affiliation": "School of Life Sciences, Anhui Agricultural University, Hefei 230036, China."
-    },
-    {
-      "title": "Enhancing rice nitrogen-use efficiency through OsMADS2-mediated hormonal cross-talk",
-      "journal": "Science Advances",
-      "date": "2026-12-04",
-      "doi": "10.1126/sciadv.aeh1492",
-      "url": "https://doi.org/10.1126/sciadv.aeh1492",
-      "abstract": "Excessive nitrogen (N) fertilizer application underpins the high productivity of modern semi-dwarf Green Revolution crop varieties but is not economically or environmentally sustainable. Plant hormones including gibberellin (GA) and auxin have been shown to regulate N metabolism, but how these hormonal pathways interact to coordinate this regulation remains elusive. Here, we identify the MADS-box transcription factor OsMADS2 as a key positive regulator of N metabolism and yield, whose allelic variation contributes to the difference in N-use efficiency (NUE) exhibited by indica and japonica rice subspecies. Mechanistically, OsMADS2 forms a functional heterodimer with OsMADS16 that up-regulates N-metabolism genes and auxin biosynthetic genes. The rice DELLA protein, SLR1, disrupts OsMADS2-OsMADS16 formation, which is counteracted by GA. Last, introgression of an elite indica OsMADS2 haplotype into a japonica background enhances NUE and grain yield. Our findings uncover OsMADS2 as a mediator of GA-auxin cross-talk that coordinates growth, N metabolism, and yield, providing a molecular target for breeding high-yielding rice with reduced fertilizer inputs.",
-      "field": "science-advances",
-      "affiliation": "State Key Laboratory of Crop Genetics &amp; Germplasm Enhancement and Utilization, Nanjing Agricultural University, Nanjing 211800, China."
-    },
-    {
-      "title": "Water stress adaptive responses in plants require movement of ABA and abscisic aldehyde from vascular to target tissues",
-      "journal": "Science Advances",
-      "date": "2026-12-04",
-      "doi": "10.1126/sciadv.aei3782",
-      "url": "https://doi.org/10.1126/sciadv.aei3782",
-      "abstract": "Vascular plants rapidly coordinate root and shoot responses to water stress. Abscisic acid (ABA) mediates these adaptations; however, it remains unclear which cells produce ABA, whether ABA synthesis shifts during stress, and whether ABA movement is required for its adaptive functions. Here, we map ABA biosynthesis at cellular resolution in Arabidopsis and report that water stress adaptive responses in roots and shoots require movement of ABA and its precursor abscisic aldehyde (AB-ald) from vascular tissues to target cells. We suggest that ABA accumulation arises from two parallel routes: (i) ABA synthesized in the vasculature via ABA2 and AB-ald oxidase 3 (AAO3) and then moving to guard cells and (ii) phloem-derived AB aldehyde being converted to ABA in the epidermis or bundle sheath by AAO1 and AAO2. Last, we predict that tightly packed cells beneath leaf veins facilitate efficient ABA delivery to guard cells, an anatomical arrangement that has enabled angiosperms to evolve the use of ABA to rapidly close stomata.",
-      "field": "science-advances",
-      "affiliation": "School of Plant Sciences and Food Security, Tel Aviv University, Tel Aviv 69978, Israel."
-    },
-    {
-      "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s",
-      "journal": "PNAS",
-      "date": "2026-12-04",
-      "doi": "10.1073/pnas.2628017123",
-      "url": "https://doi.org/10.1073/pnas.2628017123",
-      "abstract": "The model plant Arabidopsis thaliana has been a workhorse of plant biology since the 1950s, when the Columbia-0 (Col-0) accession was widely adopted by the research community as a reference genotype. Since then, Col-0 seeds have been shared among laboratories worldwide and propagated independently, creating a network of related laboratory lineages. Here, we sequenced the genomes and DNA methylomes of 78 Col-0 strains from laboratories and stock centers around the world to assess the genetic and epigenetic variation accumulated during this period and to reconstruct their propagation history from de novo variants. After quality filtering, we identified 1,415 single-nucleotide polymorphisms and 169,677 epimutations across 75 Col-0 lines and used these variants to generate SNP- and epimutation-based phylogenies. The two phylogenies showed highly concordant topologies, but the epimutation-based tree provided greater resolution of relationships among closely related lineages. Divergence-time estimates suggest that many lines have been propagated for approximately one generation per year over several decades, resulting in pairwise divergences of up to approximately 100 generations. We further identified 170 nonsynonymous substitutions and more than 200 candidate epialleles, some of which were associated with gene-expression differences among Col-0 clades and may therefore have functional consequences. Together, these findings show that Col-0 is best viewed as a collection of related laboratory lineages that have accumulated genetic, epigenetic, and transcriptional divergence through time, highlighting both the potential consequences for experimental reproducibility across laboratories and the functional relevance of small-effect mutations.",
-      "field": "pnas",
-      "affiliation": "Department of Genetics, University of Georgia"
     }
   ]
 }
