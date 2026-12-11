@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:10:20.836Z",
+  "generatedAt": "2026-12-11T20:24:23.873Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
     {
@@ -13,6 +13,16 @@
       "affiliation": "Department of Biology and Biotechnology “Charles Darwin”, Sapienza University of Rome, via dei Sardi, 70, 00185 Rome, Italy."
     },
     {
+      "title": "Extracellular salicylic acid activates immune signaling through cell-surface receptors",
+      "journal": "Science Advances",
+      "date": "2026-12-11",
+      "doi": "10.1126/sciadv.aej3565",
+      "url": "https://doi.org/10.1126/sciadv.aej3565",
+      "abstract": "Salicylic acid (SA) is a central immune hormone that accumulates in both intracellular and extracellular compartments during pathogen infection. While intracellular SA signaling is well established, whether extracellular SA (eSA) directly activates immune responses remains unknown. Here, we show that eSA functions as an extracellular signal potentially sensed by the plasma membrane–localized lectin receptor kinases LecRK-I.8 and LecRK-VI.2 in Arabidopsis . The extracellular domains of both receptors bind SA with micromolar affinity, SA rapidly induces LecRK-I.8 phosphorylation, and the kinase activities of LecRK-I.8 and LecRK-VI.2 are required for downstream signaling. Moreover, mutagenesis of a computationally predicted binding pocket in LecRK-VI.2 abolishes SA binding and immune function, providing evidence for receptor-mediated perception. Genetic analyses further demonstrate that LecRK receptors are required for SA-induced resistance, transcriptional reprogramming, and phosphoproteomic responses. Together, these findings expand current models of SA signaling by suggesting a potential receptor-mediated cell-surface sensing mechanism for a classical immune hormone.",
+      "field": "science-advances",
+      "affiliation": "Department of Microbiology and Cell Science, University of Florida, P.O. Box 110700, Gainesville, FL 32611, USA."
+    },
+    {
       "title": "Mechanical remodeling of the cellulose network controls growth direction in plant cells",
       "journal": "Science Advances",
       "date": "2026-12-11",
@@ -21,6 +31,16 @@
       "abstract": "Cell elongation is a widespread process in living systems and is essential for shaping tissues, organs, and whole organisms. In plants, prevailing models propose that cell elongation requires microtubule-guided cellulose synthesis to produce unidirectionally oriented cellulose microfibrils forcing growth in one direction only. Using a single-cell system to observe the onset of elongation, we found that cellulose is synthesized as a reticulated network and not as oriented arrays. During growth, this network ruptures at its weakest point, causing circumferential stretching that reorients existing cellulose fibers to perpendicular orientation and hence, stabilizes the emerging elongation axis. Microtubules showed no detectable global alignment during this transition, although microtubule perturbation altered cellulose-network architecture. We thus identify a mechanical feedback mechanism of cellulose fiber reorientation that is independent of cellulose synthesis and microtubule orientation, challenging existing growth models.",
       "field": "science-advances",
       "affiliation": "The Mechanobiology Laboratory, Department of Plant Molecular Biology, University of Lausanne, Lausanne CH-1015, Switzerland."
+    },
+    {
+      "title": "Wireless pericellular electrostimulation promotes spinal cord regeneration via a cell-adaptable magnetoelectric hydrogel biointerface",
+      "journal": "Science Advances",
+      "date": "2026-12-11",
+      "doi": "10.1126/sciadv.aeh7110",
+      "url": "https://doi.org/10.1126/sciadv.aeh7110",
+      "abstract": "Spinal cord injury (SCI) causes permanent neurological disability, and current treatments rarely restore neural connectivity or functional recovery. Electrical stimulation (ES) can promote axonal regrowth, neuronal differentiation, and neural connectivity, whereas existing wired electrode systems are rigid, invasive, and poorly compatible with the complex three-dimensional spinal microenvironment. Here, we introduce a soft hydrogel-based magnetoelectric generator (Mag-e-Gel) that wirelessly generates localized ES in situ under changing magnetic field to drive neural regeneration. Mag-e-Gel contains a phase-separated architecture composed of a continuous polythiophene-rich conductive network embedded within a supramolecular, cell-adaptive hydrogel matrix that supports neural stem cell (NSC) survival and differentiation. Upon exposure to a rotating magnetic field (RMF), Mag-e-Gel generates neuroinductive microcurrents throughout the continuous and cell-encircling pericellular polythiophene-rich network proximal to the membrane of encapsulated NSCs without any tethered hardware, enabling effective remote electrical modulation of the encapsulated cells and adjacent spinal structures. The RMF-induced currents activate Wnt/β-catenin signaling and up-regulate tissue-type plasminogen activator (t-PA) expression of encapsulated NSCs to promote axonal outgrowth while suppressing fibrotic scarring. In both rat and canine SCI models, Mag-e-Gel promotes robust neuronal differentiation, axonal extension, synaptic reconnection, and motor function recovery under RMF. This hydrogel magnetoelectric generator overcomes the mechanical and biological limitations of conventional ES devices, offering a soft, wireless, and cell-interactive platform for electrical stimulation–guided neural regeneration.",
+      "field": "science-advances",
+      "affiliation": "School of Biomedical Sciences and Engineering, Guangzhou International Campus, South China University of Technology, Guangzhou 511442, P.R. China."
     },
     {
       "title": "Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth",
@@ -41,6 +61,16 @@
       "abstract": "Feeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO 2 e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification.",
       "field": "pnas",
       "affiliation": "National Key Laboratory of Crop Genetic Improvement, Hubei Hongshan Laboratory, Key Laboratory of Crop Ecophysiology and Farming System in the Middle Reaches of the Yangtze River, Ministry of Agriculture and Rural Affairs of the People‘s Republic of China, Laboratory for Intelligent Food Security Governance, College of Plant Science and Technology, Huazhong Agricultural University"
+    },
+    {
+      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca 2+ -CPK-TOR circuitry to remodel shoot growth",
+      "journal": "Science",
+      "date": "2026-12-10",
+      "doi": "10.1126/science.aed2894",
+      "url": "https://doi.org/10.1126/science.aed2894",
+      "abstract": "Nitrate promotes plant shoot growth, which is fundamental to photosynthesis, biomass, reproduction, and integrated carbon-nitrogen growth networks by unknown molecular mechanisms. Real-time single-cell imaging with a NIN-like protein 7 (NLP7)–based biosensor revealed rapid root-to-shoot nitrate mobilization. Cytoplasmic NLP7-triggered Ca 2+ signature drives group-III calcium-sensor protein kinase (CPK)–mediated shoot expansion. CPK10 phosphorylates regulatory-associated protein of TOR 1 (RAPTOR1) and initiates shoot-specific target of rapamycin (TOR)–dependent transcriptome and translatome reprogramming, which is distinct from nuclear primary nitrate responses. Ca 2+ -CPK-TOR signaling enhances translation, ribosome and chloroplast biogenesis, and proliferation and expansion while repressing immune and cell-death programs. We identified N-motifs in the 5′ leaders of 424 transcripts that enhance translation through nitrate-TOR signaling, featuring pilot transcription factors that coordinate chloroplast protein translocation and nuclear-plastid transcription. Our findings define NLP7-CPK-TOR circuitry as a missing link in nitrate-accelerated shoot growth and functions, which are central to crop productivity and ecosystem sustainability.",
+      "field": "science",
+      "affiliation": "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production and College of Life Sciences, Northwest Agriculture and Forestry University, Yangling, Shaanxi, China."
     },
     {
       "title": "Structural basis of CO 2 /HCO 3 − perception by plant protein kinase heterodimer",
@@ -83,16 +113,6 @@
       "affiliation": "Department of Plant, Soil and Microbial Sciences, Michigan State University"
     },
     {
-      "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
-      "journal": "PNAS",
-      "date": "2026-12-09",
-      "doi": "10.1073/pnas.2632785123",
-      "url": "https://doi.org/10.1073/pnas.2632785123",
-      "abstract": "Virus-derived circular RNAs have emerged as important regulatory molecules in animal viral systems, yet their roles in plant–virus interactions remain largely unexplored. Here, we comprehensively profiled both host- and virus-derived circRNAs during rice stripe mosaic virus (RSMV) infection in rice. CircRNA sequencing revealed substantial changes in host circRNA expression in response to RSMV infection. Notably, we identified a highly abundant RSMV-derived circRNA, RSMV-circL(+)125, which exhibits RNase R resistance, cytoplasmic localization, and progressive accumulation during infection. Functional analysis using an RSMV antigenomic minireplicon system in Nicotiana benthamiana indicated that RSMV-circL(+)125 promotes minireplicon RNA accumulation. Consistently, transgenic overexpression of RSMV-circL(+)125 in rice increased RSMV accumulation and was associated with attenuation of hormone-mediated responses. To our knowledge, this study provides the functional evidence for a plant virus–derived circRNA that promotes viral accumulation and is associated with attenuation of hormone-mediated responses. These findings reveal a previously unrecognized role for viral circRNAs in plant–virus interactions and identify a potential molecular target for antiviral crop protection.",
-      "field": "pnas",
-      "affiliation": "College of Plant Protection, South China Agricultural University"
-    },
-    {
       "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
       "journal": "PNAS",
       "date": "2026-12-09",
@@ -101,6 +121,16 @@
       "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5′UTR of a green fluorescence protein ( gfp ) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
       "field": "pnas",
       "affiliation": "School of Life Sciences, Hubei Hongshan Laboratory, Hubei University"
+    },
+    {
+      "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
+      "journal": "PNAS",
+      "date": "2026-12-09",
+      "doi": "10.1073/pnas.2632785123",
+      "url": "https://doi.org/10.1073/pnas.2632785123",
+      "abstract": "Virus-derived circular RNAs have emerged as important regulatory molecules in animal viral systems, yet their roles in plant–virus interactions remain largely unexplored. Here, we comprehensively profiled both host- and virus-derived circRNAs during rice stripe mosaic virus (RSMV) infection in rice. CircRNA sequencing revealed substantial changes in host circRNA expression in response to RSMV infection. Notably, we identified a highly abundant RSMV-derived circRNA, RSMV-circL(+)125, which exhibits RNase R resistance, cytoplasmic localization, and progressive accumulation during infection. Functional analysis using an RSMV antigenomic minireplicon system in Nicotiana benthamiana indicated that RSMV-circL(+)125 promotes minireplicon RNA accumulation. Consistently, transgenic overexpression of RSMV-circL(+)125 in rice increased RSMV accumulation and was associated with attenuation of hormone-mediated responses. To our knowledge, this study provides the functional evidence for a plant virus–derived circRNA that promotes viral accumulation and is associated with attenuation of hormone-mediated responses. These findings reveal a previously unrecognized role for viral circRNAs in plant–virus interactions and identify a potential molecular target for antiviral crop protection.",
+      "field": "pnas",
+      "affiliation": "College of Plant Protection, South China Agricultural University"
     },
     {
       "title": "The power of a good network: Insight into maintenance of endoplasmic reticulum homeostasis in rice by OsKish",
@@ -149,76 +179,6 @@
       "doi": "10.1038/s41467-026-79851-5",
       "url": "https://doi.org/10.1038/s41467-026-79851-5",
       "abstract": "Abstract During storage, rice is susceptible to lipid oxidation, flavor deterioration, and nutritional component loss, which lead to compromised storage quality. This issue has emerged as a key constraint on rice preservation and circulation and poses a broader challenge to global food security. Rice storage quality is commonly evaluated using free fatty acid (FFA) content in brown rice. Here, we identify SEQ6 as a key gene governing FFA content. SEQ6 encodes β-ketoacyl-CoA synthase (KCS), and a CACC-to-TGAA polymorphism in its promoter remodels the global VLCFA pool in rice grains, influencing overall lipid dynamics and hydrolysis, and ultimately determining storage quality. The transcription factor OsNF‑YB1 represses SEQ6 expression, with a stronger repressive effect on SEQ6 GT2 than on SEQ6 GT1 . SEQ6 also modulates eating quality by regulating the formation of starch-lipid complexes, which in turn alter starch gelatinization properties, thermal stability, and rheological properties. Since the storage-favorable haplotype has not been fixed in japonica varieties, genome editing targeting SEQ6 holds great potential to simultaneously improve rice storage and eating quality.",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "The deubiquitinase AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing the MAPK kinase kinase MEKK1",
-      "journal": "PNAS",
-      "date": "2026-12-07",
-      "doi": "10.1073/pnas.2614709123",
-      "url": "https://doi.org/10.1073/pnas.2614709123",
-      "abstract": "The nucleotide-binding leucine-rich repeat (NLR) receptor-mediated immunity is critical for plants to fend off pathogens; meanwhile, maintaining immune homeostasis within plants is equally important for their survival. Protein ubiquitination plays crucial roles in regulating plant immunity. In Arabidopsis , loss of the deubiquitinase AMSH3 (Associated Molecule with the SH3 domain of STAM3) leads to seedling lethality, but the underlying mechanism remains elusive. Here, through a targeted genetic screen using dominant-negative NLR mutants, we identified that the lethality of an AMSH3 null mutant ( amsh3-1 ) depends on the NLR receptor SUMM2, indicating that the amsh3-1 lethality is caused by SUMM2-mediated autoimmune activation. SUMM2 was previously shown to guard the MAPK cascade MEKK1-MKK1/MKK2-MPK4, whose disruption leads to activation of SUMM2-mediated cell death and autoimmune responses. Our further genetic and biochemical analyses demonstrated that AMSH3 interacts with and deubiquitinates MEKK1, thereby stabilizing MEKK1 to inhibit SUMM2 activation. Collectively, this study reveals that AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing MEKK1 to prevent SUMM2-mediated autoimmunity and lethality.",
-      "field": "pnas",
-      "affiliation": "Shanghai Key Laboratory of Plant Molecular Sciences, College of Life Sciences, Shanghai Normal University"
-    },
-    {
-      "title": "Insufficient tRNA triggering ribosome-associated quality control causes male sterility in a two-line hybrid rice",
-      "journal": "PNAS",
-      "date": "2026-12-07",
-      "doi": "10.1073/pnas.2634456123",
-      "url": "https://doi.org/10.1073/pnas.2634456123",
-      "abstract": "Thermo-sensitive genic male sterility serves as the foundation for two-line hybrid rice breeding and widely relies on tms5 mutants in elite cultivars. As a transfer RNA (tRNA) 2′,3′-cyclic phosphatase, TMS5 repairs cyclic phosphate-containing ΔCCA-tRNAs, the intermediate products of the ribosome-associated quality control (RQC) pathway, thereby maintaining the mature tRNA pool. Mutation in TMS5 causes mature tRNA insufficiency, leading to male sterility at restrictive temperatures. However, how disruption of global tRNA maintenance leads to highly specific developmental defects, such as male sterility, remains unclear. Here, we show that temperature-induced transcriptional upregulation of HEAT SHOCK PROTEIN 70 ( OsHsp70 ) triggers abundant ribosome stalling on its messenger RNA (mRNA), thereby activating RQC and globally diminishing mature tRNA levels in tms5 at restrictive temperatures. This drop preferentially impairs translation of transcripts enriched in low-frequency codons. We identified the transcripts of CALCIUM-DEPENDENT PROTEIN KINASE 29 ( OsCPK29 ), encoding a microspore-specific kinase required for pollen mitosis I (PMI), as a key target whose translation is sensitive to tRNA availability due to its codon composition. Lower OsCPK29 abundance in tms5 disrupts auxin homeostasis, resulting in unicellular pollen abortion. Using an artificial ribosome-stalling reporter as an additional RQC substrate, we mimicked the increased ribosome-stalling burden induced by OsHsp70 mRNA, thereby activating RQC and decreasing tRNA abundance without TMS5 in vivo. This strategy successfully lowered the temperature threshold for male sterility in tms5 lines. These findings provide mechanistic insights into how tRNA availability acts as a regulatory signal linking ambient temperature to codon-dependent translational regulation and developmental outcomes.",
-      "field": "pnas",
-      "affiliation": "Laboratory of Advanced Breeding Technologies, Institute of Genetics and Developmental Biology, Chinese Academy of Sciences"
-    },
-    {
-      "title": "A new pathway for starch polysaccharide crystallisation in Chromera velia",
-      "journal": "The Plant Cell",
-      "date": "2026-12-06",
-      "doi": "10.1093/plcell/koag373",
-      "url": "https://doi.org/10.1093/plcell/koag373",
-      "abstract": "Abstract Energy generation and storage are essential features of life. Whereas most eukaryotic and prokaryotic cells store energy in glucose as soluble glycogen particles, green plants and algae, as well as red algae, glaucophytes, cryptophytes and alveolate protists and a few bacteria, store glucose as insoluble semicrystalline starch granules. Many starch synthesising organisms use the prokaryotic debranching enzyme isoamylase during synthesis to selectively hydrolyze the α-1,6 linkages of glycogen-like intermediates that prevent crystallization and insolublilization. In the absence of isoamylase, cells typically switch to glycogen metabolism. In most alveolate and cryptophyte protists, however, starch accumulates without isoamylase. How this happens is unknown. Here we used somatic cell genetics to isolate mutant strains of the alveolate Chromera velia defective in starch biosynthesis. Our results indicate the presence of a new isoamylase-independent mechanism for starch granule aggregation in this alga, one that relies solely on eukaryotic glycogen metabolism enzymes.",
-      "field": "the-plant-cell",
-      "affiliation": "Université de Lille, CNRS, UMR 8576-UGSF-Unité de Glycobiologie Structurale et Fonctionnelle , Lille ,"
-    },
-    {
-      "title": "From Pathway Feedback to Cross-Pathway Regulation: Emerging Roles of Plant Specialized Metabolites",
-      "journal": "The Plant Cell",
-      "date": "2026-12-05",
-      "doi": "10.1093/plcell/koag381",
-      "url": "https://doi.org/10.1093/plcell/koag381",
-      "abstract": "Abstract Plant specialized metabolites are crucial for plant survival, development, and adaptation, and they are also widely used in agriculture and the food and cosmetic industries. Harnessing their full potential requires a deeper understanding not only of their biosynthesis but also of the mechanisms that coordinate and regulate metabolic pathways. Although substantial progress has been made in defining the regulation of specialized metabolism, growing evidence indicates that specialized metabolites themselves, including pathway intermediates and end products, can function as regulatory metabolites. These metabolites can provide feedback control over their own biosynthetic pathways or influence distinct metabolic and signaling processes through mechanisms operating at multiple levels, including transcriptional regulation, with possibilities for post-transcriptional control. In this Perspective, we discuss emerging examples of metabolite-mediated regulation in plant specialized metabolism, including aldoxime-mediated repression of phenylpropanoid biosynthesis, glucosinolate-dependent modulation of growth signaling and intercellular trafficking, and flavonol-associated regulation of lipid biosynthesis and auxin transport. Together, these examples support that specialized metabolites can establish regulatory connections between otherwise distinct metabolic and signaling pathways, extending their regulatory functions beyond feedback control of their own biosynthesis. We also highlight the conceptual and technical challenges involved in elucidating these metabolic interactions and discuss how a deeper understanding of such connections could enable more precise and predictable engineering of plant metabolism.",
-      "field": "the-plant-cell",
-      "affiliation": "Plant Molecular and Cellular Biology Graduate Program, University of Florida , Gainesville, FL, USA, 32611"
-    },
-    {
-      "title": "Loss-of-function of two MADS-box genes impairs both morphology and functionality of Chinese lantern in Physalis",
-      "journal": "The Plant Cell",
-      "date": "2026-12-05",
-      "doi": "10.1093/plcell/koag380",
-      "url": "https://doi.org/10.1093/plcell/koag380",
-      "abstract": "Abstract Understanding the evolutionary development of morphological novelty is fundamental to elucidating the origins of biodiversity. Unlike most solanaceous species, the floral calyx of Physalis species undergoes rapid post-fertilization enlargement to encapsulate the developing berry. The resultant morphological novelty is termed inflated calyx syndrome (ICS), also called the ‘Chinese lantern’. However, the genetic mechanisms governing ICS development remain largely unknown. Here, we report a Physalis floridana SEPALLATA-like MADS-box gene (PfMADS1) as the causal gene underlying the M0962 mutant that displays overall normal floral structure but exhibits leaf-like sepals, increased floral organ number, and a significantly reduced, malformed ICS. We also generate loss-of-function mutants of MPF3 (mpf3), and their floral and post-floral defects closely recapitulate those of pfmads1 and M0962. In contrast, the morphological defects of pfmads1mpf3 double mutants are markedly enhanced with irregular sepal separation, thereby resulting in a complete failure to form a Chinese lantern. Remarkably, PfMADS1 and MPF3 coordinately regulate the expression of photosynthesis-related genes and modulate photosynthetic capacity of both floral calyx and ICS. Relative to Physalis, the orthologous MADS-box genes in Solanum appear to retain conserved functions in calyx organ identity specification; however, they are not co-opted for ICS formation. Taken together, PfMADS1 and MPF3 play partially redundant roles in specifying sepal organ identity and are indispensable for ICS formation in P. floridana, thus shedding light on the evolutionary development of ICS within the Solanaceae.",
-      "field": "the-plant-cell",
-      "affiliation": "State Key Laboratory of Plant Diversity and Specialty Crops, Institute of Botany, Chinese Academy of Sciences , Beijing 100093 ,"
-    },
-    {
-      "title": "Mature plant chloroplasts can form gyroid cubic membranes",
-      "journal": "Nature Communications",
-      "date": "2026-12-05",
-      "doi": "10.1038/s41467-026-80461-4",
-      "url": "https://doi.org/10.1038/s41467-026-80461-4",
-      "abstract": "Abstract Across kingdoms, cells fold their membranes into precise shapes closely linked to their functions. In mature land-plant chloroplasts, the photosynthetic membranes have been viewed as strictly lamellar, and it is unknown whether they can take on a different structure while remaining functional. Here, we show that mature Arabidopsis thaliana chloroplasts can transform this network into a gyroid-type cubic membrane, which we call the gyrobody. The gyrobody can form reversibly during the night and preserves photosystem II photochemistry. We show that a decrease in stromal-side thylakoid surface charge, associated with substantially lower protein phosphorylation, together with a relative increase in the curvature-inducing lipid monogalactosyldiacylglycerol, is required for the lamellar-to-gyroid transition, and neither change alone appears sufficient. This shows that the mature plant thylakoid network is not locked into its lamellar form and exhibits unexpected architectural flexibility.",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "Meta-analysis reveals that plant diversity enhances cropland sustainability by affecting trophic groups and interactions",
-      "journal": "Nature Communications",
-      "date": "2026-12-05",
-      "doi": "10.1038/s41467-026-79740-x",
-      "url": "https://doi.org/10.1038/s41467-026-79740-x",
-      "abstract": "Abstract Plant diversity has been widely shown to be a predictor of primary productivity and a driver of key ecosystem functions, including those relating to herbivory, predation and trophic interactions. Much research has focused on natural or semi-natural systems; however, a global synthesis for crop systems typically managed as monocultures is lacking. Here, we conduct a meta-analysis of 1,524 pairwise comparisons from 193 studies investigating the effects of plant diversity on crops, invertebrate herbivores, and their natural enemies. We found that, on average, increasing plant diversity benefited natural enemies by 51.1%, reduced herbivore performance by 16.0%, and boosted crop production by 25.7% when compared with monocultures. These effects were common to herbaceous, woody, food and cash crops. They were also seen in response to different plant diversification strategies, including intercropping, cover cropping, and sown field margins. Using mediation analysis of bi-trophic interactions, we show that plant diversity indirectly promoted crop performance via reduced herbivore pressure, while analysis of tri-trophic interactions showed a direct positive effect on crop performance and enhancement of natural enemy populations. This synthesis of plant-herbivore interactions and predator recruitment based on field-tested agronomic diversification practices has provided a predictive framework to support optimization of global biodiversity-based farming systems.",
       "field": "nature-communications",
       "affiliation": ""
     }
