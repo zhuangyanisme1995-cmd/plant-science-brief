@@ -1,7 +1,77 @@
 {
-  "generatedAt": "2026-12-11T20:24:23.873Z",
+  "generatedAt": "2026-12-12T19:13:39.868Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Protein O-Glucosylation in Plants: Identification of At PoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis",
+      "journal": "The Plant Cell",
+      "date": "2026-12-12",
+      "doi": "10.1093/plcell/koag384",
+      "url": "https://doi.org/10.1093/plcell/koag384",
+      "abstract": "Abstract Protein O-glucosylation, a crucial form of protein O-glycosylation, involves the addition of glucose (Glc) to proteins and plays a vital role in cell viability and cellular responses across various organisms. Despite its significance, the existence of protein O-glucosylation in plants has remained unclear. In this study, we identified and functionally characterized AtPoGluT1, the first plant protein O-glucosyltransferase reported in Arabidopsis. AtPoGluT1 specifically utilizes UDP-Glc as a sugar donor and exhibits protein O-glucosyltransferase activity both in vitro and planta. Phenotypic analyses of AtPoGluT1 mutants revealed that proper homeostasis of AtPoGluT1-mediated O-glucosylation is essential for plant growth and development. Notably, AtPoGluT1 exhibits chemoenzymatic activity toward UDP-6AzGlc, enabling the use of chemoproteomic profiling to explore its potential substrate spectrum. Together with the analysis of endogenous O-glucosylated proteins using EndoCC-N180H, these findings suggest that protein O-glucosylation plays essential roles in multiple biological processes in Arabidopsis. Overall, this study not only confirms the presence of protein O-glucosylation in plants but also identifies hundreds of O-glucosylated proteins for the first time, significantly advancing the field of plant glycobiology.",
+      "field": "the-plant-cell",
+      "affiliation": "Dalian Engineering Research Center for Carbohydrate Agricultural Preparations, Dalian Technology Innovation Center for Green Agriculture, Liaoning Provincial Key Laboratory of Carbohydrates, Dalian Institute of Chemical Physics, Chinese Academy of Sciences , Dalian 116023 ,"
+    },
+    {
+      "title": "Seeds get cold feet: How cold response factors interact with abscisic acid signalling to tune seed germination",
+      "journal": "The Plant Cell",
+      "date": "2026-12-12",
+      "doi": "10.1093/plcell/koag387",
+      "url": "https://doi.org/10.1093/plcell/koag387",
+      "abstract": "",
+      "field": "the-plant-cell",
+      "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists ,"
+    },
+    {
+      "title": "Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana",
+      "journal": "Nature Communications",
+      "date": "2026-12-12",
+      "doi": "10.1038/s41467-026-81062-x",
+      "url": "https://doi.org/10.1038/s41467-026-81062-x",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis",
+      "journal": "Nature Communications",
+      "date": "2026-12-12",
+      "doi": "10.1038/s41467-026-79960-1",
+      "url": "https://doi.org/10.1038/s41467-026-79960-1",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery",
+      "journal": "The Plant Cell",
+      "date": "2026-12-12",
+      "doi": "10.1093/plcell/koag386",
+      "url": "https://doi.org/10.1093/plcell/koag386",
+      "abstract": "Abstract Chilling stress severely impairs root meristem activity and constrains plant growth, yet how root meristem cell death and subsequent growth recovery are coordinated remains poorly understood. Here, we identify the AP2/ERF transcription factor ERF109 as a key regulator that links chilling-induced cell death to meristem reactivation in Arabidopsis roots. ERF109 is directly phosphorylated by the calcium-dependent protein kinase CPK28, which promotes its degradation via the 26S proteasome pathway, thereby limiting ERF109 accumulation and ERF109-dependent cell death during chilling stress. Meanwhile, ERF109 directly activates the transcription of MYB15, thereby promoting meristem cell death. Upon stress relief, ERF109 also promotes the expression of cell cycle-related genes, including CYCB1;1, facilitating meristem reactivation and growth recovery. Genetic and molecular analyses place ERF109 downstream of CPK28 and upstream of MYB15, defining a CPK28-ERF109-MYB15 regulatory module that modulates chilling-induced root meristem cell death. Together, our findings uncover a phosphorylation-dependent mechanism controlling ERF109 turnover and reveal phase-dependent roles for ERF109 in chilling-induced cell death and post-stress meristem recovery, providing new insights into the integration of stress signaling and developmental plasticity.",
+      "field": "the-plant-cell",
+      "affiliation": "State Key Laboratory of Plant Environmental Resilience, Frontiers Science Center for Molecular Design Breeding, College of Biological Sciences, China Agricultural University , Beijing, 100193 ,"
+    },
+    {
+      "title": "A Systems Biology dissection of the Ascorbate-Mediated Response in Arabidopsis",
+      "journal": "The Plant Cell",
+      "date": "2026-12-12",
+      "doi": "10.1093/plcell/koag388",
+      "url": "https://doi.org/10.1093/plcell/koag388",
+      "abstract": "Abstract Ascorbate is best known as an antioxidant, but our multi-omics analysis indicates that it also acts as a metabolic signal reaching gene expression, translation, DNA methylation and photosynthesis in Arabidopsis. Ascorbate treatment triggered a transcriptional program resembling the late phase of high light acclimation, and the overlap was greatest at the time points when endogenous ascorbate accumulates. Despite transcriptional repression of ribosome biogenesis, polysome profiling revealed increased global translation, indicating that ascorbate acts on the existing ribosome pool. Whole-genome bisulfite sequencing showed repatterning of DNA methylation, predominantly in non-CG contexts and concentrated in pericentromeric heterochromatin, occurring within gene bodies and without accompanying transcriptional change, which points to an effect on methyl group availability rather than targeted regulation. An isothermal shift assay and affinity purification–mass spectrometry identified methionine synthase 1 as both a candidate ascorbate-binding protein and a VTC2 interactor, recovered together with a complete route from sulfate to S-adenosylmethionine. Moreover, plants overexpressing methionine synthase 1 accumulated more ascorbate. Ascorbate feeding enhanced linear electron transport, whereas ascorbate deficiency impaired non-photochemical quenching despite an increased thylakoid lumen acidification, and reduced photosystem I content.",
+      "field": "the-plant-cell",
+      "affiliation": "Max Planck Institute of Molecular Plant Physiology , 14476 Potsdam-Golm ,"
+    },
+    {
+      "title": "The C2C2 zinc finger protein SlYABBY2b mediates photothermal signaling to control hypocotyl elongation and yield in tomato",
+      "journal": "The Plant Cell",
+      "date": "2026-12-12",
+      "doi": "10.1093/plcell/koag389",
+      "url": "https://doi.org/10.1093/plcell/koag389",
+      "abstract": "Abstract Elevated nighttime temperatures induce excessive hypocotyl elongation, leading to lodging and yield loss in tomato. Thermal acceleration of hypocotyl elongation can be markedly attenuated by nighttime red light supplementation. However, the mechanism of how plants integrate light and temperature cues to fine-tune thermomorphogenesis is not well understood. Here, we show that SlYABBY2b accumulates in the nucleus at elevated nighttime temperatures and acts as a positive regulator of thermomorphogenesis by directly repressing SlDELLA. In addition, CONSTITUTIVELY PHOTOMORPHOGENIC 1 (SlCOP1) proteins accumulate and move into the nucleus, where they target the degradation of ELONGATED HYPOCOTYL 5 (SlHY5), and interact with SlYABBY2b to stabilize it and enhance its transcriptional suppression of SlDELLA. Strikingly, the suppression of excessive hypocotyl elongation under elevated nighttime temperatures by red light supplementation is mediated by SlphyB-activated SlHY5. SlHY5 directly binds to the SlYABBY2b promoter to repress its transcription, thereby attenuating excessive hypocotyl elongation. Genetic analysis indicated that SlYABBY2b acts downstream of SlHY5 to control plant height. The SlYABBY2b mutation results in a semi-dwarf phenotype and increased yield. Overall, our findings shed light on SlYABBY2b-mediated photothermal regulation of DELLA stability, which serves as a signaling hub controlling hypocotyl elongation in tomato. The study offers a clue for preventing excessive hypocotyl elongation in nursery seedling cultivation, and lays the foundation for designing lodging-resistant crops with yield stability amid global climate change.",
+      "field": "the-plant-cell",
+      "affiliation": "College of Horticulture, Shenyang Agricultural University , Shenyang 110866 ,"
+    },
     {
       "title": "An evolutionarily conserved genetic program patterns root ground tissue across angiosperms",
       "journal": "Science Advances",
@@ -113,16 +183,6 @@
       "affiliation": "Department of Plant, Soil and Microbial Sciences, Michigan State University"
     },
     {
-      "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
-      "journal": "PNAS",
-      "date": "2026-12-09",
-      "doi": "10.1073/pnas.2627256123",
-      "url": "https://doi.org/10.1073/pnas.2627256123",
-      "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5′UTR of a green fluorescence protein ( gfp ) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
-      "field": "pnas",
-      "affiliation": "School of Life Sciences, Hubei Hongshan Laboratory, Hubei University"
-    },
-    {
       "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
       "journal": "PNAS",
       "date": "2026-12-09",
@@ -131,6 +191,16 @@
       "abstract": "Virus-derived circular RNAs have emerged as important regulatory molecules in animal viral systems, yet their roles in plant–virus interactions remain largely unexplored. Here, we comprehensively profiled both host- and virus-derived circRNAs during rice stripe mosaic virus (RSMV) infection in rice. CircRNA sequencing revealed substantial changes in host circRNA expression in response to RSMV infection. Notably, we identified a highly abundant RSMV-derived circRNA, RSMV-circL(+)125, which exhibits RNase R resistance, cytoplasmic localization, and progressive accumulation during infection. Functional analysis using an RSMV antigenomic minireplicon system in Nicotiana benthamiana indicated that RSMV-circL(+)125 promotes minireplicon RNA accumulation. Consistently, transgenic overexpression of RSMV-circL(+)125 in rice increased RSMV accumulation and was associated with attenuation of hormone-mediated responses. To our knowledge, this study provides the functional evidence for a plant virus–derived circRNA that promotes viral accumulation and is associated with attenuation of hormone-mediated responses. These findings reveal a previously unrecognized role for viral circRNAs in plant–virus interactions and identify a potential molecular target for antiviral crop protection.",
       "field": "pnas",
       "affiliation": "College of Plant Protection, South China Agricultural University"
+    },
+    {
+      "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
+      "journal": "PNAS",
+      "date": "2026-12-09",
+      "doi": "10.1073/pnas.2627256123",
+      "url": "https://doi.org/10.1073/pnas.2627256123",
+      "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5′UTR of a green fluorescence protein ( gfp ) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
+      "field": "pnas",
+      "affiliation": "School of Life Sciences, Hubei Hongshan Laboratory, Hubei University"
     },
     {
       "title": "The power of a good network: Insight into maintenance of endoplasmic reticulum homeostasis in rice by OsKish",
@@ -169,16 +239,6 @@
       "doi": "10.1038/s41467-026-80290-5",
       "url": "https://doi.org/10.1038/s41467-026-80290-5",
       "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality",
-      "journal": "Nature Communications",
-      "date": "2026-12-07",
-      "doi": "10.1038/s41467-026-79851-5",
-      "url": "https://doi.org/10.1038/s41467-026-79851-5",
-      "abstract": "Abstract During storage, rice is susceptible to lipid oxidation, flavor deterioration, and nutritional component loss, which lead to compromised storage quality. This issue has emerged as a key constraint on rice preservation and circulation and poses a broader challenge to global food security. Rice storage quality is commonly evaluated using free fatty acid (FFA) content in brown rice. Here, we identify SEQ6 as a key gene governing FFA content. SEQ6 encodes β-ketoacyl-CoA synthase (KCS), and a CACC-to-TGAA polymorphism in its promoter remodels the global VLCFA pool in rice grains, influencing overall lipid dynamics and hydrolysis, and ultimately determining storage quality. The transcription factor OsNF‑YB1 represses SEQ6 expression, with a stronger repressive effect on SEQ6 GT2 than on SEQ6 GT1 . SEQ6 also modulates eating quality by regulating the formation of starch-lipid complexes, which in turn alter starch gelatinization properties, thermal stability, and rheological properties. Since the storage-favorable haplotype has not been fixed in japonica varieties, genome editing targeting SEQ6 holds great potential to simultaneously improve rice storage and eating quality.",
       "field": "nature-communications",
       "affiliation": ""
     }
