@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-12T19:13:39.868Z",
+  "generatedAt": "2026-12-13T18:47:01.065Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems",
+      "journal": "Nature Communications",
+      "date": "2026-12-13",
+      "doi": "10.1038/s41467-026-80496-7",
+      "url": "https://doi.org/10.1038/s41467-026-80496-7",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Protein O-Glucosylation in Plants: Identification of At PoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis",
       "journal": "The Plant Cell",
@@ -211,36 +221,6 @@
       "abstract": "",
       "field": "the-plant-cell",
       "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists ,"
-    },
-    {
-      "title": "PRISM: A conserved transcription factor module diversifies plant phytoalexin metabolism",
-      "journal": "PNAS",
-      "date": "2026-12-08",
-      "doi": "10.1073/pnas.2609981123",
-      "url": "https://doi.org/10.1073/pnas.2609981123",
-      "abstract": "Plants synthesize structurally diverse phytoalexins through both conserved and lineage-specific biosynthetic pathways, yet all are activated by signaling initiated by pathogen-associated molecular patterns. How a single immune input generates divergent metabolic outputs across plant lineages remains unknown. Here, we combine comparative transcriptomics, protein–protein and protein–DNA interaction mapping, motif-level dissection, and functional genetics in soybean and Arabidopsis to reveal a conserved cross-species transcription factor (TF) module that integrates immune signaling with lineage-specific metabolic specialization. We identify Phytoalexin Regulators Integrating Species-specific Metabolism (PRISM), a transcription factor module composed of WRKY33-, MYB15-, ANAC042-, ERF1-, ERF2-, WRKY72-, and JAV1-type regulators that are coinduced with diverse phytoalexin pathways. PRISM genes are likewise coordinately induced during infection of Arabidopsis by Botrytis cinerea and soybean by Phytophthora sojae , demonstrating that the module is activated during authentic host–pathogen interactions. Surprisingly, WRKY33, previously considered a lineage-specific regulator of indolic phytoalexins, also activates monolignols and scopoletin in Arabidopsis and glyceollins in soybean. PRISM converts common immune signals into lineage-specific phytoalexin outputs through combinatorial TF interactions and promoter-class–specific regulation. We identify two conserved motifs, the MYB-family SG2-2 helix and the WRKY33-family KEEP tail, that form a lineage-spanning interaction interface required for activation of glyceollin, camalexin, and scopoletin biosynthesis. These motifs are dispensable for regulating conserved monolignol genes, revealing how ancestral immune-regulatory functions were coopted to control species-specific chemical defenses. We trace the evolutionary origin of this interaction interface to early vascular plants. Together, these findings reveal a conserved transcriptional framework that diversifies lineage-specific plant chemical defenses.",
-      "field": "pnas",
-      "affiliation": "Department of Biology, York University"
-    },
-    {
-      "title": "Staying green in the heat: A ubiquitin–histone deacetylation link controls banana peel degreening",
-      "journal": "The Plant Cell",
-      "date": "2026-12-08",
-      "doi": "10.1093/plcell/koag383",
-      "url": "https://doi.org/10.1093/plcell/koag383",
-      "abstract": "",
-      "field": "the-plant-cell",
-      "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists ,"
-    },
-    {
-      "title": "Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants",
-      "journal": "Nature Communications",
-      "date": "2026-12-07",
-      "doi": "10.1038/s41467-026-80290-5",
-      "url": "https://doi.org/10.1038/s41467-026-80290-5",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
     }
   ]
 }
