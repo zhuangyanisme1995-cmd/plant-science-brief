@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-13T18:47:01.065Z",
+  "generatedAt": "2026-12-14T20:21:20.804Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Author Correction: Overexpression of receptor-like kinase ERECTA improves thermotolerance in rice and tomato",
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-14",
+      "doi": "10.1038/s41587-026-03428-2",
+      "url": "https://doi.org/10.1038/s41587-026-03428-2",
+      "abstract": "",
+      "field": "nature-biotechnology",
+      "affiliation": ""
+    },
+    {
+      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+      "journal": "Nature",
+      "date": "2026-12-14",
+      "doi": "10.1038/s41586-026-11517-0",
+      "url": "https://doi.org/10.1038/s41586-026-11517-0",
+      "abstract": "",
+      "field": "nature",
+      "affiliation": ""
+    },
+    {
+      "title": "Missing steps of mitochondrial translation initiation involving mtIF3 interaction with initiator tRNA identified in plants",
+      "journal": "Nature Communications",
+      "date": "2026-12-14",
+      "doi": "10.1038/s41467-026-80288-z",
+      "url": "https://doi.org/10.1038/s41467-026-80288-z",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems",
       "journal": "Nature Communications",
@@ -181,46 +211,6 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
-    },
-    {
-      "title": "A conserved type III effector protein modulates pathogen-associated organ abscission in apple and Arabidopsis",
-      "journal": "PNAS",
-      "date": "2026-12-09",
-      "doi": "10.1073/pnas.2614794123",
-      "url": "https://doi.org/10.1073/pnas.2614794123",
-      "abstract": "Successful infection requires bacterial pathogens to maintain access to host tissues, yet plants can limit disease by shedding infected organs through abscission. Whether pathogens actively modulate this response has remained unclear. Here, we show that bacterial type III effectors (T3Es) manipulate pathogen-associated abscission in apple and Arabidopsis . In apple, infection by Erwinia amylovora prevented flower abscission under both field and controlled conditions, whereas deletion of hopPtoC Ea triggered premature shedding, enhanced host defense responses, and increased expression of candidate IDA / IDA-like and ADPG1/2-like abscission-pathway genes. The related Pseudomonas syringae T3E HopC1 functionally substituted for HopPtoC Ea in apple and, together with HopPtoC Ea , delayed pathogen-induced cauline leaf abscission in Arabidopsis . In Arabidopsis , these effectors delayed induction of ADPG2 , a downstream cell-wall remodeling gene, without broadly suppressing transcript accumulation of upstream IDA / IDL or HAE/HSL2 pathway components. Expression of either T3E in P. syringae also enhanced bacterial proliferation in Arabidopsis , supporting organ shedding as an antibacterial defense. In addition, two independent AtGALK2 T-DNA insertion mutants showed strongly reduced pathogen-induced cauline leaf abscission, identifying AtGALK2 as a host component required for full activation of this defense response. Together, these findings show that bacterial T3Es can modulate conserved abscission-associated pathways to delay organ shedding and promote disease.",
-      "field": "pnas",
-      "affiliation": "Department of Plant, Soil and Microbial Sciences, Michigan State University"
-    },
-    {
-      "title": "A plant virus–derived circular RNA promotes viral accumulation and is associated with attenuation of hormone-mediated responses in rice",
-      "journal": "PNAS",
-      "date": "2026-12-09",
-      "doi": "10.1073/pnas.2632785123",
-      "url": "https://doi.org/10.1073/pnas.2632785123",
-      "abstract": "Virus-derived circular RNAs have emerged as important regulatory molecules in animal viral systems, yet their roles in plant–virus interactions remain largely unexplored. Here, we comprehensively profiled both host- and virus-derived circRNAs during rice stripe mosaic virus (RSMV) infection in rice. CircRNA sequencing revealed substantial changes in host circRNA expression in response to RSMV infection. Notably, we identified a highly abundant RSMV-derived circRNA, RSMV-circL(+)125, which exhibits RNase R resistance, cytoplasmic localization, and progressive accumulation during infection. Functional analysis using an RSMV antigenomic minireplicon system in Nicotiana benthamiana indicated that RSMV-circL(+)125 promotes minireplicon RNA accumulation. Consistently, transgenic overexpression of RSMV-circL(+)125 in rice increased RSMV accumulation and was associated with attenuation of hormone-mediated responses. To our knowledge, this study provides the functional evidence for a plant virus–derived circRNA that promotes viral accumulation and is associated with attenuation of hormone-mediated responses. These findings reveal a previously unrecognized role for viral circRNAs in plant–virus interactions and identify a potential molecular target for antiviral crop protection.",
-      "field": "pnas",
-      "affiliation": "College of Plant Protection, South China Agricultural University"
-    },
-    {
-      "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
-      "journal": "PNAS",
-      "date": "2026-12-09",
-      "doi": "10.1073/pnas.2627256123",
-      "url": "https://doi.org/10.1073/pnas.2627256123",
-      "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5′UTR of a green fluorescence protein ( gfp ) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
-      "field": "pnas",
-      "affiliation": "School of Life Sciences, Hubei Hongshan Laboratory, Hubei University"
-    },
-    {
-      "title": "The power of a good network: Insight into maintenance of endoplasmic reticulum homeostasis in rice by OsKish",
-      "journal": "The Plant Cell",
-      "date": "2026-12-08",
-      "doi": "10.1093/plcell/koag382",
-      "url": "https://doi.org/10.1093/plcell/koag382",
-      "abstract": "",
-      "field": "the-plant-cell",
-      "affiliation": "Assistant Features Editor, The Plant Cell, American Society of Plant Biologists ,"
     }
   ]
 }
