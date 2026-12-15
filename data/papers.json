@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2026-12-14T20:21:20.804Z",
+  "generatedAt": "2026-12-15T23:59:22.258Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping",
+      "journal": "Nature Communications",
+      "date": "2026-12-15",
+      "doi": "10.1038/s41467-026-80392-0",
+      "url": "https://doi.org/10.1038/s41467-026-80392-0",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "A fungal pathogen effector that shapes host plant microbiota kills bacteria through lipoteichoic acid binding and membrane disruption",
+      "journal": "PNAS",
+      "date": "2026-12-15",
+      "doi": "10.1073/pnas.2619152123",
+      "url": "https://doi.org/10.1073/pnas.2619152123",
+      "abstract": "Antimicrobial proteins (AMPs) are ancient and widespread molecules that contribute to survival across all domains of life. We previously showed that fungal plant pathogens secrete AMPs to suppress antagonistic members of the host microbiota and thereby promote host colonization. The soil-borne plant pathogen Verticillium dahliae employs the bactericidal protein VdAve1 for this purpose. Here, we elucidate the mode of action of VdAve1 and define its mechanism as a distinct type of antimicrobial activity. NMR analysis revealed that VdAve1 adopts a jelly-roll barrel-like fold. Functionally, VdAve1 disrupts bacterial plasma membranes, and synthetic peptides derived from its positively charged regions retain antimicrobial activity, indicating that these regions contribute to its function. We further show that the bacterial model system Bacillus subtilis responds to VdAve1 by modifying teichoic acids and that loss of these modifications increases bacterial sensitivity. Consistent with this, VdAve1 binds lipoteichoic acid (LTA), a major component of the Gram-positive cell wall. Together, our findings support a model in which VdAve1 binds LTA to localize at the bacterial surface, where it perturbs the plasma membrane, leading to membrane collapse and cell death.",
+      "field": "pnas",
+      "affiliation": "Institute for Plant Sciences, Cluster of Excellence on Plant Sciences, University of Cologne"
+    },
+    {
+      "title": "Earliest evidence for large-scale centralized storage during state formation in China (4000–3800 BP)",
+      "journal": "PNAS",
+      "date": "2026-12-15",
+      "doi": "10.1073/pnas.2628636123",
+      "url": "https://doi.org/10.1073/pnas.2628636123",
+      "abstract": "Centralized storage is considered a key component of early state formation because it enabled the control and redistribution of staple resources. Yet direct evidence for centralized storage remains rare because stored foods are seldom preserved and storage facilities are often difficult to identify. Here, we investigate plant storage and processing at the Late Longshan site of Shizhuang (4000–3800 BP) in the Central Plains of China, immediately preceding the emergence of the earliest regional state, using residue analyses of starch granules, phytoliths, and fungal remains recovered from architectural floors and ceramic vessels. The results reveal abundant cereal husk phytoliths and starch residues within specialized storage buildings, providing the earliest archaeological evidence for a centralized storage complex in China. Stored resources included millet, rice, Job’s tears, Triticeae, and diverse underground storage organs, including lily bulbs, lotus roots, and snake gourd roots, indicating that centralized storage extended beyond cereal grains. Fermentation-related starch damage, yeasts, and molds recovered from ceramic vessels further indicate on-site production of fermented beverages. The association of brewing with large-scale storage raises the possibility that some accumulated agricultural resources were processed into alcoholic beverages for consumption beyond the site. Together with regional settlement patterns, the architectural and microbotanical evidence identifies Shizhuang as a specialized storage complex potentially supporting regional provisioning under emerging political authorities. These findings suggest that the material and organizational foundations of institutionalized staple finance began to develop before the emergence of China’s earliest states.",
+      "field": "pnas",
+      "affiliation": "Department of Archaeology and Museology, School of History and Culture, Henan University"
+    },
+    {
+      "title": "Light and interception capacity shape ecosystem light use efficiency globally",
+      "journal": "Nature Communications",
+      "date": "2026-12-15",
+      "doi": "10.1038/s41467-026-80386-y",
+      "url": "https://doi.org/10.1038/s41467-026-80386-y",
+      "abstract": "Abstract Ecosystem light use efficiency (LUE) is a critical determinant of carbon sequestration, but its spatial variability and drivers remain poorly constrained. Here, we provide a global quantification of the biogeographical controls of LUE, focusing on three principal variants: maximum, incident, and actual LUE. Using 510 eddy-covariance sites across biomes, we demonstrate that they range from 0.55-4.84, 0.07-1.24, and 0.44-2.54 gC MJ⁻¹, respectively. Maximum and incident LUE peak in the tropics, while actual LUE maximizes in subtropical and temperate croplands. Light and interception capacity—represented by diffuse radiation fraction, leaf chlorophyll content, and canopy structure captures 70-83% of variations, contrary to prior hydrothermal controls. Crucially, maximum and incident LUE varied across climatic gradients, whereas actual LUE showed less climatic sensitivity. Maximum LUE was dependent on canopy physiology, while incident and actual LUE were synergistically regulated by canopy structure and physiology. Notably, we identify trade-offs between maximum LUE and growing season length, and between actual LUE and vegetation density, consistent with Eco-evolutionary Optimality principles: ecosystems compensate for shorter seasons or fewer leaves by enhancing LUE. Our findings reveal how environmental adaptations shape LUE and underscore the importance of incorporating LUE dynamics into LUE-based models to improve projections of the terrestrial carbon cycle.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Author Correction: Overexpression of receptor-like kinase ERECTA improves thermotolerance in rice and tomato",
       "journal": "Nature Biotechnology",
@@ -21,6 +61,16 @@
       "abstract": "",
       "field": "nature",
       "affiliation": ""
+    },
+    {
+      "title": "A conserved helical filament architecture of DMC1 underlies meiotic recombination",
+      "journal": "PNAS",
+      "date": "2026-12-14",
+      "doi": "10.1073/pnas.2625530123",
+      "url": "https://doi.org/10.1073/pnas.2625530123",
+      "abstract": "Meiotic recombination reshuffles genetic information between homologous chromosomes, contributing to genetic diversity and evolution, and is mediated by the meiosis-specific RecA-family recombinase DMC1, which forms adenosine triphosphate (ATP)-dependent nucleoprotein filaments to facilitate single end invasion. However, previous apo-state DMC1 structures predominantly adopted compact octameric ring conformations, and the molecular basis underlying this resting-state architecture remained unclear. In particular, the contribution of the N-terminal domain (NTD) could not be fully assessed because this region was either unresolved or absent in previous structures. Here, we report the 2.69 Å apo-state crystal structure of Arabidopsis thaliana DMC1 lacking the NTD-N1 region while retaining the remaining AtDMC1 sequence, including the structured NTD-N2 region, revealing a right-handed helical filament architecture. Human DMC1 lacking the corresponding NTD-N1 region adopts a similar apo-state helical organization, suggesting that this filament architecture is conserved across species. The retained NTD-N2 region contributes to interprotomer interactions that stabilize filament assembly, whereas NTD deletion and targeted mutations impair filament organization, DNA binding, and strand exchange activity; NTD deletion further compromises meiotic recombination in Arabidopsis . Together, these findings support a model in which the NTD likely acts as a DNA-independent structural adaptor that promotes and stabilizes a conserved helical DMC1 filament before DNA engagement, providing insights into the structural regulation of meiotic recombination.",
+      "field": "pnas",
+      "affiliation": "Guangdong Basic Research Center of Excellence for Precise Breeding of Future Crops, Guangdong Laboratory for Lingnan Modern Agriculture, Guangdong Provincial Key Laboratory for the Development Biology and Environmental Adaptation of Agricultural Organisms, Engineering Research Center of Southern Soybean, Ministry of Education, College of Life Sciences, South China Agricultural University"
     },
     {
       "title": "Missing steps of mitochondrial translation initiation involving mtIF3 interaction with initiator tRNA identified in plants",
@@ -181,36 +231,6 @@
       "abstract": "Nitrate promotes plant shoot growth, which is fundamental to photosynthesis, biomass, reproduction, and integrated carbon-nitrogen growth networks by unknown molecular mechanisms. Real-time single-cell imaging with a NIN-like protein 7 (NLP7)–based biosensor revealed rapid root-to-shoot nitrate mobilization. Cytoplasmic NLP7-triggered Ca 2+ signature drives group-III calcium-sensor protein kinase (CPK)–mediated shoot expansion. CPK10 phosphorylates regulatory-associated protein of TOR 1 (RAPTOR1) and initiates shoot-specific target of rapamycin (TOR)–dependent transcriptome and translatome reprogramming, which is distinct from nuclear primary nitrate responses. Ca 2+ -CPK-TOR signaling enhances translation, ribosome and chloroplast biogenesis, and proliferation and expansion while repressing immune and cell-death programs. We identified N-motifs in the 5′ leaders of 424 transcripts that enhance translation through nitrate-TOR signaling, featuring pilot transcription factors that coordinate chloroplast protein translocation and nuclear-plastid transcription. Our findings define NLP7-CPK-TOR circuitry as a missing link in nitrate-accelerated shoot growth and functions, which are central to crop productivity and ecosystem sustainability.",
       "field": "science",
       "affiliation": "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production and College of Life Sciences, Northwest Agriculture and Forestry University, Yangling, Shaanxi, China."
-    },
-    {
-      "title": "Structural basis of CO 2 /HCO 3 − perception by plant protein kinase heterodimer",
-      "journal": "Science",
-      "date": "2026-12-10",
-      "doi": "10.1126/science.aei5238",
-      "url": "https://doi.org/10.1126/science.aei5238",
-      "abstract": "Stomatal movements balance photosynthesis and water loss in plants. CO 2 elevation induces binding of Arabidopsis MAP kinases to the Raf-like kinase HT1, suggesting a role in stomatal CO 2 -sensing. Here we report a cryo-EM structure of the MPK4-HT1 complex under elevated CO 2 /HCO 3 − . The unique face-to-back kinase dimer architecture, with the HT1 catalytic domain projecting outward, suggests CO 2 -dependent conformational inhibition of HT1 kinase. An HT1 tyrosine and MPK4 activation-loop residues surround interfacial density consistent with bicarbonate. Computational analyses supported preferential bicarbonate binding that stabilizes the electrostatic network. Mutations at the putative bicarbonate-binding interface impaired CO 2 -induced kinase dimerization and stomatal closure. These findings identify a structural basis for CO 2 /HCO 3 − co-sensing by HT1 and MPK4 and suggest a mechanism by which CO 2 elevation regulates protein kinase activity.",
-      "field": "science",
-      "affiliation": "Laboratory for Protein Functional and Structural Biology, RIKEN Center for Integrative Medical Sciences; Yokohama, Kanagawa, Japan."
-    },
-    {
-      "title": "The contribution of animal pollinators to world crops",
-      "journal": "Nature",
-      "date": "2026-12-09",
-      "doi": "10.1038/s41586-026-11389-4",
-      "url": "https://doi.org/10.1038/s41586-026-11389-4",
-      "abstract": "Abstract Pollinator-dependent crops are expanding worldwide 1 , while many stressors contribute to declines in pollinator populations 2 . This growing reliance on pollination services, coupled with shrinking pollinator populations, underscores a critical intersection between environmental conservation and food security in the Anthropocene. Whereas much of the research on pollinator contribution has focused on globally produced crops like coffee and apples 3,4 , overlooked regional crops, such as açaí or niger seed, also provide invaluable nutritional, economic and climate resilience benefits to local communities 5,6 . Here we present a meta-analysis with data from 893 studies across 80 countries to examine the contribution of animal pollination to yield and quality in 436 crops (182 global, 254 regional). We assess the contribution of 55 managed pollinator species and document 1,041 flower-visiting taxa. We found that nearly 90% of crops benefit from animal pollination in terms of yield or quality, with pollinators being responsible for 13.4% of the total annual crop production worldwide. The absence of pollinators reduces crop yield by 55% and quality by 30% on average across all crops. Notably, regional crops benefit more from animal pollination than global crops. Our findings reveal that the reliance of agriculture on animal pollination is significantly greater than previously estimated 1,7 , underscoring the critical role of diverse pollinator communities in sustaining crop production across various scales and ensuring food security and resilience worldwide.",
-      "field": "nature",
-      "affiliation": ""
-    },
-    {
-      "title": "Multiple routes to red-shifted chlorophyll d-based photosynthesis",
-      "journal": "Nature Communications",
-      "date": "2026-12-09",
-      "doi": "10.1038/s41467-026-80215-2",
-      "url": "https://doi.org/10.1038/s41467-026-80215-2",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
     }
   ]
 }
