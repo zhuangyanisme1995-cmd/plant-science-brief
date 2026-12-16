@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-15T23:59:22.258Z",
+  "generatedAt": "2026-12-16T15:01:03.138Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Natural variation in a conserved MATE26 signaling module coordinates sodium homeostasis and salt tolerance in rice",
+      "journal": "Nature Genetics",
+      "date": "2026-12-16",
+      "doi": "10.1038/s41588-026-02875-6",
+      "url": "https://doi.org/10.1038/s41588-026-02875-6",
+      "abstract": "",
+      "field": "nature-genetics",
+      "affiliation": ""
+    },
+    {
+      "title": "Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+      "journal": "Nature Genetics",
+      "date": "2026-12-16",
+      "doi": "10.1038/s41588-026-02897-0",
+      "url": "https://doi.org/10.1038/s41588-026-02897-0",
+      "abstract": "",
+      "field": "nature-genetics",
+      "affiliation": ""
+    },
+    {
+      "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
+      "journal": "Nature Communications",
+      "date": "2026-12-16",
+      "doi": "10.1038/s41467-026-80489-6",
+      "url": "https://doi.org/10.1038/s41467-026-80489-6",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "EffectorGeneP enables accurate gene annotation in eukaryotic pathogen genomes from infection transcriptomes",
+      "journal": "Nature Communications",
+      "date": "2026-12-16",
+      "doi": "10.1038/s41467-026-81102-6",
+      "url": "https://doi.org/10.1038/s41467-026-81102-6",
+      "abstract": "Abstract Accurate gene annotation is crucial for inference of biological knowledge from genomes. However, non-canonical genes such as orphan or single-exon genes as well as those residing in rapidly evolving regions are routinely dismissed in annotation pipelines. In eukaryotic pathogen genomes, this disproportionately affects the annotation of genes encoding disease-promoting effector proteins. We introduce EffectorGeneP, a machine learning tool that self-trains on transcript data, predicts the most likely coding sequence from transcripts and effectively separates bona fide genes from transcriptional noise. EffectorGeneP annotates over 95% of known effectors correctly, while other methods annotate 15%-79%. We show that EffectorGeneP expands the predicted secretome of pathogens by over a third and that high-throughput screening of an effector library in plant protoplasts uncovers the previously poorly annotated AvrSr26 gene family in the wheat stem rust fungus. EffectorGeneP decodes genomes at unprecedented resolution and will enable the study of biological processes in important pathogen species.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
+      "journal": "Nature Communications",
+      "date": "2026-12-16",
+      "doi": "10.1038/s41467-026-80713-3",
+      "url": "https://doi.org/10.1038/s41467-026-80713-3",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping",
       "journal": "Nature Communications",
@@ -201,36 +251,6 @@
       "abstract": "Spinal cord injury (SCI) causes permanent neurological disability, and current treatments rarely restore neural connectivity or functional recovery. Electrical stimulation (ES) can promote axonal regrowth, neuronal differentiation, and neural connectivity, whereas existing wired electrode systems are rigid, invasive, and poorly compatible with the complex three-dimensional spinal microenvironment. Here, we introduce a soft hydrogel-based magnetoelectric generator (Mag-e-Gel) that wirelessly generates localized ES in situ under changing magnetic field to drive neural regeneration. Mag-e-Gel contains a phase-separated architecture composed of a continuous polythiophene-rich conductive network embedded within a supramolecular, cell-adaptive hydrogel matrix that supports neural stem cell (NSC) survival and differentiation. Upon exposure to a rotating magnetic field (RMF), Mag-e-Gel generates neuroinductive microcurrents throughout the continuous and cell-encircling pericellular polythiophene-rich network proximal to the membrane of encapsulated NSCs without any tethered hardware, enabling effective remote electrical modulation of the encapsulated cells and adjacent spinal structures. The RMF-induced currents activate Wnt/β-catenin signaling and up-regulate tissue-type plasminogen activator (t-PA) expression of encapsulated NSCs to promote axonal outgrowth while suppressing fibrotic scarring. In both rat and canine SCI models, Mag-e-Gel promotes robust neuronal differentiation, axonal extension, synaptic reconnection, and motor function recovery under RMF. This hydrogel magnetoelectric generator overcomes the mechanical and biological limitations of conventional ES devices, offering a soft, wireless, and cell-interactive platform for electrical stimulation–guided neural regeneration.",
       "field": "science-advances",
       "affiliation": "School of Biomedical Sciences and Engineering, Guangzhou International Campus, South China University of Technology, Guangzhou 511442, P.R. China."
-    },
-    {
-      "title": "Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth",
-      "journal": "Science",
-      "date": "2026-12-10",
-      "doi": "10.1126/science.aei9115",
-      "url": "https://doi.org/10.1126/science.aei9115",
-      "abstract": "In plants, trehalose 6-phosphate (T6P) signals sucrose availability and promotes growth by inhibiting SUCROSE NON-FERMENTING 1 (SNF1)-RELATED PROTEIN KINASE 1 (SnRK1) through poorly understood mechanisms. Here, we identify catalytically inactive class II T6P synthases (TPS-II) as T6P sensors mediating SnRK1 inhibition. In Arabidopsis thaliana , loss of TPS5/6/7 severely compromised growth, particularly in roots, with metabolic signatures indicative of T6P insensitivity and defective sucrose utilization. SnRK1 knockdown largely rescued growth, implicating SnRK1 misregulation in the mutant phenotype. T6P binds TPS-II proteins, promoting their interaction with SnRK1 and inhibiting kinase activity. Cross-linking mass spectrometry and structural modelling revealed the conformational changes underlying this inhibition. Together, our results establish TPS-II proteins as T6P sensors that couple sucrose availability to SnRK1 inhibition, thereby promoting anabolism and growth.",
-      "field": "science",
-      "affiliation": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa, Oeiras, Portugal."
-    },
-    {
-      "title": "Unlocking the potential of rice ratooning for sustainable global rice supply",
-      "journal": "PNAS",
-      "date": "2026-12-10",
-      "doi": "10.1073/pnas.2630328123",
-      "url": "https://doi.org/10.1073/pnas.2630328123",
-      "abstract": "Feeding growing population with limited land and water resources requires sustainable solutions that accelerate crop production increases on existing farmland. Here we investigate whether modern rice ratooning, an ancient practice that produces a second rice crop without reseeding, can provide such a boost. Traditional ratooning is not widely practiced due to low and variable ratoon yield. Recent research identified new varieties and optimal agronomic practices to alleviate these constraints in China, the world’s largest rice producer. Rapid ratoon adoption in the past decade provided an opportunity to evaluate the environmental and economic performance of modern ratoon systems on a large scale. Field experiments combined with farm survey and machine learning found that ratoon rice expansion in China could increase production by 42 ± 3 Mt (+25%) and farm profits by US$19 ± 1 billion (+79%), while reducing greenhouse gas emissions by 26 ± 3 Mt CO 2 e (−15%). Assessment of existing global rice area for ratoon rice suitability identified that even when restricted to suitable areas under single rice cropping, ratoon rice expansion could increase harvested area by 78 ± 5 Mha and global rice supply by 32% (234 ± 12 Mt). Currently, approximately 74% of these potential production areas have favorable climatic conditions, while the remainder face risks from temperature extremes, drought, or excess rainfall. By the 2050s, climate change could further increase favorable rice land areas for ratooning. Rice ratooning offers a scalable pathway to adequate global rice supply without further land clearing, through ecological intensification.",
-      "field": "pnas",
-      "affiliation": "National Key Laboratory of Crop Genetic Improvement, Hubei Hongshan Laboratory, Key Laboratory of Crop Ecophysiology and Farming System in the Middle Reaches of the Yangtze River, Ministry of Agriculture and Rural Affairs of the People‘s Republic of China, Laboratory for Intelligent Food Security Governance, College of Plant Science and Technology, Huazhong Agricultural University"
-    },
-    {
-      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca 2+ -CPK-TOR circuitry to remodel shoot growth",
-      "journal": "Science",
-      "date": "2026-12-10",
-      "doi": "10.1126/science.aed2894",
-      "url": "https://doi.org/10.1126/science.aed2894",
-      "abstract": "Nitrate promotes plant shoot growth, which is fundamental to photosynthesis, biomass, reproduction, and integrated carbon-nitrogen growth networks by unknown molecular mechanisms. Real-time single-cell imaging with a NIN-like protein 7 (NLP7)–based biosensor revealed rapid root-to-shoot nitrate mobilization. Cytoplasmic NLP7-triggered Ca 2+ signature drives group-III calcium-sensor protein kinase (CPK)–mediated shoot expansion. CPK10 phosphorylates regulatory-associated protein of TOR 1 (RAPTOR1) and initiates shoot-specific target of rapamycin (TOR)–dependent transcriptome and translatome reprogramming, which is distinct from nuclear primary nitrate responses. Ca 2+ -CPK-TOR signaling enhances translation, ribosome and chloroplast biogenesis, and proliferation and expansion while repressing immune and cell-death programs. We identified N-motifs in the 5′ leaders of 424 transcripts that enhance translation through nitrate-TOR signaling, featuring pilot transcription factors that coordinate chloroplast protein translocation and nuclear-plastid transcription. Our findings define NLP7-CPK-TOR circuitry as a missing link in nitrate-accelerated shoot growth and functions, which are central to crop productivity and ecosystem sustainability.",
-      "field": "science",
-      "affiliation": "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production and College of Life Sciences, Northwest Agriculture and Forestry University, Yangling, Shaanxi, China."
     }
   ]
 }
