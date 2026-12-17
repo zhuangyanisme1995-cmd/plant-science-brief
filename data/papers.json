@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:01:03.138Z",
+  "generatedAt": "2026-12-17T10:44:34.812Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
     {
@@ -13,6 +13,16 @@
       "affiliation": ""
     },
     {
+      "title": "From junkyard to gold mine: The intricate genetic and epigenetic regulation mediated by plant introns",
+      "journal": "The Plant Cell",
+      "date": "2026-12-16",
+      "doi": "10.1093/plcell/koag391",
+      "url": "https://doi.org/10.1093/plcell/koag391",
+      "abstract": "Abstract Historically, the study of gene transcription regulation has been biased towards canonical promoters, disregarding the role of introns and -in popular opinion- relegating them to the status of “genetic junkyards”. However, as research advances, it is becoming increasingly difficult to ignore the complex, and often fundamental, impact of introns on transcriptional regulation and consequently on development. Therefore, in this review, we integrate the most relevant information on plant intron roles associated with intronic intrinsic properties and with intronic cis-regulatory elements. Specifically, we discuss intron roles in modulating host gene transcription and their influence on development. We also propose the existence of four types of promoters inside introns with different impacts on plant gene expression. We further highlight their involvement in epigenetic regulation, as recruiters of epigenetic factors and chromatin marks, and as sources of noncoding RNA or in the formation of chromatin loops. Based on these findings, we propose that introns can serve as platforms for epigenetic regulation.",
+      "field": "the-plant-cell",
+      "affiliation": "Laboratorio de Genética Molecular, Epigenética, Desarrollo y Evolución de plantas. Instituto de Ecología, Universidad Nacional Autónoma de México , 3er Circuito Ext. Junto a J. Botánico, Ciudad Universitaria. UNAM. México D.F. 04510, México"
+    },
+    {
       "title": "Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
       "journal": "Nature Genetics",
       "date": "2026-12-16",
@@ -20,16 +30,6 @@
       "url": "https://doi.org/10.1038/s41588-026-02897-0",
       "abstract": "",
       "field": "nature-genetics",
-      "affiliation": ""
-    },
-    {
-      "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
-      "journal": "Nature Communications",
-      "date": "2026-12-16",
-      "doi": "10.1038/s41467-026-80489-6",
-      "url": "https://doi.org/10.1038/s41467-026-80489-6",
-      "abstract": "",
-      "field": "nature-communications",
       "affiliation": ""
     },
     {
@@ -43,6 +43,26 @@
       "affiliation": ""
     },
     {
+      "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
+      "journal": "Nature Communications",
+      "date": "2026-12-16",
+      "doi": "10.1038/s41467-026-80489-6",
+      "url": "https://doi.org/10.1038/s41467-026-80489-6",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat",
+      "journal": "Science Advances",
+      "date": "2026-12-16",
+      "doi": "10.1126/sciadv.aei8333",
+      "url": "https://doi.org/10.1126/sciadv.aei8333",
+      "abstract": "Grain size and weight are essential determinants of wheat yield that depend on precise developmental coordination between the embryo and endosperm. Through a genome-wide association study for yield-related traits in natural wheat populations, we identified a major locus governing grain size and mapped it to TaBBM-B1 , an APETALA2/ETHYLENE RESPONSE FACTOR (AP2/ERF) transcription factor previously known primarily for initiating plant cell totipotency. Using single-cell and spatial transcriptomics, we revealed that unlike the typical embryo-restricted pattern of canonical BABY BOOMs (BBMs), TaBBM-B1 expression extends to the embryo-endosperm interface. This spatial expansion indicates that in wheat, TaBBM-B1 functions not only in promoting embryo development but also in orchestrating coordinated seed development. Molecular characterization uncovered a hierarchical regulatory module in which the AT-hook factor TaAHL10-B1 directly activates TaBBM-B1 transcription. TaBBM-B1 subsequently interacts physically with TaWRKY41-B1 to up-regulate TacAGPS1a-A1 , a core starch biosynthesis enzyme, thereby driving nutrient accumulation in the endosperm. Natural polymorphisms in both the promoter and coding regions of TaBBM-B1 modulate this regulatory module and contribute to grain size variation across wheat accessions. Introgression of the favorable TaBBM-B1 haplotype into small-grain varieties notably increased grain weight. These findings define a TaBBM-B1–TaWRKY41-B1 regulatory module that integrates embryonic growth with endosperm nutrient allocation to determine grain size, revealing an unexpected role for TaBBM-B1 in wheat and providing a molecular framework for improving wheat yield.",
+      "field": "science-advances",
+      "affiliation": "State Key Laboratory of Wheat Improvement, Peking University Institute of Advanced Agricultural Sciences, Shandong Laboratory of Advanced Agricultural Sciences in Weifang, Weifang, Shandong 261325, China."
+    },
+    {
       "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
       "journal": "Nature Communications",
       "date": "2026-12-16",
@@ -51,6 +71,26 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
+    },
+    {
+      "title": "PeroxiRUBY: A colorimetric reporter of peroxisomal protein import defects in Arabidopsis thaliana",
+      "journal": "PNAS",
+      "date": "2026-12-16",
+      "doi": "10.1073/pnas.2635681123",
+      "url": "https://doi.org/10.1073/pnas.2635681123",
+      "abstract": "The segregation of metabolism in eukaryotic cells requires the movement of proteins from their cytosolic site of synthesis into the lumen of organelles. Peroxisomes achieve this sorting using proteins known as peroxins. Characterizing import-defective mutants in Arabidopsis has broadened our understanding of peroxisome biology, but screens to identify such mutants often rely on nonspecific measures, such as seedling growth. To facilitate the discovery of additional peroxisomal import mutants, we developed a reporter that drives red pigment accumulation when import is impeded. The system uses a synthetic transcription factor with appended peroxisomal targeting signals that is sequestered in peroxisomes when import is functional. Failure to import the transcription factor into peroxisomes results in its nuclear localization and production of enzymes that synthesize the red beet pigment betanin. We named this reporter “PeroxiRUBY” and used it to characterize existing peroxisomal import mutants and to isolate new mutants, including alleles defective in peroxins (PEX2 and PEX14) and peroxisomal proteases (DEG15 and LON2). Intriguingly, we recovered multiple deg15 alleles in this screen, implying that failure to remove N-terminal peroxisomal-targeting signals by the peroxisomal protease DEG15 impairs peroxisomal import. The PeroxiRUBY-based screen is a facile and effective method for detecting peroxisome import defects in Arabidopsis that could be adapted for other organelles and organisms.",
+      "field": "pnas",
+      "affiliation": "Biosciences Department, Rice University"
+    },
+    {
+      "title": "HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance",
+      "journal": "Science Advances",
+      "date": "2026-12-16",
+      "doi": "10.1126/sciadv.aek6005",
+      "url": "https://doi.org/10.1126/sciadv.aek6005",
+      "abstract": "Heat shock (HS) severely affects plant growth and yield. The plant HS response involves multilayered regulation. Although the transcriptional role of HEAT SHOCK FACTOR A1 (HSFA1) on protein-coding genes under HS is well established, the importance of translational regulation remains largely unknown. Here, we identified heat-induced long noncoding RNAs (lncRNAs) in Arabidopsis , most requiring HSFA1 for their activation and containing heat shock elements (HSEs) in their promoters. We focused on the HS-induced lncRNA YAN “焱”. Under HS, HSFA1 directly binds to HSEs in the YAN promoter and induces its transcription. YAN interacts with the COMPASS component WDR5a, leading to H3K4me3 enrichment at translation-related loci. This enhances global translation efficiency and accumulation of HS proteins, thereby reinforcing heat tolerance. Our work uncovered a translational-level regulatory function for HSFA1-lncRNA modules during HS, providing promising avenues for enhancing crop resilience.",
+      "field": "science-advances",
+      "affiliation": "Ministry of Education Key Laboratory of Molecular and Cellular Biology, Hebei Collaboration Innovation Center for Cell Signaling and Environmental Adaptation, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Sciences, Hebei Normal University, Shijiazhuang 050024, China."
     },
     {
       "title": "Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping",
@@ -221,36 +261,6 @@
       "abstract": "Understanding how evolution generates diverse anatomical patterns is a central question in biology. The plant root cortex provides an ideal model for addressing this question because its organization varies widely among species, facilitating adaptation to distinct ecological niches and contributing substantially to the evolutionary success of land plants. Here, we show that, in plants with multiple cortex layers, the hormone cytokinin promotes cortex multiplicity by cooperating with the transcription factor SHORTROOT (SHR) to reinforce expression of the cyclin gene CYCD6;1 . This regulatory circuit is absent in Arabidopsis , which forms a single cortex layer; however, its reintroduction increases the cortex layer number. Our findings identify the cytokinin- CYCD6;1 module as a core developmental mechanism underlying anatomical diversification during evolution.",
       "field": "science-advances",
       "affiliation": "Department of Biology and Biotechnology “Charles Darwin”, Sapienza University of Rome, via dei Sardi, 70, 00185 Rome, Italy."
-    },
-    {
-      "title": "Extracellular salicylic acid activates immune signaling through cell-surface receptors",
-      "journal": "Science Advances",
-      "date": "2026-12-11",
-      "doi": "10.1126/sciadv.aej3565",
-      "url": "https://doi.org/10.1126/sciadv.aej3565",
-      "abstract": "Salicylic acid (SA) is a central immune hormone that accumulates in both intracellular and extracellular compartments during pathogen infection. While intracellular SA signaling is well established, whether extracellular SA (eSA) directly activates immune responses remains unknown. Here, we show that eSA functions as an extracellular signal potentially sensed by the plasma membrane–localized lectin receptor kinases LecRK-I.8 and LecRK-VI.2 in Arabidopsis . The extracellular domains of both receptors bind SA with micromolar affinity, SA rapidly induces LecRK-I.8 phosphorylation, and the kinase activities of LecRK-I.8 and LecRK-VI.2 are required for downstream signaling. Moreover, mutagenesis of a computationally predicted binding pocket in LecRK-VI.2 abolishes SA binding and immune function, providing evidence for receptor-mediated perception. Genetic analyses further demonstrate that LecRK receptors are required for SA-induced resistance, transcriptional reprogramming, and phosphoproteomic responses. Together, these findings expand current models of SA signaling by suggesting a potential receptor-mediated cell-surface sensing mechanism for a classical immune hormone.",
-      "field": "science-advances",
-      "affiliation": "Department of Microbiology and Cell Science, University of Florida, P.O. Box 110700, Gainesville, FL 32611, USA."
-    },
-    {
-      "title": "Mechanical remodeling of the cellulose network controls growth direction in plant cells",
-      "journal": "Science Advances",
-      "date": "2026-12-11",
-      "doi": "10.1126/sciadv.aei4655",
-      "url": "https://doi.org/10.1126/sciadv.aei4655",
-      "abstract": "Cell elongation is a widespread process in living systems and is essential for shaping tissues, organs, and whole organisms. In plants, prevailing models propose that cell elongation requires microtubule-guided cellulose synthesis to produce unidirectionally oriented cellulose microfibrils forcing growth in one direction only. Using a single-cell system to observe the onset of elongation, we found that cellulose is synthesized as a reticulated network and not as oriented arrays. During growth, this network ruptures at its weakest point, causing circumferential stretching that reorients existing cellulose fibers to perpendicular orientation and hence, stabilizes the emerging elongation axis. Microtubules showed no detectable global alignment during this transition, although microtubule perturbation altered cellulose-network architecture. We thus identify a mechanical feedback mechanism of cellulose fiber reorientation that is independent of cellulose synthesis and microtubule orientation, challenging existing growth models.",
-      "field": "science-advances",
-      "affiliation": "The Mechanobiology Laboratory, Department of Plant Molecular Biology, University of Lausanne, Lausanne CH-1015, Switzerland."
-    },
-    {
-      "title": "Wireless pericellular electrostimulation promotes spinal cord regeneration via a cell-adaptable magnetoelectric hydrogel biointerface",
-      "journal": "Science Advances",
-      "date": "2026-12-11",
-      "doi": "10.1126/sciadv.aeh7110",
-      "url": "https://doi.org/10.1126/sciadv.aeh7110",
-      "abstract": "Spinal cord injury (SCI) causes permanent neurological disability, and current treatments rarely restore neural connectivity or functional recovery. Electrical stimulation (ES) can promote axonal regrowth, neuronal differentiation, and neural connectivity, whereas existing wired electrode systems are rigid, invasive, and poorly compatible with the complex three-dimensional spinal microenvironment. Here, we introduce a soft hydrogel-based magnetoelectric generator (Mag-e-Gel) that wirelessly generates localized ES in situ under changing magnetic field to drive neural regeneration. Mag-e-Gel contains a phase-separated architecture composed of a continuous polythiophene-rich conductive network embedded within a supramolecular, cell-adaptive hydrogel matrix that supports neural stem cell (NSC) survival and differentiation. Upon exposure to a rotating magnetic field (RMF), Mag-e-Gel generates neuroinductive microcurrents throughout the continuous and cell-encircling pericellular polythiophene-rich network proximal to the membrane of encapsulated NSCs without any tethered hardware, enabling effective remote electrical modulation of the encapsulated cells and adjacent spinal structures. The RMF-induced currents activate Wnt/β-catenin signaling and up-regulate tissue-type plasminogen activator (t-PA) expression of encapsulated NSCs to promote axonal outgrowth while suppressing fibrotic scarring. In both rat and canine SCI models, Mag-e-Gel promotes robust neuronal differentiation, axonal extension, synaptic reconnection, and motor function recovery under RMF. This hydrogel magnetoelectric generator overcomes the mechanical and biological limitations of conventional ES devices, offering a soft, wireless, and cell-interactive platform for electrical stimulation–guided neural regeneration.",
-      "field": "science-advances",
-      "affiliation": "School of Biomedical Sciences and Engineering, Guangzhou International Campus, South China University of Technology, Guangzhou 511442, P.R. China."
     }
   ]
 }
