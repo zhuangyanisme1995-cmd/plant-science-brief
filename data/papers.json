@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-18T10:16:53.715Z",
+  "generatedAt": "2026-12-19T09:50:34.661Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Natural variation in BnaA03.DAR2 promoter modulates seed weight by regulating GA biosynthesis in Brassica napus",
+      "journal": "The Plant Cell",
+      "date": "2026-12-18",
+      "doi": "10.1093/plcell/koag378",
+      "url": "https://doi.org/10.1093/plcell/koag378",
+      "abstract": "Abstract Seed weight is critical for crop yield, yet the genetic mechanisms underlying its natural variation remain largely unknown. Through a genome-wide association study, we identified a 12-bp deletion (indel) in the promoter region of BnaA03.DAR2 that is strongly associated with thousand-seed weight (TSW) in Brassica napus. This functional variant increases BnaA03.DAR2 transcription, resulting in an average increase of 35.54% in TSW. Functional analyses revealed that BnaA03.DAR2 positively regulated TSW by increasing cell expansion and gibberellin levels, which modulated seed weight without altering seed number per silique and silique number per plant in B. napus. Furthermore, we determined that BnaA03.DAR2 interacted with and induced the proteasomal degradation of the transcriptional repressor BnaTCP9. BnaTCP9 negatively regulated TSW and directly repressed the expression of an endogenous gibberellin (GA) biosynthesis gene BnaGA20ox3. Our findings reveal a novel natural elite allele that increases seed weight by modulating BnA03.DAR2 expression, providing a promising molecular resource to increase yield.",
+      "field": "the-plant-cell",
+      "affiliation": "Hubei Key Laboratory of Edible Wild Plants Conservation & Utilization, Hubei, Normal University , Huangshi, 435002 ,"
+    },
+    {
+      "title": "A green leaf volatile reduces caterpillar olfactory–driven dopamine signaling to inhibit escape from parasitoids",
+      "journal": "PNAS",
+      "date": "2026-12-18",
+      "doi": "10.1073/pnas.2615680124",
+      "url": "https://doi.org/10.1073/pnas.2615680124",
+      "abstract": "Herbivore-induced plant volatiles (HIPVs) are widely recognized as indirect plant defense signals that recruit natural enemies of herbivores. However, their role in directly manipulating herbivore defensive behavior is not well understood. Here, we investigated the role of highly conserved, wound-induced green leaf volatiles in the interaction between maize, the pest oriental armyworm ( Mythimna separata ) and its principal parasitoid Microplitis mediator . Field experiments revealed that ( Z )-3-hexen-1-yl acetate (HAC) significantly enhances parasitoid success. Unexpectedly, this benefit did not arise from parasitoid attraction or caterpillar resistance, but from the suppression of caterpillar escape responses from parasitoids. HAC specifically suppressed caterpillar mobility in response to ovipositor stings. CRISPR/Cas9 knockout of the oriental armyworm olfactory coreceptor demonstrated that caterpillar olfactory perception of HAC is required for the suppression of escape responses. Further analyses revealed that HAC perception leads to the suppression of the dopamine pathway, and thereby reduces the escape responses of caterpillars upon parasitoid attack. Our study uncovers that HIPVs can enhance parasitoid success by “calming” caterpillars. This finding enhances our understanding of plant–herbivore–parasitoid interactions and offers new opportunities to improve biological control through HIPVs.",
+      "field": "pnas",
+      "affiliation": "State Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University"
+    },
+    {
+      "title": "Local habitat quality and landscape effects on plant-pollinator network functioning and robustness across Europe",
+      "journal": "Nature Communications",
+      "date": "2026-12-18",
+      "doi": "10.1038/s41467-026-81198-w",
+      "url": "https://doi.org/10.1038/s41467-026-81198-w",
+      "abstract": "Abstract Understanding what shapes plant-pollinator interaction networks in human-dominated landscapes is key to assess and predict impacts on ecosystem functioning. However, we currently lack a synthesis that assesses how network architecture, functioning and robustness to extinctions are affected by direct and indirect effects of local habitat quality (flower richness), landscape-use intensity and honeybee abundance. Here, we use structural equation modelling on 33 datasets comprising interaction networks between wild bees, hoverflies and their forage plants across 618 European agricultural landscapes to disentangle these pathways. Local flower richness has much stronger effects on network architecture, functioning and robustness than landscape drivers, with landscape intensity only weakly and indirectly affecting networks by promoting common pollinator species and decreasing foraging specialisation of wild pollinators. Network robustness and functional complementarity of pollinators increase with flower species richness directly, and indirectly by increasing abundance and foraging specialisation of pollinators, but these predictors decrease mean pollination service index. However, pollinator richness elevates mean pollination service index and, in turn, reproductive success of tested plant species. Honeybee abundance only weakly affects network architecture and functional complementarity. Thus, across Europe, local habitat quality is crucial to sustain diverse pollinator communities and stable interaction networks ensuring wild plant pollination.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "A distinct RNA-directed DNA methylation mechanism drives the pioneering round of DNA methylation in plants",
+      "journal": "Science Advances",
+      "date": "2026-12-18",
+      "doi": "10.1126/sciadv.ael4103",
+      "url": "https://doi.org/10.1126/sciadv.ael4103",
+      "abstract": "DNA methylation mechanisms have been deeply characterized in plants, however, all of the known pathways require pre-existing DNA or histone methylation to perpetually retarget the next round of DNA methylation. In contrast, de novo methylation and silencing of newly introduced transposable elements, viruses and transgenes designed to improve agronomic traits are not well understood. We dissected the pioneering round of de novo DNA methylation and found that this process of RNA-directed DNA methylation is mechanistically distinct from perpetual cycling pathways. We find that the most upstream factor is ARGONAUTE4 (AGO4), which can target a nascent RNA Polymerase II transcript. AGO4 is essential for the downstream recruitment of the specialized RNA Polymerase V (Pol V), but this does not occur through the known modes of Pol V recruitment. We uncover a sequential core mechanism of siRNA generation - AGO4 recruitment - Pol II expression - Pol V transcription that operates to establish the first round of DNA methylation towards transgene silencing.",
+      "field": "science-advances",
+      "affiliation": "Donald Danforth Plant Science Center, St. Louis, MO 63132, USA."
+    },
+    {
+      "title": "Tree rings show global CO 2 -driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901",
+      "journal": "Science Advances",
+      "date": "2026-12-18",
+      "doi": "10.1126/sciadv.aem9401",
+      "url": "https://doi.org/10.1126/sciadv.aem9401",
+      "abstract": "Forests play a vital role in regulating global carbon and water cycles, but long-term physiological responses to rising carbon dioxide (CO 2 ) and climate change remain poorly quantified. Increases in water-use efficiency (WUE) have been widely reported, yet the contributions of photosynthesis and stomatal conductance remain poorly constrained. To disentangle the drivers of increasing WUE, we constrained a mechanistic photosynthesis model using tree-ring carbon isotopes and climate reanalysis to reconstruct photosynthesis, stomatal conductance, and transpiration since 1901 across 140 tree species worldwide. We find that photosynthesis increased by 25% and accounted for more than 60% of the gains in both intrinsic and actual WUE, whereas the Community Land Model 5 predicts a 3% decline in leaf-level photosynthesis. This discrepancy suggests that terrestrial biosphere models may underestimate long-term increases in leaf-level photosynthesis under rising atmospheric CO 2 , highlighting the value of isotope-derived physiological constraints for evaluating model responses.",
+      "field": "science-advances",
+      "affiliation": "Department of Biological and Ecological Engineering, Oregon State University, Corvallis, OR 97331, USA."
+    },
+    {
+      "title": "SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots",
+      "journal": "Science Advances",
+      "date": "2026-12-18",
+      "doi": "10.1126/sciadv.aeb4157",
+      "url": "https://doi.org/10.1126/sciadv.aeb4157",
+      "abstract": "Suberin lamellae (SLs) are primary extracellular barriers in plants that regulate mineral and water transport through endodermal cell layers. Suberin deposition in the root endodermis and stele is essential for plant responses to abiotic and biotic stresses, but the mechanism underlying the transport of suberin precursors remains unclear. Here, we report a polarized suberin deposition phenotype in the endodermis of Arabidopsis roots. We identified the plasma membrane–localized protein SPTP1, which promotes polarized suberin deposition. Protoplast assays revealed substrate-selective SPTP1-dependent activity toward C20 aliphatic compounds, which was impaired by the G17L substitution. SPTP1 was also associated with p -coumaric acid–related precursor homeostasis. Under normal conditions, SPTP1 regulates suberin thickness, while under NaCl stress, it is associated with an increased proportion of suberized cells. We further identified AtERF106 as a transcriptional repressor of SPTP1 , linking salinity signaling to the SPTP1-dependent control of suberin deposition. These findings define a substrate-selective and transcriptionally regulated module that connects suberin precursor handling to polarized endodermal barrier formation.",
+      "field": "science-advances",
+      "affiliation": "College of Resources and Environment, and Academy of Agricultural Sciences, Southwest University, Chongqing 400715, China."
+    },
     {
       "title": "EvoPlantMeth reveals DNA methylation patterns and functional relevance in plants through interpretable deep learning",
       "journal": "Nature Communications",
@@ -11,6 +71,16 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
+    },
+    {
+      "title": "Rooting the deep divergence of land plants",
+      "journal": "PNAS",
+      "date": "2026-12-18",
+      "doi": "10.1073/pnas.2536104124",
+      "url": "https://doi.org/10.1073/pnas.2536104124",
+      "abstract": "Unraveling the deep phylogenetic structure of embryophytes is essential for understanding their evolutionary success on land. However, pronounced phylogenetic dispute remains: While a majority of recent phylogenomic studies have recovered the monophyly of extant bryophytes in the presence of algal outgroups, the paraphyly of extant bryophytes has been shown to be the most supported scenario when using outgroup-free rooting methods. Here, we assembled a large-scale genome dataset encompassing 243 embryophyte species and 12 representative algal species to test the hypothesis of extant bryophyte monophyly. Across different substitution models, data recoding and trimming schemes, and species-tree inference methods, we recover strong support for bryophyte monophyly in the presence of multiple algal outgroup representatives; by varying the algal outgroup composition, we identified a notable outgroup effect that may significantly alter the inferred deep phylogenetic structure of embryophytes. We show that 1) the outgroup effect may be underpinned by a range of site-wise and branch-wise factors that can lead to systematic bias; 2) bryophyte monophyly is consistently the best-supported scenario across three distinct outgroup-free rooting methods; and 3) there are prevalent phylogenomic discordance across genes and sites. Our data may help explain decades of difficulty in resolving the deep dichotomy of land plants. We propose that bryophyte monophyly may not be an artifact by outgroups but underpinned by genuine phylogenomic signals.",
+      "field": "pnas",
+      "affiliation": "Department of Applied Bioinformatics, Institute of Microbiology and Genetics, University of Göttingen"
     },
     {
       "title": "Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast",
@@ -111,86 +181,6 @@
       "abstract": "The segregation of metabolism in eukaryotic cells requires the movement of proteins from their cytosolic site of synthesis into the lumen of organelles. Peroxisomes achieve this sorting using proteins known as peroxins. Characterizing import-defective mutants in Arabidopsis has broadened our understanding of peroxisome biology, but screens to identify such mutants often rely on nonspecific measures, such as seedling growth. To facilitate the discovery of additional peroxisomal import mutants, we developed a reporter that drives red pigment accumulation when import is impeded. The system uses a synthetic transcription factor with appended peroxisomal targeting signals that is sequestered in peroxisomes when import is functional. Failure to import the transcription factor into peroxisomes results in its nuclear localization and production of enzymes that synthesize the red beet pigment betanin. We named this reporter “PeroxiRUBY” and used it to characterize existing peroxisomal import mutants and to isolate new mutants, including alleles defective in peroxins (PEX2 and PEX14) and peroxisomal proteases (DEG15 and LON2). Intriguingly, we recovered multiple deg15 alleles in this screen, implying that failure to remove N-terminal peroxisomal-targeting signals by the peroxisomal protease DEG15 impairs peroxisomal import. The PeroxiRUBY-based screen is a facile and effective method for detecting peroxisome import defects in Arabidopsis that could be adapted for other organelles and organisms.",
       "field": "pnas",
       "affiliation": "Biosciences Department, Rice University"
-    },
-    {
-      "title": "HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance",
-      "journal": "Science Advances",
-      "date": "2026-12-16",
-      "doi": "10.1126/sciadv.aek6005",
-      "url": "https://doi.org/10.1126/sciadv.aek6005",
-      "abstract": "Heat shock (HS) severely affects plant growth and yield. The plant HS response involves multilayered regulation. Although the transcriptional role of HEAT SHOCK FACTOR A1 (HSFA1) on protein-coding genes under HS is well established, the importance of translational regulation remains largely unknown. Here, we identified heat-induced long noncoding RNAs (lncRNAs) in Arabidopsis , most requiring HSFA1 for their activation and containing heat shock elements (HSEs) in their promoters. We focused on the HS-induced lncRNA YAN “焱”. Under HS, HSFA1 directly binds to HSEs in the YAN promoter and induces its transcription. YAN interacts with the COMPASS component WDR5a, leading to H3K4me3 enrichment at translation-related loci. This enhances global translation efficiency and accumulation of HS proteins, thereby reinforcing heat tolerance. Our work uncovered a translational-level regulatory function for HSFA1-lncRNA modules during HS, providing promising avenues for enhancing crop resilience.",
-      "field": "science-advances",
-      "affiliation": "Ministry of Education Key Laboratory of Molecular and Cellular Biology, Hebei Collaboration Innovation Center for Cell Signaling and Environmental Adaptation, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Sciences, Hebei Normal University, Shijiazhuang 050024, China."
-    },
-    {
-      "title": "Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping",
-      "journal": "Nature Communications",
-      "date": "2026-12-15",
-      "doi": "10.1038/s41467-026-80392-0",
-      "url": "https://doi.org/10.1038/s41467-026-80392-0",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "A fungal pathogen effector that shapes host plant microbiota kills bacteria through lipoteichoic acid binding and membrane disruption",
-      "journal": "PNAS",
-      "date": "2026-12-15",
-      "doi": "10.1073/pnas.2619152123",
-      "url": "https://doi.org/10.1073/pnas.2619152123",
-      "abstract": "Antimicrobial proteins (AMPs) are ancient and widespread molecules that contribute to survival across all domains of life. We previously showed that fungal plant pathogens secrete AMPs to suppress antagonistic members of the host microbiota and thereby promote host colonization. The soil-borne plant pathogen Verticillium dahliae employs the bactericidal protein VdAve1 for this purpose. Here, we elucidate the mode of action of VdAve1 and define its mechanism as a distinct type of antimicrobial activity. NMR analysis revealed that VdAve1 adopts a jelly-roll barrel-like fold. Functionally, VdAve1 disrupts bacterial plasma membranes, and synthetic peptides derived from its positively charged regions retain antimicrobial activity, indicating that these regions contribute to its function. We further show that the bacterial model system Bacillus subtilis responds to VdAve1 by modifying teichoic acids and that loss of these modifications increases bacterial sensitivity. Consistent with this, VdAve1 binds lipoteichoic acid (LTA), a major component of the Gram-positive cell wall. Together, our findings support a model in which VdAve1 binds LTA to localize at the bacterial surface, where it perturbs the plasma membrane, leading to membrane collapse and cell death.",
-      "field": "pnas",
-      "affiliation": "Institute for Plant Sciences, Cluster of Excellence on Plant Sciences, University of Cologne"
-    },
-    {
-      "title": "Earliest evidence for large-scale centralized storage during state formation in China (4000–3800 BP)",
-      "journal": "PNAS",
-      "date": "2026-12-15",
-      "doi": "10.1073/pnas.2628636123",
-      "url": "https://doi.org/10.1073/pnas.2628636123",
-      "abstract": "Centralized storage is considered a key component of early state formation because it enabled the control and redistribution of staple resources. Yet direct evidence for centralized storage remains rare because stored foods are seldom preserved and storage facilities are often difficult to identify. Here, we investigate plant storage and processing at the Late Longshan site of Shizhuang (4000–3800 BP) in the Central Plains of China, immediately preceding the emergence of the earliest regional state, using residue analyses of starch granules, phytoliths, and fungal remains recovered from architectural floors and ceramic vessels. The results reveal abundant cereal husk phytoliths and starch residues within specialized storage buildings, providing the earliest archaeological evidence for a centralized storage complex in China. Stored resources included millet, rice, Job’s tears, Triticeae, and diverse underground storage organs, including lily bulbs, lotus roots, and snake gourd roots, indicating that centralized storage extended beyond cereal grains. Fermentation-related starch damage, yeasts, and molds recovered from ceramic vessels further indicate on-site production of fermented beverages. The association of brewing with large-scale storage raises the possibility that some accumulated agricultural resources were processed into alcoholic beverages for consumption beyond the site. Together with regional settlement patterns, the architectural and microbotanical evidence identifies Shizhuang as a specialized storage complex potentially supporting regional provisioning under emerging political authorities. These findings suggest that the material and organizational foundations of institutionalized staple finance began to develop before the emergence of China’s earliest states.",
-      "field": "pnas",
-      "affiliation": "Department of Archaeology and Museology, School of History and Culture, Henan University"
-    },
-    {
-      "title": "Light and interception capacity shape ecosystem light use efficiency globally",
-      "journal": "Nature Communications",
-      "date": "2026-12-15",
-      "doi": "10.1038/s41467-026-80386-y",
-      "url": "https://doi.org/10.1038/s41467-026-80386-y",
-      "abstract": "Abstract Ecosystem light use efficiency (LUE) is a critical determinant of carbon sequestration, but its spatial variability and drivers remain poorly constrained. Here, we provide a global quantification of the biogeographical controls of LUE, focusing on three principal variants: maximum, incident, and actual LUE. Using 510 eddy-covariance sites across biomes, we demonstrate that they range from 0.55-4.84, 0.07-1.24, and 0.44-2.54 gC MJ⁻¹, respectively. Maximum and incident LUE peak in the tropics, while actual LUE maximizes in subtropical and temperate croplands. Light and interception capacity—represented by diffuse radiation fraction, leaf chlorophyll content, and canopy structure captures 70-83% of variations, contrary to prior hydrothermal controls. Crucially, maximum and incident LUE varied across climatic gradients, whereas actual LUE showed less climatic sensitivity. Maximum LUE was dependent on canopy physiology, while incident and actual LUE were synergistically regulated by canopy structure and physiology. Notably, we identify trade-offs between maximum LUE and growing season length, and between actual LUE and vegetation density, consistent with Eco-evolutionary Optimality principles: ecosystems compensate for shorter seasons or fewer leaves by enhancing LUE. Our findings reveal how environmental adaptations shape LUE and underscore the importance of incorporating LUE dynamics into LUE-based models to improve projections of the terrestrial carbon cycle.",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "Author Correction: Overexpression of receptor-like kinase ERECTA improves thermotolerance in rice and tomato",
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-14",
-      "doi": "10.1038/s41587-026-03428-2",
-      "url": "https://doi.org/10.1038/s41587-026-03428-2",
-      "abstract": "",
-      "field": "nature-biotechnology",
-      "affiliation": ""
-    },
-    {
-      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-      "journal": "Nature",
-      "date": "2026-12-14",
-      "doi": "10.1038/s41586-026-11517-0",
-      "url": "https://doi.org/10.1038/s41586-026-11517-0",
-      "abstract": "",
-      "field": "nature",
-      "affiliation": ""
-    },
-    {
-      "title": "A conserved helical filament architecture of DMC1 underlies meiotic recombination",
-      "journal": "PNAS",
-      "date": "2026-12-14",
-      "doi": "10.1073/pnas.2625530123",
-      "url": "https://doi.org/10.1073/pnas.2625530123",
-      "abstract": "Meiotic recombination reshuffles genetic information between homologous chromosomes, contributing to genetic diversity and evolution, and is mediated by the meiosis-specific RecA-family recombinase DMC1, which forms adenosine triphosphate (ATP)-dependent nucleoprotein filaments to facilitate single end invasion. However, previous apo-state DMC1 structures predominantly adopted compact octameric ring conformations, and the molecular basis underlying this resting-state architecture remained unclear. In particular, the contribution of the N-terminal domain (NTD) could not be fully assessed because this region was either unresolved or absent in previous structures. Here, we report the 2.69 Å apo-state crystal structure of Arabidopsis thaliana DMC1 lacking the NTD-N1 region while retaining the remaining AtDMC1 sequence, including the structured NTD-N2 region, revealing a right-handed helical filament architecture. Human DMC1 lacking the corresponding NTD-N1 region adopts a similar apo-state helical organization, suggesting that this filament architecture is conserved across species. The retained NTD-N2 region contributes to interprotomer interactions that stabilize filament assembly, whereas NTD deletion and targeted mutations impair filament organization, DNA binding, and strand exchange activity; NTD deletion further compromises meiotic recombination in Arabidopsis . Together, these findings support a model in which the NTD likely acts as a DNA-independent structural adaptor that promotes and stabilizes a conserved helical DMC1 filament before DNA engagement, providing insights into the structural regulation of meiotic recombination.",
-      "field": "pnas",
-      "affiliation": "Guangdong Basic Research Center of Excellence for Precise Breeding of Future Crops, Guangdong Laboratory for Lingnan Modern Agriculture, Guangdong Provincial Key Laboratory for the Development Biology and Environmental Adaptation of Agricultural Organisms, Engineering Research Center of Southern Soybean, Ministry of Education, College of Life Sciences, South China Agricultural University"
     }
   ]
 }
