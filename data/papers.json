@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-20T09:53:24.299Z",
+  "generatedAt": "2026-12-21T11:28:45.754Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Effective regulation of Ca2+-dependent resistance to Fusarium crown rot through lipid remodeling in wheat",
+      "journal": "Nature Communications",
+      "date": "2026-12-21",
+      "doi": "10.1038/s41467-026-80393-z",
+      "url": "https://doi.org/10.1038/s41467-026-80393-z",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Differentially evolved sesquiterpene synthases contribute to natural variation of dendrobine accumulation in Dendrobium plants",
+      "journal": "Nature Communications",
+      "date": "2026-12-21",
+      "doi": "10.1038/s41467-026-80578-6",
+      "url": "https://doi.org/10.1038/s41467-026-80578-6",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Molecular basis of glucosinolate binding and translocation in plant GTR1/NPF2.10",
+      "journal": "Nature Communications",
+      "date": "2026-12-20",
+      "doi": "10.1038/s41467-026-79936-1",
+      "url": "https://doi.org/10.1038/s41467-026-79936-1",
+      "abstract": "Abstract Plants rely on specialized metabolites as chemical defenses, and conversely, accumulation of defense molecules can compromise crop quality, underscoring the need to clarify how the distribution of such compounds is established. Although several transporter families have been implicated, the molecular basis of substrate recognition and translocation remains unclear. Here, we present three cryo-EM structures of a key member of the Nitrate and Peptide transporter Family (NPF), GTR1, which is essential for cellular import of glucosinolate (GLS) defense compounds in the Brassicales plant order. The structures capture distinct conformations consistent with an alternating-access mechanism to a vestibule between the N- and C-terminal bundles, with the latter remaining largely static. Combined with in vitro and in silico studies, we define the GLS-binding pocket and identify protonation events likely required for transport. These insights establish a framework for understanding the mechanistic principles and a foundation for dissecting substrate recognition of the NPF.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "CRF1 couples light perception to DNA repair and ABA response during Arabidopsis thaliana seed germination",
       "journal": "Nature Communications",
@@ -211,16 +241,6 @@
       "abstract": "Grain size and weight are essential determinants of wheat yield that depend on precise developmental coordination between the embryo and endosperm. Through a genome-wide association study for yield-related traits in natural wheat populations, we identified a major locus governing grain size and mapped it to TaBBM-B1 , an APETALA2/ETHYLENE RESPONSE FACTOR (AP2/ERF) transcription factor previously known primarily for initiating plant cell totipotency. Using single-cell and spatial transcriptomics, we revealed that unlike the typical embryo-restricted pattern of canonical BABY BOOMs (BBMs), TaBBM-B1 expression extends to the embryo-endosperm interface. This spatial expansion indicates that in wheat, TaBBM-B1 functions not only in promoting embryo development but also in orchestrating coordinated seed development. Molecular characterization uncovered a hierarchical regulatory module in which the AT-hook factor TaAHL10-B1 directly activates TaBBM-B1 transcription. TaBBM-B1 subsequently interacts physically with TaWRKY41-B1 to up-regulate TacAGPS1a-A1 , a core starch biosynthesis enzyme, thereby driving nutrient accumulation in the endosperm. Natural polymorphisms in both the promoter and coding regions of TaBBM-B1 modulate this regulatory module and contribute to grain size variation across wheat accessions. Introgression of the favorable TaBBM-B1 haplotype into small-grain varieties notably increased grain weight. These findings define a TaBBM-B1–TaWRKY41-B1 regulatory module that integrates embryonic growth with endosperm nutrient allocation to determine grain size, revealing an unexpected role for TaBBM-B1 in wheat and providing a molecular framework for improving wheat yield.",
       "field": "science-advances",
       "affiliation": "State Key Laboratory of Wheat Improvement, Peking University Institute of Advanced Agricultural Sciences, Shandong Laboratory of Advanced Agricultural Sciences in Weifang, Weifang, Shandong 261325, China."
-    },
-    {
-      "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
-      "journal": "Nature Communications",
-      "date": "2026-12-16",
-      "doi": "10.1038/s41467-026-80713-3",
-      "url": "https://doi.org/10.1038/s41467-026-80713-3",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
     }
   ]
 }
