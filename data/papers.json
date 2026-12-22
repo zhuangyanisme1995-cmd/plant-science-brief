@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-21T11:28:45.754Z",
+  "generatedAt": "2026-12-22T10:58:02.981Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Maternal tissue polarity guides asymmetric division across generations during Ceratopteris embryogenesis",
+      "journal": "Nature Communications",
+      "date": "2026-12-22",
+      "doi": "10.1038/s41467-026-80645-y",
+      "url": "https://doi.org/10.1038/s41467-026-80645-y",
+      "abstract": "Abstract For sexually reproducing organisms to pass on their genetic information, progeny must successfully establish. Various life history strategies have evolved, using either dispersal of large numbers of progeny or intensive nurturing of a few. Most plants use the former strategy, but ferns generally generate a single embryo in the exact same location as the mother, and it is unknown how this mode of embryogenesis relates to the well-studied seed plants. By studying Ceratopteris richardii embryogenesis, we find that maternal tissues guide orientation of the early embryo body axis, thus aligning its root pole towards the homologous maternal rhizoids. We find that axis polarity inheritance is associated with mechanical patterns in maternal tissue, suggesting a potential mechanism for progeny establishment that may represent a nurturing strategy in plants.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis",
+      "journal": "Nature Communications",
+      "date": "2026-12-22",
+      "doi": "10.1038/s41467-026-81371-1",
+      "url": "https://doi.org/10.1038/s41467-026-81371-1",
+      "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
     {
       "title": "Effective regulation of Ca2+-dependent resistance to Fusarium crown rot through lipid remodeling in wheat",
       "journal": "Nature Communications",
@@ -21,6 +41,16 @@
       "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
+    },
+    {
+      "title": "Evidence for discrimination in the gig economy: Equal list prices lead to unequal outcomes for minority workers in online labor markets",
+      "journal": "PNAS",
+      "date": "2026-12-21",
+      "doi": "10.1073/pnas.2530197123",
+      "url": "https://doi.org/10.1073/pnas.2530197123",
+      "abstract": "The rise of the gig economy and online labor markets has transformed how millions find work. Proponents of online labor platforms claim they “serve as an equalizer of salaries” and create a “true meritocracy” where economic outcomes do not depend on ethnicity. A key mechanism behind this claim is that all workers must post list prices (proposed salaries) on their profiles. If platforms represent “meritocracy,” then equal list prices should lead to equal final salary outcomes among workers with comparable qualifications, regardless of ethnicity. However, in analyzing &gt;19,000 platform-worker profiles, we find the opposite: Equal list prices lead to unequal outcomes depending on a worker’s ethnicity. Our quasi-experimental investigation leverages the fact that when list prices move just past a round-number threshold, even when the difference is very small (e.g., $19.99 per hour vs. $20.01 per hour), it triggers a strong anchoring effect that influences final salaries. Importantly, the variation driving this effect appears quasi-random (it is uncorrelated with skills, experience, ratings, or ethnicity). We find that when a worker’s list price surpasses a round-number threshold, they receive a $2–$3 per hour jump in their final salary, but this anchoring advantage is 30% smaller for minority workers compared to White workers (controlling for workers’ résumé characteristics). Furthermore, this disparity is amplified when a minority worker’s ethnicity is less prototypical (i.e., more underrepresented in the worker’s specific labor market). Our results reveal that online labor markets are not free from discrimination, and they have broad implications for negotiations and first offers.",
+      "field": "pnas",
+      "affiliation": "Department of Management and Organisation, NUS Business School, National University of Singapore"
     },
     {
       "title": "Molecular basis of glucosinolate binding and translocation in plant GTR1/NPF2.10",
@@ -181,66 +211,6 @@
       "abstract": "Abstract Bacterial speck, caused by Pseudomonas syringae pv. tomato (Pst), is a devastating disease of tomato that severely limits global tomato productivity. Understanding the molecular mechanisms underlying Pst and tomato is essential for developing disease resistant varieties. Here, we demonstrate that Pto, the first disease-resistance gene conferring recognition of a specific pathogen, phosphorylates Pst type III effector AvrPtoB at serine 335 site. This post-translational modification triggers the dissociation of the reconstituted Prf immune complex, enhancing immune signaling and reducing bacterial pathogenicity. Furthermore, evolutionary analyses indicate that Pto-associated proteins originated from malectin-like receptor kinases (MLRs) through loss of the extracellular domain. Crucially, we identified two key amino acid substitutions, Arg158 and Glu258 in Pto, which replace the ancestral lysine residues in MLRs (SpHREK1-1, SpHERK1-2 and SpHERK1-3). These substitutions stabilize Pto by preventing degradation mediated by AvrPtoB’s E3 ubiquitin ligase activity. Our findings reveal a novel mechanism, by which Pto phosphorylates a bacterial effector to trigger enhanced immunity and elucidate the key evolutionary adaptations that have shaped Pto into a stable resistance protein.",
       "field": "the-plant-cell",
       "affiliation": "State Key Laboratory of Agricultural and Forestry Biosecurity, MARA Key Lab of Pest Monitoring and Green Management, College of Plant Protection, China Agricultural University , Beijing 100193 ,"
-    },
-    {
-      "title": "Natural variation in a conserved MATE26 signaling module coordinates sodium homeostasis and salt tolerance in rice",
-      "journal": "Nature Genetics",
-      "date": "2026-12-16",
-      "doi": "10.1038/s41588-026-02875-6",
-      "url": "https://doi.org/10.1038/s41588-026-02875-6",
-      "abstract": "",
-      "field": "nature-genetics",
-      "affiliation": ""
-    },
-    {
-      "title": "From junkyard to gold mine: The intricate genetic and epigenetic regulation mediated by plant introns",
-      "journal": "The Plant Cell",
-      "date": "2026-12-16",
-      "doi": "10.1093/plcell/koag391",
-      "url": "https://doi.org/10.1093/plcell/koag391",
-      "abstract": "Abstract Historically, the study of gene transcription regulation has been biased towards canonical promoters, disregarding the role of introns and -in popular opinion- relegating them to the status of “genetic junkyards”. However, as research advances, it is becoming increasingly difficult to ignore the complex, and often fundamental, impact of introns on transcriptional regulation and consequently on development. Therefore, in this review, we integrate the most relevant information on plant intron roles associated with intronic intrinsic properties and with intronic cis-regulatory elements. Specifically, we discuss intron roles in modulating host gene transcription and their influence on development. We also propose the existence of four types of promoters inside introns with different impacts on plant gene expression. We further highlight their involvement in epigenetic regulation, as recruiters of epigenetic factors and chromatin marks, and as sources of noncoding RNA or in the formation of chromatin loops. Based on these findings, we propose that introns can serve as platforms for epigenetic regulation.",
-      "field": "the-plant-cell",
-      "affiliation": "Laboratorio de Genética Molecular, Epigenética, Desarrollo y Evolución de plantas. Instituto de Ecología, Universidad Nacional Autónoma de México , 3er Circuito Ext. Junto a J. Botánico, Ciudad Universitaria. UNAM. México D.F. 04510, México"
-    },
-    {
-      "title": "Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
-      "journal": "Nature Genetics",
-      "date": "2026-12-16",
-      "doi": "10.1038/s41588-026-02897-0",
-      "url": "https://doi.org/10.1038/s41588-026-02897-0",
-      "abstract": "",
-      "field": "nature-genetics",
-      "affiliation": ""
-    },
-    {
-      "title": "EffectorGeneP enables accurate gene annotation in eukaryotic pathogen genomes from infection transcriptomes",
-      "journal": "Nature Communications",
-      "date": "2026-12-16",
-      "doi": "10.1038/s41467-026-81102-6",
-      "url": "https://doi.org/10.1038/s41467-026-81102-6",
-      "abstract": "Abstract Accurate gene annotation is crucial for inference of biological knowledge from genomes. However, non-canonical genes such as orphan or single-exon genes as well as those residing in rapidly evolving regions are routinely dismissed in annotation pipelines. In eukaryotic pathogen genomes, this disproportionately affects the annotation of genes encoding disease-promoting effector proteins. We introduce EffectorGeneP, a machine learning tool that self-trains on transcript data, predicts the most likely coding sequence from transcripts and effectively separates bona fide genes from transcriptional noise. EffectorGeneP annotates over 95% of known effectors correctly, while other methods annotate 15%-79%. We show that EffectorGeneP expands the predicted secretome of pathogens by over a third and that high-throughput screening of an effector library in plant protoplasts uncovers the previously poorly annotated AvrSr26 gene family in the wheat stem rust fungus. EffectorGeneP decodes genomes at unprecedented resolution and will enable the study of biological processes in important pathogen species.",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
-      "journal": "Nature Communications",
-      "date": "2026-12-16",
-      "doi": "10.1038/s41467-026-80489-6",
-      "url": "https://doi.org/10.1038/s41467-026-80489-6",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat",
-      "journal": "Science Advances",
-      "date": "2026-12-16",
-      "doi": "10.1126/sciadv.aei8333",
-      "url": "https://doi.org/10.1126/sciadv.aei8333",
-      "abstract": "Grain size and weight are essential determinants of wheat yield that depend on precise developmental coordination between the embryo and endosperm. Through a genome-wide association study for yield-related traits in natural wheat populations, we identified a major locus governing grain size and mapped it to TaBBM-B1 , an APETALA2/ETHYLENE RESPONSE FACTOR (AP2/ERF) transcription factor previously known primarily for initiating plant cell totipotency. Using single-cell and spatial transcriptomics, we revealed that unlike the typical embryo-restricted pattern of canonical BABY BOOMs (BBMs), TaBBM-B1 expression extends to the embryo-endosperm interface. This spatial expansion indicates that in wheat, TaBBM-B1 functions not only in promoting embryo development but also in orchestrating coordinated seed development. Molecular characterization uncovered a hierarchical regulatory module in which the AT-hook factor TaAHL10-B1 directly activates TaBBM-B1 transcription. TaBBM-B1 subsequently interacts physically with TaWRKY41-B1 to up-regulate TacAGPS1a-A1 , a core starch biosynthesis enzyme, thereby driving nutrient accumulation in the endosperm. Natural polymorphisms in both the promoter and coding regions of TaBBM-B1 modulate this regulatory module and contribute to grain size variation across wheat accessions. Introgression of the favorable TaBBM-B1 haplotype into small-grain varieties notably increased grain weight. These findings define a TaBBM-B1–TaWRKY41-B1 regulatory module that integrates embryonic growth with endosperm nutrient allocation to determine grain size, revealing an unexpected role for TaBBM-B1 in wheat and providing a molecular framework for improving wheat yield.",
-      "field": "science-advances",
-      "affiliation": "State Key Laboratory of Wheat Improvement, Peking University Institute of Advanced Agricultural Sciences, Shandong Laboratory of Advanced Agricultural Sciences in Weifang, Weifang, Shandong 261325, China."
     }
   ]
 }
