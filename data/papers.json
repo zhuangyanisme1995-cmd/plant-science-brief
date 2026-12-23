@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:58:02.981Z",
+  "generatedAt": "2026-12-23T11:07:36.498Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
     {
@@ -19,6 +19,16 @@
       "doi": "10.1038/s41467-026-81371-1",
       "url": "https://doi.org/10.1038/s41467-026-81371-1",
       "abstract": "",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Rewilded cattle adapt to a browser-grazer lifestyle through microbiome plasticity",
+      "journal": "Nature Communications",
+      "date": "2026-12-22",
+      "doi": "10.1038/s41467-026-81255-4",
+      "url": "https://doi.org/10.1038/s41467-026-81255-4",
+      "abstract": "Abstract Rewilding of animals holds promise for restoring industrialized livestock microbiomes to their ancestral states, enhancing resilience and reducing therapeutic interventions. Using a “two-eyed seeing” approach, we studied the muusmuus , a herd of rewilded cattle ( Bos taurus ) living in the traditional territory ( haahuulthii ) of the Tla-o-qui-aht Peoples on Meares Island ( wanač̓as ). This herd has adopted a browser-grazer lifestyle, foraging on old-growth forest plants and native grasses, reminiscent of their ancestor, the auroch ( Bos primigenius ). High-resolution omics and fecal tracking of plant DNA were conducted to confirm consumption of unconventional forages, including salal and western red cedar. Notably, the muusmuus also forage in tidal pastures along the shoreline, consuming seagrass and seaweed. This observation informed the identification of microbial pathways specific to cell walls of old growth forest plants, red and brown algal polysaccharides, and the discovery of a green seaweed ulvan utilization pathway found within a mammalian gastrointestinal tract microbiome. Biochemical analysis of enzymes from this pathway confirmed the first descrtipon of ulvan-specific activities from polysaccharide lyase families PL38 and PL42. Insights provided here suggest that rewilding is a route to beneficially modulate livestock microbiota.",
       "field": "nature-communications",
       "affiliation": ""
     },
@@ -71,16 +81,6 @@
       "abstract": "Abstract Seed germination is a crucial developmental transition that requires the integration of phytochrome-mediated light signaling, abscisic acid (ABA) responses, and maintenance of genomic integrity. Here, we show that light-dependent germination is impaired in mutants lacking the AP2/ERF transcription factor CRF1, whose expression is induced by phyA and phyB under far-red and red light, respectively. CRF1 directly activates PHYA and PHYB transcription, thereby reinforcing light signal output. This amplification is constrained by PIF1 through direct transcriptional repression of CRF1 and inhibition of its DNA-binding activity. ABA suppresses CRF1 expression by promoting ABI5 binding to the CRF1 promoter, whereas CRF1 activates AHG1 , which attenuates ABA signaling. Moreover, we reveal a direct link between light perception and genome maintenance, by showing that CRF1 directly activates the DNA ligase gene LIG6 to facilitate the completion of germination. Consistently, the loss of CRF1 , PHYA , or PHYB leads to elevated DNA damage accumulation. Our findings identify CRF1 as an integrator of light signal amplification, hormonal crosstalk, and genome stability during seed germination.",
       "field": "nature-communications",
       "affiliation": ""
-    },
-    {
-      "title": "Natural variation in BnaA03.DAR2 promoter modulates seed weight by regulating GA biosynthesis in Brassica napus",
-      "journal": "The Plant Cell",
-      "date": "2026-12-18",
-      "doi": "10.1093/plcell/koag378",
-      "url": "https://doi.org/10.1093/plcell/koag378",
-      "abstract": "Abstract Seed weight is critical for crop yield, yet the genetic mechanisms underlying its natural variation remain largely unknown. Through a genome-wide association study, we identified a 12-bp deletion (indel) in the promoter region of BnaA03.DAR2 that is strongly associated with thousand-seed weight (TSW) in Brassica napus. This functional variant increases BnaA03.DAR2 transcription, resulting in an average increase of 35.54% in TSW. Functional analyses revealed that BnaA03.DAR2 positively regulated TSW by increasing cell expansion and gibberellin levels, which modulated seed weight without altering seed number per silique and silique number per plant in B. napus. Furthermore, we determined that BnaA03.DAR2 interacted with and induced the proteasomal degradation of the transcriptional repressor BnaTCP9. BnaTCP9 negatively regulated TSW and directly repressed the expression of an endogenous gibberellin (GA) biosynthesis gene BnaGA20ox3. Our findings reveal a novel natural elite allele that increases seed weight by modulating BnA03.DAR2 expression, providing a promising molecular resource to increase yield.",
-      "field": "the-plant-cell",
-      "affiliation": "Hubei Key Laboratory of Edible Wild Plants Conservation & Utilization, Hubei, Normal University , Huangshi, 435002 ,"
     },
     {
       "title": "A green leaf volatile reduces caterpillar olfactory–driven dopamine signaling to inhibit escape from parasitoids",
@@ -171,46 +171,6 @@
       "abstract": "Eukaryotic species often exhibit striking differences in chromosome number and organization, even when genome sizes remain similar. However, the direct contribution of chromosome architecture on cellular fitness remains poorly understood. Here, we generated a series of pericentromeric translocation strains in Schizosaccharomyces pombe using highly efficient Bxb 1-mediated chromosomal arm exchange. Placing exchange junctions within gene-poor pericentromeric regions minimized local transcriptional disruption, creating a controlled system for assessing the consequences of chromosome architecture. Despite extensive karyotype remodeling, these strains maintained near-wild-type vegetative growth, largely normal stress responses and stable genome and transcriptome profiles. Strikingly, all translocation strains consistently outcompeted the parental strain in both rich and minimal media, revealing a competitive advantage associated with altered chromosome architecture. This benefit was accompanied by a reproductive cost: meiosis remained largely intact in matched crosses, but crosses with the parental strain showed reduced fertility, with stronger defects in strains carrying more extensive arm exchanges. Together, our study provides a tractable framework for dissecting how chromosome architecture per se shapes cellular fitness and reproductive compatibility, and highlights chromosome architecture as a potential substrate for evolutionary selection.",
       "field": "pnas",
       "affiliation": "Institute of Biochemistry, College of Life Sciences, Zhejiang University"
-    },
-    {
-      "title": "A regulatory triad of AtMYBL3, GLK1, and ORE1 integrates chloroplast function with transcriptional control of leaf senescence",
-      "journal": "The Plant Cell",
-      "date": "2026-12-17",
-      "doi": "10.1093/plcell/koag393",
-      "url": "https://doi.org/10.1093/plcell/koag393",
-      "abstract": "Abstract Leaf senescence is a programmed developmental transition characterized by the orderly dismantling of chloroplasts and other cellular components, coordinately modulated by developmental age and environmental cues. It is governed by multilayered regulatory networks involving extensive gene expression reprogramming, mediated primarily by transcription factors (TFs). Although numerous TFs have been implicated, the mechanisms by which they assemble into functional circuits that couple chloroplast dynamics with the leaf senescence program are not yet fully understood. Here, we identify the Arabidopsis MYB-like TF AtMYBL3 as a key regulator that promotes leaf senescence by linking chloroplast function with senescence-associated transcriptional reprogramming. Genetic, physiological, and transcriptomic analyses reveal that AtMYBL3 modulates the expression of genes controlling chloroplast biogenesis and degeneration, thereby influencing chloroplast integrity. Mechanistically, AtMYBL3 physically associates with GOLDEN2-LIKE 1 (GLK1) and attenuates GLK1-dependent activation of photosynthesis-associated nuclear genes. In parallel, AtMYBL3 directly activates ORESARA 1 (ORE1), thus promoting chlorophyll breakdown and accelerating senescence progression. Furthermore, AtMYBL3-mediated repression of GLK1 limits excessive chloroplast-associated reactive oxygen species (ROS) accumulation and maintains chloroplast homeostasis, which underpins the proper progression of flowering and reproductive development. Together, these dual functions define an AtMYBL3–GLK1–ORE1 regulatory triad in which AtMYBL3 acts as a developmental gatekeeper to fine-tune the balance between photosynthetic maintenance and senescence-associated transcriptional activation, ultimately contributing to coordinated reproductive success.",
-      "field": "the-plant-cell",
-      "affiliation": "Department of New Biology, Daegu Gyeongbuk Institute of Science and Technology (DGIST) , Daegu, 42988 ,"
-    },
-    {
-      "title": "Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial",
-      "journal": "Nature Communications",
-      "date": "2026-12-17",
-      "doi": "10.1038/s41467-026-79899-3",
-      "url": "https://doi.org/10.1038/s41467-026-79899-3",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
-      "title": "HAM1 interacts with WOX4 and DELLA to orchestrate vascular stem cell regeneration in Populus",
-      "journal": "The Plant Cell",
-      "date": "2026-12-17",
-      "doi": "10.1093/plcell/koag385",
-      "url": "https://doi.org/10.1093/plcell/koag385",
-      "abstract": "Abstract Wound-induced tissue regeneration in plants highlights their remarkable developmental plasticity and environmental adaptability. Secondary vascular tissue (SVT) regeneration provides a physiological basis for improving yield and pest control through bark removal in forestry and agriculture. The reactivation and regenerative capacity of cambium—vascular stem cells—determine the success of SVT restoration after girdling, yet the underlying molecular mechanisms remain unknown. Here, we identified a key activator of cambium regeneration, HAIRY MERISTEM 1a (PtoHAM1a), which is induced by auxin during the cambium reestablishment stage of SVT regeneration in Populus tomentosa. PtoHAM1a physically interacts with the cambium master regulator WUSCHEL-RELATED HOMEOBOX 4a (PtoWOX4a) to form a transcriptional complex that coordinately drives vascular stem cell regeneration. Moreover, the DELLA protein GIBBERELLIC ACID INSENSITIVE (PtoGAI), a repressor of gibberellin signaling, competitively binds to PtoHAM1a and disrupts its interaction with PtoWOX4a. This suppresses downstream targets such as SCARECROW-LIKE 23a (PtoSCL23a), thereby impairing SVT development and regeneration. Collectively, our results elucidate a PtoWOX4–PtoHAM1–PtoGAI regulatory module that integrates phytohormonal cues to orchestrate vascular stem cell regeneration. This provides critical molecular insights into wound-induced plant regeneration and identifies pivotal targets for the wood biomass and quality improvement.",
-      "field": "the-plant-cell",
-      "affiliation": "State Key Laboratory of Gene Function and Modulation Research, School of Life Sciences, Peking University , Beijing 100871 ,"
-    },
-    {
-      "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
-      "journal": "The Plant Cell",
-      "date": "2026-12-17",
-      "doi": "10.1093/plcell/koag394",
-      "url": "https://doi.org/10.1093/plcell/koag394",
-      "abstract": "Abstract Bacterial speck, caused by Pseudomonas syringae pv. tomato (Pst), is a devastating disease of tomato that severely limits global tomato productivity. Understanding the molecular mechanisms underlying Pst and tomato is essential for developing disease resistant varieties. Here, we demonstrate that Pto, the first disease-resistance gene conferring recognition of a specific pathogen, phosphorylates Pst type III effector AvrPtoB at serine 335 site. This post-translational modification triggers the dissociation of the reconstituted Prf immune complex, enhancing immune signaling and reducing bacterial pathogenicity. Furthermore, evolutionary analyses indicate that Pto-associated proteins originated from malectin-like receptor kinases (MLRs) through loss of the extracellular domain. Crucially, we identified two key amino acid substitutions, Arg158 and Glu258 in Pto, which replace the ancestral lysine residues in MLRs (SpHREK1-1, SpHERK1-2 and SpHERK1-3). These substitutions stabilize Pto by preventing degradation mediated by AvrPtoB’s E3 ubiquitin ligase activity. Our findings reveal a novel mechanism, by which Pto phosphorylates a bacterial effector to trigger enhanced immunity and elucidate the key evolutionary adaptations that have shaped Pto into a stable resistance protein.",
-      "field": "the-plant-cell",
-      "affiliation": "State Key Laboratory of Agricultural and Forestry Biosecurity, MARA Key Lab of Pest Monitoring and Green Management, College of Plant Protection, China Agricultural University , Beijing 100193 ,"
     }
   ]
 }
