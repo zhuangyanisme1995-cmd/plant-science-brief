@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-23T11:07:36.498Z",
+  "generatedAt": "2026-12-24T11:08:34.462Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Chromatin Remodeler ZmASI3 Sustains Maize Yield Stability under Drought Stress",
+      "journal": "The Plant Cell",
+      "date": "2026-12-23",
+      "doi": "10.1093/plcell/koag398",
+      "url": "https://doi.org/10.1093/plcell/koag398",
+      "abstract": "Abstract Maize (Zea mays) is a major crop for both feed and food worldwide but is highly vulnerable to drought stress, especially at the flowering stage. As a monoecious species, its pollination and seed set depend on the synchronous development of male and female inflorescences. Drought, however, often disrupts this synchrony, resulting in a prolonged anthesis–silking interval (ASI) and substantial yield loss. Therefore, identifying genes that can reduce ASI under drought conditions is critical for ensuring grain yield stability. Here, we reveal that the functional transcript of ZmASI3, which encodes a chromatin remodeler from the SNF2 histone linker PHD RING helicase (SHPRH) subfamily, confers drought resilience by shortening the ASI. Under drought stress, ZmASI3 reduces chromatin accessibility at multiple ethylene response factor (ERF) and heat shock protein (HSP) loci and represses their expression, thereby preventing inhibition of ear development and maintaining the synchrony of anthesis and silking. Furthermore, we identified two downstream targets of ZmASI3, ZmHSP18C and ZmERF112, both of which were previously uncharacterized in maize. Consistently, knockout of ZmHSP18C or ZmERF112 shortened the ASI and increased grain yield under field drought conditions. This study describes the chromatin accessibility landscape and the in vivo remodeling activity of an SHPRH subfamily protein, offering new targets for maize breeding to enhance drought resilience.",
+      "field": "the-plant-cell",
+      "affiliation": "State Key Laboratory of Plant Environmental Resilience, Frontiers Science Center for Molecular Design Breeding, College of Biological Sciences, China Agricultural University , Beijing 100193 ,"
+    },
+    {
+      "title": "SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato",
+      "journal": "PNAS",
+      "date": "2026-12-23",
+      "doi": "10.1073/pnas.2617280123",
+      "url": "https://doi.org/10.1073/pnas.2617280123",
+      "abstract": "Fruit softening and flavor quality are two critical traits in tomato while firmness often impacts fruit flavor. However, the genetic basis for delaying fruit softening without compromising flavor remains largely unknown. Here, we show that a bifunctional transcription factor (TF) SlERF.F4 decouples fruit softening and phenylalanine-derived volatile formation in tomato. Integrated transcriptomic and chromatin immunoprecipitation followed by high-throughput sequencing (ChIP-seq) analyses revealed that SlERF.F4 directly represses the expression of cell wall degradation genes while stimulates the expression of genes involved in phenylalanine-derived volatile biosynthesis. SlERF.F4 recruits TPL4-HDT1 repressive complex dependent on its second ethylene response factors-associated amphiphilic repression motif and represses fruit softening by modulating H3K9Ac and H3K27Ac associated with cell wall degradation genes. On the other hand, SlERF.F4 activates transcription of genes linked with increase in biosynthesis of phenylalanine-derived flavor volatiles via a SDSS motif. Such transcriptional activator activity of SlERF.F4 is modulated via the SlMPK8-mediated phosphorylation. Moreover, the dual transcription-repressing and activating functions are conserved among ERF.F4 homologs in fleshy fruits. Collectively, our study uncovers the role and mode of action of a bifunctional TF in regulation of two distinct quality traits and opens up avenues for genetically improving fruit firmness without compromising flavor of fruit crops.",
+      "field": "pnas",
+      "affiliation": "Key Laboratory of Bio-resource and Eco-environment of Ministry of Education, College of Life Sciences, Sichuan University"
+    },
+    {
+      "title": "A cytosolic fungal carotenoid pathway enables stable and bioaccessible provitamin A rice",
+      "journal": "PNAS",
+      "date": "2026-12-23",
+      "doi": "10.1073/pnas.2628426123",
+      "url": "https://doi.org/10.1073/pnas.2628426123",
+      "abstract": "The limited stability of provitamin A carotenoids (PACs) remains a major constraint on the nutritional value of biofortified crops such as Golden Rice, in which PAC biosynthesis is engineered in endosperm plastids. Here, we installed a minimal fungal carotenoid biosynthetic pathway in the cytosol of rice endosperm. Optimization of multifunctional fungal enzymes, together with enhancement of the mevalonate pathway, enabled efficient PAC production and was associated with cytosolic lipid droplet sequestration. Compared with a plastid-engineered Golden Rice 2-like control in the same background, the cytosolic lines showed greater carotenoid retention during postharvest storage and cooking and increased in vitro digestive bioaccessibility, with no detectable effects on plant growth or grain development under the conditions tested. Together, these findings identify subcellular compartmentation as an important design variable for crop biofortification, showing that where metabolites are produced and sequestered can influence their accumulation, stability, and bioaccessibility.",
+      "field": "pnas",
+      "affiliation": "National Key Laboratory for Germplasm Innovation and Utilization of Horticultural Crops, College of Horticulture and Forestry Sciences, Huazhong Agricultural University"
+    },
     {
       "title": "Maternal tissue polarity guides asymmetric division across generations during Ceratopteris embryogenesis",
       "journal": "Nature Communications",
