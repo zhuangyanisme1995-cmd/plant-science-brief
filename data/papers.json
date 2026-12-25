@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-24T11:08:34.462Z",
+  "generatedAt": "2026-12-25T11:17:59.107Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
+    {
+      "title": "Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9– HEMC axis coordinates light-dependent growth and defense in plants",
+      "journal": "PNAS",
+      "date": "2026-12-24",
+      "doi": "10.1073/pnas.2622301123",
+      "url": "https://doi.org/10.1073/pnas.2622301123",
+      "abstract": "Chlorophyll (Chl) plays an essential role in photosynthesis by absorbing light energy to drive electron transport. Chl, together with other tetrapyrroles, is synthesized in the plastid via multiple enzymatic steps. The expression of the tetrapyrrole biosynthesis (TBS) genes is differentially regulated by light signaling and circadian rhythms, yet the specific transcriptional regulators of most TBS genes remain poorly understood. In this study, we found that the transcription factors FRS5 and FRS9 are vital regulators of TBS by sustaining the basal expression of hydroxymethylbilane synthase gene ( HEMC ). FRS5 functions as a transcriptional activator of HEMC through binding to its promoter and plays a major role. Meanwhile, FRS9 lacks a FAR1 DNA-binding domain and acts as an auxiliary factor by stabilizing FRS5 through protein interaction. Furthermore, FRS5/9 defects or HEMC knockdown activates defense responses and causes growth retardation with spontaneous cell death in a diurnal-dependent manner, which is consistent with the expression level of HEMC and the accumulation of the photosensitizer Pchlide. Notably, the frs5 mutant accumulates more Pchlide than the wild-type but significantly less than the fluorescent ( flu ) mutant. As a result, a lower level of 1 O 2 is generated in frs5 , but it is sufficient to initiate a flu -like 1 O 2 -mediated stress response. Specifically, the 1 O 2 -dependent stress response in frs5 is independent of the canonical 1 O 2 -EX1-WRKY18/40 signaling module. Collectively, these results indicate that the FRS5/9– HEMC axis fine-tunes TBS for plant photoperiodic growth and defense.",
+      "field": "pnas",
+      "affiliation": "State Key Laboratory of Wheat Improvement, School of Life Sciences and School of Advanced Agricultural Sciences, Peking-Tsinghua Center for Life Sciences, Peking University"
+    },
+    {
+      "title": "A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation",
+      "journal": "PNAS",
+      "date": "2026-12-24",
+      "doi": "10.1073/pnas.2635738123",
+      "url": "https://doi.org/10.1073/pnas.2635738123",
+      "abstract": "Root exudates shape rhizosphere microbiome assembly and plant health, yet the transcriptional mechanisms linking hormonal signaling to root specialized metabolism and metabolite exudation remain poorly understood. We previously showed that defensive acylsugars, known to accumulate in tomato leaf glandular trichomes, are also extensively secreted from roots. Here, we identify two AUXIN RESPONSE FACTORS (i.e., ARF10A and ARF16A) as central regulators of tomato root acylsugar biosynthesis and exudation. These ARFs were identified through a CRISPR/Cas9-based genome-editing coupled to metabolomics screen targeting 95 candidate transcription factors in tomato hairy roots. SlARF10A and SlARF16A act redundantly to activate ACYLSUGAR ACYLTRANSFERASE ( ASAT ) genes in the acylsugar biosynthetic pathway, promoting higher acylation states of glucosylinositol-based acylsugars in roots and exudates. Loss of SlARF10A and SlARF16A alters the root exudate metabolome and increases plant susceptibility to bacterial and fungal pathogens Pectobacterium brasiliense and Fusarium oxysporum f. sp. lycopersici , respectively. Rhizosphere microbiome analysis further revealed depletion of Comamonadaceae and enrichment of Lysobacteraceae and Chitinophagaceae in arf mutants. Exogenous auxin and inoculation with auxin-producing bacteria induced the expression of both ARF s and downstream ASAT genes and increased acylsugar accumulation in roots and root exudates. Our findings uncover an auxin-ARF-acylsugar regulatory module that links rhizosphere auxin signaling to root chemical outputs, microbiome assembly, and disease resistance. Thus, acylsugars serve as auxin-tunable determinants of belowground plant–microbe interactions.",
+      "field": "pnas",
+      "affiliation": "Department of Plant and Environmental Sciences, Weizmann Institute of Science"
+    },
     {
       "title": "Chromatin Remodeler ZmASI3 Sustains Maize Yield Stability under Drought Stress",
       "journal": "The Plant Cell",
@@ -181,26 +201,6 @@
       "abstract": "Unraveling the deep phylogenetic structure of embryophytes is essential for understanding their evolutionary success on land. However, pronounced phylogenetic dispute remains: While a majority of recent phylogenomic studies have recovered the monophyly of extant bryophytes in the presence of algal outgroups, the paraphyly of extant bryophytes has been shown to be the most supported scenario when using outgroup-free rooting methods. Here, we assembled a large-scale genome dataset encompassing 243 embryophyte species and 12 representative algal species to test the hypothesis of extant bryophyte monophyly. Across different substitution models, data recoding and trimming schemes, and species-tree inference methods, we recover strong support for bryophyte monophyly in the presence of multiple algal outgroup representatives; by varying the algal outgroup composition, we identified a notable outgroup effect that may significantly alter the inferred deep phylogenetic structure of embryophytes. We show that 1) the outgroup effect may be underpinned by a range of site-wise and branch-wise factors that can lead to systematic bias; 2) bryophyte monophyly is consistently the best-supported scenario across three distinct outgroup-free rooting methods; and 3) there are prevalent phylogenomic discordance across genes and sites. Our data may help explain decades of difficulty in resolving the deep dichotomy of land plants. We propose that bryophyte monophyly may not be an artifact by outgroups but underpinned by genuine phylogenomic signals.",
       "field": "pnas",
       "affiliation": "Department of Applied Bioinformatics, Institute of Microbiology and Genetics, University of Göttingen"
-    },
-    {
-      "title": "A NIN-LSH3 transcriptional module couples salt stress signaling with symbiotic nitrogen fixation in soybean",
-      "journal": "The Plant Cell",
-      "date": "2026-12-17",
-      "doi": "10.1093/plcell/koag392",
-      "url": "https://doi.org/10.1093/plcell/koag392",
-      "abstract": "Abstract Symbiotic nitrogen fixation (SNF) in legumes is highly sensitive to soil salinity, but the underlying molecular mechanism remains largely elusive. Here, through comparative transcriptomics of salt-treated soybean (Glycine max) roots and nodules, we identified LIGHT-DEPENDENT SHORT HYPOCOTYL 3 (LSH3s) transcription factors as a key hub integrating salt-stress signaling with the symbiotic developmental program. Loss of LSH3 function severely impairs SNF under normal growth conditions, as evidenced by reduced nodule size and function, decreased leghemoglobin content, diminished nitrogenase activity, and chlorotic phenotypes. Additionally, GmLSH3 deficiency confers hypersensitivity to salt-induced inhibition of SNF. Further investigations reveal that GmLSH3s physically interact with the core symbiotic transcription factors GmNINs and cooperatively activate the expression of downstream symbiosis-related genes to regulate SNF. Under salt stress, the ABA-GmABI5 signaling cascade directly represses GmLSH3 transcription, thereby attenuating the activity of the GmLSH3-GmNIN transcriptional complex and SNF. Collectively, this study identifies GmLSH3 as a key symbiotic regulator that coordinates SNF through direct interaction with the master regulator GmNINs, and demonstrates that salt stress suppresses SNF through the ABA–GmABI5–GmLSH3–GmNIN regulatory module.",
-      "field": "the-plant-cell",
-      "affiliation": "The Key Laboratory of Plant Development and Environmental Adaptation Biology, Ministry of Education, School of Life Sciences, Shandong University , Qingdao, Shandong, 266237 ,"
-    },
-    {
-      "title": "Pericentromeric karyotype remodeling reveals fitness trade-offs of chromosome architecture in fission yeast",
-      "journal": "PNAS",
-      "date": "2026-12-17",
-      "doi": "10.1073/pnas.2616309123",
-      "url": "https://doi.org/10.1073/pnas.2616309123",
-      "abstract": "Eukaryotic species often exhibit striking differences in chromosome number and organization, even when genome sizes remain similar. However, the direct contribution of chromosome architecture on cellular fitness remains poorly understood. Here, we generated a series of pericentromeric translocation strains in Schizosaccharomyces pombe using highly efficient Bxb 1-mediated chromosomal arm exchange. Placing exchange junctions within gene-poor pericentromeric regions minimized local transcriptional disruption, creating a controlled system for assessing the consequences of chromosome architecture. Despite extensive karyotype remodeling, these strains maintained near-wild-type vegetative growth, largely normal stress responses and stable genome and transcriptome profiles. Strikingly, all translocation strains consistently outcompeted the parental strain in both rich and minimal media, revealing a competitive advantage associated with altered chromosome architecture. This benefit was accompanied by a reproductive cost: meiosis remained largely intact in matched crosses, but crosses with the parental strain showed reduced fertility, with stronger defects in strains carrying more extensive arm exchanges. Together, our study provides a tractable framework for dissecting how chromosome architecture per se shapes cellular fitness and reproductive compatibility, and highlights chromosome architecture as a potential substrate for evolutionary selection.",
-      "field": "pnas",
-      "affiliation": "Institute of Biochemistry, College of Life Sciences, Zhejiang University"
     }
   ]
 }
