@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:17:59.107Z",
+  "generatedAt": "2026-12-26T10:47:23.417Z",
   "source": "Crossref Real-time Elite API v6.0 (Pure Active Filter)",
   "papers": [
     {
@@ -63,22 +63,22 @@
       "affiliation": ""
     },
     {
-      "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis",
-      "journal": "Nature Communications",
-      "date": "2026-12-22",
-      "doi": "10.1038/s41467-026-81371-1",
-      "url": "https://doi.org/10.1038/s41467-026-81371-1",
-      "abstract": "",
-      "field": "nature-communications",
-      "affiliation": ""
-    },
-    {
       "title": "Rewilded cattle adapt to a browser-grazer lifestyle through microbiome plasticity",
       "journal": "Nature Communications",
       "date": "2026-12-22",
       "doi": "10.1038/s41467-026-81255-4",
       "url": "https://doi.org/10.1038/s41467-026-81255-4",
       "abstract": "Abstract Rewilding of animals holds promise for restoring industrialized livestock microbiomes to their ancestral states, enhancing resilience and reducing therapeutic interventions. Using a “two-eyed seeing” approach, we studied the muusmuus , a herd of rewilded cattle ( Bos taurus ) living in the traditional territory ( haahuulthii ) of the Tla-o-qui-aht Peoples on Meares Island ( wanač̓as ). This herd has adopted a browser-grazer lifestyle, foraging on old-growth forest plants and native grasses, reminiscent of their ancestor, the auroch ( Bos primigenius ). High-resolution omics and fecal tracking of plant DNA were conducted to confirm consumption of unconventional forages, including salal and western red cedar. Notably, the muusmuus also forage in tidal pastures along the shoreline, consuming seagrass and seaweed. This observation informed the identification of microbial pathways specific to cell walls of old growth forest plants, red and brown algal polysaccharides, and the discovery of a green seaweed ulvan utilization pathway found within a mammalian gastrointestinal tract microbiome. Biochemical analysis of enzymes from this pathway confirmed the first descrtipon of ulvan-specific activities from polysaccharide lyase families PL38 and PL42. Insights provided here suggest that rewilding is a route to beneficially modulate livestock microbiota.",
+      "field": "nature-communications",
+      "affiliation": ""
+    },
+    {
+      "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis",
+      "journal": "Nature Communications",
+      "date": "2026-12-22",
+      "doi": "10.1038/s41467-026-81371-1",
+      "url": "https://doi.org/10.1038/s41467-026-81371-1",
+      "abstract": "",
       "field": "nature-communications",
       "affiliation": ""
     },
